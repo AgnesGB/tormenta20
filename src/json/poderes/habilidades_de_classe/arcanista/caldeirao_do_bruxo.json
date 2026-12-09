@@ -3,17 +3,17 @@
   "name": "Caldeirão do Bruxo",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_arcanista",
-  "description": "Você pode criar poções, como se tivesse o poder geral Preparar Poção. Se tiver ambos, você pode criar poções de 3º círculo.",
+  "description": "Você pode criar poções, como se tivesse o poder geral Preparar Poção. Se tiver ambos, pode criar poções de até 5º círculo.",
   "requirements": [
     {
-      "type": "feature",
+      "type": "caminho_do_arcanista",
       "sub_type": "hard",
       "id": "bruxo"
     },
     {
       "type": "skill_training",
       "sub_type": "hard",
-      "skill": "oficio_alquimia"
+      "skill": "oficio_alquimista"
     }
   ],
   "effects": [

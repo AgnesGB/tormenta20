@@ -5,15 +5,15 @@
   "sub_type": "poder_de_arcanista",
   "description": "Você recebe a herança aprimorada de sua linhagem sobrenatural.",
   "requirements": [
-     {
-      "type": "character_lvl",
-      "sub_type": "soft",
-      "value": 6
-    },
     {
       "type": "caminho_do_arcanista",
       "sub_type": "hard",
       "id": "feiticeiro"
+    },
+    {
+      "type": "character_lvl",
+      "sub_type": "hard",
+      "value": 6
     }
   ],
   "effects": null

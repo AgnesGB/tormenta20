@@ -3,7 +3,7 @@
   "name": "Contramágica Aprimorada",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_arcanista",
-  "description": "Uma vez por rodada, você pode fazer uma contramágica como uma reação (veja a página 164).",
+  "description": "Uma vez por rodada, você pode fazer uma contramágica como uma reação (veja a página 173).",
   "requirements": [
     {
       "type": "magia",

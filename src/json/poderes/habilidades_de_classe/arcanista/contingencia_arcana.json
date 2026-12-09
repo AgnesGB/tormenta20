@@ -6,7 +6,7 @@
   "description": "Quando lança Runa de Proteção com o aprimoramento que muda o alvo para “você”, você pode substituir o componente material da magia por uma penalidade em PM igual ao círculo da magia inscrita na runa. Pré-requisito: Runa de Proteção.",
   "requirements": [
     {
-      "type": "feature",
+      "type": "magia",
       "sub_type": "hard",
       "id": "runa_de_protecao"
     }

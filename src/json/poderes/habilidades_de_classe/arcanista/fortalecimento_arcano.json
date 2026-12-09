@@ -5,7 +5,7 @@
   "sub_type": "poder_de_arcanista",
   "description": "A CD para resistir a suas magias aumenta em +1. Se você puder lançar magias de 4º círculo, em vez disso ela aumenta em +2.",
   "requirements": [
-     {
+    {
       "type": "character_lvl",
       "sub_type": "hard",
       "value": 5
@@ -14,12 +14,11 @@
   "effects": [
     {
       "type": "CD_improvement",
-      "value": 1
-    },
-    {
-      "type": "CD_improvement",
-      "value": 2,
-      "requirements": "4_circulo"
+      "value": 1,
+      "upgrade": {
+        "circle": 4,
+        "value": 2
+      }
     }
   ]
 }

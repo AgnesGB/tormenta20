@@ -3,7 +3,7 @@
   "name": "Foco Vital",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_arcanista",
-  "description": "Se você estiver segurando seu foco e sofrer dano que o levaria a 0 PV ou menos, você fica com 1 PV e o foco perde pontos de vida igual ao valor excedente, até ser destruído.",
+  "description": "Se você estiver segurando seu foco e sofrer dano que o levaria a 0 PV ou menos, você fica com 1 PV e o foco perde PV igual ao valor excedente ou até ser destruído (se o foco for destruído, você sofre o dano excedente).",
   "requirements": [
     {
       "type": "caminho_do_arcanista",

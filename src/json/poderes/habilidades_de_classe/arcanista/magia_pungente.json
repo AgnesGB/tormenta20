@@ -8,7 +8,8 @@
   "effects": [
     {
       "type": "CD_improvement",
-      "value": 2
+      "value": 2,
+      "requirements": "ao pagar 1 PM quando lança a magia"
     }
   ],
   "costs": [
