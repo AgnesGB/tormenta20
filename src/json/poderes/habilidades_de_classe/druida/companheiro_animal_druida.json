@@ -3,14 +3,24 @@
   "name": "Companheiro Animal",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_druida",
-  "description": "Você recebe um companheiro animal. Veja o quadro a seguir para detalhes.",
+  "description": "Você recebe um companheiro animal. Veja o quadro para detalhes. Você pode escolher este poder quantas vezes quiser, mas deve escolher companheiros diferentes e ainda está sujeito ao limite de parceiros que pode ter (veja a página 260).",
   "requirements": [
+    {
+      "type": "attr_value",
+      "sub_type": "hard",
+      "attr": "car",
+      "value": 1
+    },
     {
       "type": "skill_training",
       "sub_type": "hard",
       "skill": "adestramento"
     }
   ],
-  "effects": "ver_o_livro",
+  "effects": [
+    {
+      "type": "repeatable"
+    }
+  ],
   "costs": null
 }

@@ -14,15 +14,16 @@
   ],
   "effects": [
     {
-      "type": "PM_bonus_attr",
-      "value": "1_por_nivel_de_druida"
+      "type": "PM_improvement",
+      "value": 1,
+      "per": "class_level"
     },
     {
-      "type": "learn_magic",
-      "school": "adicional_a_escolha"
+      "type": "learn_magic_school",
+      "value": 1
     },
     {
-      "type": "CD_magic_improvement",
+      "type": "CD_improvement",
       "value": 1
     }
   ],

@@ -1,0 +1,31 @@
+{
+  "id": "forma_selvagem_superior",
+  "name": "Forma Selvagem Superior",
+  "type": "habilidade_de_classe",
+  "sub_type": "poder_de_druida",
+  "description": "Quando usa Forma Selvagem, você pode gastar 10 PM ao todo para assumir uma forma superior.",
+  "requirements": [
+    {
+      "type": "feature",
+      "sub_type": "hard",
+      "id": "forma_selvagem_aprimorada"
+    },
+    {
+      "type": "character_lvl",
+      "sub_type": "hard",
+      "value": 12
+    }
+  ],
+  "effects": [
+    {
+      "type": "wild_shape_tier",
+      "value": 2
+    }
+  ],
+  "costs": [
+    {
+      "value": 10,
+      "type": "PM"
+    }
+  ]
+}

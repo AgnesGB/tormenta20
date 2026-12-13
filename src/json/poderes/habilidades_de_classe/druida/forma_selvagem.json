@@ -3,16 +3,21 @@
   "name": "Forma Selvagem",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_druida",
-  "description": "Você pode se transformar em um tipo de animal. Veja a seguir. Você pode escolher este poder diversas vezes. A cada vez, aprende uma forma selvagem diferente.",
-  "requirements": "ver_livro",
-  "effects": "ver_livro",
+  "description": "Você pode gastar uma ação completa e 3 PM para adquirir a forma de uma criatura selvagem (ágil, feroz, resistente, sorrateira ou veloz), recebendo os modificadores da forma. Na forma selvagem você não pode falar, empunhar itens ou lançar magias. Seu equipamento desaparece (mas você mantém os benefícios de quaisquer itens vestidos), ressurgindo quando você volta ao normal. Cada transformação dura pelo tempo que você quiser, mas você reverte à forma normal se ficar inconsciente ou morrer.",
+  "requirements": null,
+  "effects": [
+    {
+      "type": "active",
+      "action": "completa"
+    }
+  ],
   "costs": [
     {
-    "value": 3,
-    "type": "PM"
+      "value": 3,
+      "type": "PM"
     },
     {
-    "type": "acao_completa"
+      "type": "acao_completa"
     }
   ]
 }

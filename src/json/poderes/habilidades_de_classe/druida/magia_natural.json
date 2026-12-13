@@ -3,13 +3,8 @@
   "name": "Magia Natural",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_druida",
-  "description": "Você pode lançar magias em forma selvagem.",
+  "description": "Em forma selvagem, você pode lançar magias e empunhar catalisadores e esotéricos.",
   "requirements": [
-     {
-      "type": "character_lvl",
-      "sub_type": "hard",
-      "value": 8
-    },
     {
       "type": "feature",
       "sub_type": "hard",

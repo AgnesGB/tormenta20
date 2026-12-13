@@ -1,9 +1,9 @@
 {
   "id": "devoto_druida",
-  "name": "Devoto",
+  "name": "Devoto Fiel",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_druida",
-  "description": "Você se torna devoto de uma divindade disponível para druidas (Allihanna, Megalokk ou Oceano). Você deve obedecer às Obrigações & Restrições de seu deus, mas, em troca, ganha os Poderes Concedidos dele. O nome desta habilidade muda de acordo com a divindade escolhida: Devoto de Allihanna, Devoto de Megalokk ou Devoto de Oceano.",
+  "description": "Você se torna devoto de um deus disponível para druidas (Allihanna, Megalokk ou Oceano). Veja as regras de devotos na página 96. Ao contrário de devotos normais, você recebe dois poderes concedidos por se tornar devoto, em vez de apenas um.",
   "requirements": "ver_texto",
   "effects": "ver_texto",
   "costs": null

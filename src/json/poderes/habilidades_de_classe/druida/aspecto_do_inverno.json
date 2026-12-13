@@ -3,23 +3,29 @@
   "name": "Aspecto do Inverno",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_druida",
-  "description": "Você recebe resistência a frio 5 e suas magias que causam dano de frio causam +1 ponto de dano por dado. Durante o inverno, suas magias de druida custam −1 PM.",
+  "description": "Você aprende e pode lançar uma magia de convocação ou evocação, arcana ou divina, de qualquer círculo que possa lançar. Além disso, recebe redução de frio 5 e suas magias que causam dano de frio causam +1 ponto de dano por dado.",
   "requirements": null,
   "effects": [
     {
-      "type": "damage_resiste",
-      "damage": "de_frio",
+      "type": "learn_magic",
+      "value": 1,
+      "schools": [
+        "conv",
+        "evoc"
+      ],
+      "magic_type": "arcana_ou_divina",
+      "requirement": "qualquer_circulo_que_possa_lancar"
+    },
+    {
+      "type": "damage_reduction",
+      "damage_type": "frio",
       "value": 5
     },
     {
       "type": "magic_type_improvement",
       "magic_type": "dano_de_frio",
-      "value": 1
-    },
-    {
-      "type": "reduce_PM_cost",
-      "value": -1,
-      "duration": "durante_o_inverno"
+      "value": 1,
+      "per": "dado"
     }
   ],
   "costs": null

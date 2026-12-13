@@ -3,17 +3,17 @@
   "name": "Companheiro Animal Aprimorado",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_druida",
-  "description": "Escolha um de seus companheiros animais. Esse animal recebe um segundo tipo diferente, ganhando os bônus equivalentes. Por exemplo, se você tiver um companheiro guardião, pode adicionar o tipo fortão a ele, tornando-o um guardião fortão que concede +2 na Defesa e +1d8 nas rolagens de dano corpo a corpo.",
+  "description": "Escolha um de seus companheiros animais. Ele recebe um segundo tipo, ganhando os bônus de seu nível. Por exemplo, se você tiver um companheiro guardião veterano, pode adicionar o tipo fortão a ele, tornando-o um guardião fortão veterano que concede +3 na Defesa e +1d12 em uma rolagem de dano corpo a corpo.",
   "requirements": [
-    {
-      "type": "character_lvl",
-      "sub_type": "hard",
-      "value": 8
-    },
     {
       "type": "feature",
       "sub_type": "hard",
       "id": "companheiro_animal_druida"
+    },
+    {
+      "type": "character_lvl",
+      "sub_type": "hard",
+      "value": 6
     }
   ],
   "effects": "ver_texto",

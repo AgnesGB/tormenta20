@@ -3,19 +3,13 @@
   "name": "Presas Afiadas",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_druida",
-  "description": "A margem de ameaça de suas armas naturais em forma selvagem aumenta em +2.",
-  "requirements": [
-    {
-      "type": "feature",
-      "sub_type": "hard",
-      "id": "forma_selvagem"
-    }
-  ],
+  "description": "A margem de ameaça de suas armas naturais aumenta em +2.",
+  "requirements": null,
   "effects": [
     {
       "type": "critical_improvement",
       "value": 2,
-      "duration": "enquanto_esta_em_foma_selvagem"
+      "weapon": "armas_naturais"
     }
   ],
   "costs": null

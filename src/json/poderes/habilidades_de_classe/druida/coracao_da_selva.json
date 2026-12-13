@@ -3,13 +3,19 @@
   "name": "Coração da Selva",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_druida",
-  "description": "Você recebe +2 em Fortitude e se torna imune a venenos.",
+  "description": "A CD para resistir a seus efeitos de veneno aumenta em +2 e estes efeitos causam +1 de perda de vida por dado.",
   "requirements": null,
   "effects": [
     {
-      "type": "skill_improvement",
+      "type": "CD_improvement",
       "value": 2,
-      "skill": "fortitute"
+      "target": "efeitos_de_veneno"
+    },
+    {
+      "type": "damage_improvement",
+      "value": 1,
+      "per": "dado",
+      "target": "efeitos_de_veneno"
     }
   ],
   "costs": null

@@ -3,44 +3,29 @@
   "name": "Aspecto do Verão",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_druida",
-  "description": "Você recebe +2 em Iniciativa e pode gastar 1 PM para cobrir suas armas ou armas naturais com chamas, causando +1d6 pontos de dano de fogo até o fim da cena. Durante o verão, suas magias de druida custam −1 PM.",
+  "description": "Você aprende e pode lançar uma magia de transmutação, arcana ou divina, de qualquer círculo que possa lançar. Além disso, pode gastar 1 PM para cobrir uma de suas armas com chamas até o fim da cena. A arma causa +1d6 pontos de dano de fogo. Sempre que você acertar um ataque com ela, recebe 1 PM temporário. Você pode ganhar um máximo de PM temporários por cena igual ao seu nível e eles desaparecem no final da cena.",
   "requirements": null,
   "effects": [
     {
-      "type": "create_item",
-      "item": "pocao",
-      "action": "livre"
-    },
-    {
-      "type": "condition",
-      "condition": "abalada",
-      "duration": "cena"
-    },
-    {
-      "type": "manouver_improvement",
-      "manouver": ["derrubar", "empurrar"],
-      "action": "livre"
+      "type": "learn_magic",
+      "value": 1,
+      "schools": [
+        "trans"
+      ],
+      "magic_type": "arcana_ou_divina",
+      "requirement": "qualquer_circulo_que_possa_lancar"
     },
     {
       "type": "add_weapon_damage",
       "amount": "1d6",
-      "damage": "fogo"
-    },
-    {
-      "type": "skill_improvement",
-      "value": 2,
-      "skill": "iniciativa"
-    },
-    {
-      "type": "reduce_PM_cost",
-      "value": -1,
-      "duration": "durante_o_verao"
+      "damage": "fogo",
+      "duration": "cena"
     }
   ],
   "costs": [
     {
-    "value": 1,
-    "type": "PM"
+      "value": 1,
+      "type": "PM"
     }
   ]
 }

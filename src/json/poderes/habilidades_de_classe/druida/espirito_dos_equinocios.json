@@ -3,9 +3,9 @@
   "name": "Espírito dos Equinócios",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_druida",
-  "description": "Sua alma e corpo estão em equilíbrio. Você pode gastar 1 PM para escolher 10 em um teste de resistência.",
+  "description": "Você pode gastar 4 PM para ficar em equilíbrio com o mundo. Até o final da cena, quando rola um dado, pode rolar novamente qualquer resultado 1.",
   "requirements": [
-     {
+    {
       "type": "character_lvl",
       "sub_type": "hard",
       "value": 10
@@ -13,14 +13,17 @@
     {
       "type": "feature",
       "sub_type": "hard",
-      "id": ["aspecto_da_primavera", "aspecto_do_outono"]
+      "id": [
+        "aspecto_da_primavera",
+        "aspecto_do_outono"
+      ]
     }
   ],
   "effects": "ver_texto",
   "costs": [
     {
-    "value": 1,
-    "type": "PM"
+      "value": 4,
+      "type": "PM"
     }
   ]
 }
