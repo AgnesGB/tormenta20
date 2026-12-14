@@ -3,13 +3,23 @@
   "name": "Missa: Imposição da Vontade",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_clerigo",
-  "description": "A CD para resistir às habilidades dos participantes desta Missa aumenta em +1.",
-  "requirements": null,
+  "description": "A CD para resistir às habilidades dos participantes aumenta em +1.",
+  "requirements": [],
   "effects": [
     {
       "type": "dc_improvement",
       "value": 1,
       "applies_to": "habilidades_dos_participantes_da_missa"
+    }
+  ],
+  "costs": [
+    {
+      "value": 1,
+      "type": "hora"
+    },
+    {
+      "value": 25,
+      "type": "tibares"
     }
   ],
   "livro": "herois_de_arton"

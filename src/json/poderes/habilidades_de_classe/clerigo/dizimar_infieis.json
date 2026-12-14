@@ -3,7 +3,7 @@
   "name": "Dizimar Infiéis",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_clerigo",
-  "description": "Se estiver usando uma arma afetada por Abençoar Arma, você pode gastar uma ação padrão e 2 PM para canalizar a punição divina! Faça um ataque corpo a corpo e compare o resultado com a Defesa de cada criatura em alcance curto. Então faça uma rolagem de dano e aplique-a em cada criatura atingida. Cada inimigo atingido fica ofuscado (se você canaliza energia positiva) ou vulnerável (se canaliza energia negativa) por 1 rodada. Pré-requisitos: Abençoar Arma, 5º nível de clérigo.",
+  "description": "Se estiver usando uma arma afetada por Abençoar Arma, você pode gastar uma ação padrão e 2 PM para canalizar a punição divina! Faça um ataque corpo a corpo e compare o resultado com a Defesa de cada criatura em alcance curto. Então faça uma rolagem de dano e aplique-a em cada criatura atingida. Cada inimigo atingido fica ofuscado (se você canaliza energia positiva) ou vulnerável (se canaliza energia negativa) por 1 rodada.",
   "requirements": [
     {
       "type": "feature",
@@ -40,6 +40,9 @@
     {
       "value": 2,
       "type": "PM"
+    },
+    {
+      "type": "acao_padrao"
     }
   ],
   "livro": "herois_de_arton"

@@ -3,8 +3,8 @@
   "name": "Missa: Superar as Limitações",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_clerigo",
-  "description": "Você encoraja os ouvintes a superar suas próprias habilidades. Cada participante recebe +1d6 num único teste a sua escolha.",
-  "requirements": null,
+  "description": "Cada participante recebe +1d6 num único teste a sua escolha e pode usá-lo mesmo após rolar o dado.",
+  "requirements": [],
   "effects": [
     {
       "type": "skill_improvement",
@@ -19,12 +19,12 @@
   ],
   "costs": [
     {
-    "value": 1,
-    "type": "hora"
+      "value": 1,
+      "type": "hora"
     },
     {
-    "value": 25,
-    "type": "tibares"
+      "value": 25,
+      "type": "tibares"
     }
   ]
 }

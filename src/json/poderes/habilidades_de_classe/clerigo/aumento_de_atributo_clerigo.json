@@ -4,11 +4,12 @@
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_clerigo",
   "description": "Você recebe +1 em um atributo. Você pode escolher este poder várias vezes, mas apenas uma vez por patamar para um mesmo atributo.",
-  "requirements": null,
+  "requirements": [],
   "effects": [
     {
       "type": "skill_improvement",
       "value": 2
     }
-  ]
+  ],
+  "costs": null
 }

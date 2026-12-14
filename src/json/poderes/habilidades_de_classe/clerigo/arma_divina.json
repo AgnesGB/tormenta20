@@ -3,7 +3,7 @@
   "name": "Arma Divina",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_clerigo",
-  "description": "Quando você usa Abençoar Arma, além dos efeitos normais, a sua arma adquire os efeitos do encanto sagrado (se você canalizar energia positiva) ou do encanto profano (se você canalizar energia negativa). Pré-requisitos: Abençoar Arma, 7º nível de clérigo.",
+  "description": "Quando você usa Abençoar Arma, além dos efeitos normais, a sua arma adquire os efeitos do encanto sagrado (se você canalizar energia positiva) ou do encanto profano (se você canalizar energia negativa).",
   "requirements": [
     {
       "type": "feature",
@@ -30,5 +30,6 @@
       "applies_to": "abencoar_arma"
     }
   ],
+  "costs": null,
   "livro": "herois_de_arton"
 }

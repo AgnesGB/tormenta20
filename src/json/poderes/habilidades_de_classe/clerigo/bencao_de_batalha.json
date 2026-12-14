@@ -3,12 +3,12 @@
   "name": "Bênção de Batalha",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_clerigo",
-  "description": "Bênção passa a afetar também você (em vez de apenas seus aliados). Além disso, na primeira rodada de combate, você pode lançar essa magia como ação de movimento (em vez de padrão). Pré-requisito: Bênção.",
+  "description": "Bênção passa a afetar também você (em vez de apenas seus aliados). Além disso, na primeira rodada de combate, você pode lançar essa magia como ação de movimento (em vez de padrão).",
   "requirements": [
     {
-      "type": "feature",
+      "type": "spell_known",
       "sub_type": "hard",
-      "id": "bencao"
+      "spell": "bencao"
     }
   ],
   "effects": [
@@ -24,5 +24,6 @@
       "condition": "primeira_rodada_de_combate"
     }
   ],
+  "costs": null,
   "livro": "herois_de_arton"
 }

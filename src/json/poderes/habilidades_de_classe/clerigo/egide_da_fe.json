@@ -3,12 +3,12 @@
   "name": "Égide da Fé",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_clerigo",
-  "description": "Quando você lança Escudo da Fé, a magia também fornece 5 PV temporários para cada +1 na Defesa. Esses PV temporários duram até o fim da cena. Pré-requisito: Escudo da Fé.",
+  "description": "Quando você lança Escudo da Fé, a magia também fornece 5 PV temporários para cada +1 na Defesa. Esses PV temporários duram até o fim da cena.",
   "requirements": [
     {
-      "type": "feature",
+      "type": "spell_known",
       "sub_type": "hard",
-      "id": "escudo_da_fe"
+      "spell": "escudo_da_fe"
     }
   ],
   "effects": [
@@ -20,5 +20,6 @@
       "duration": "cena"
     }
   ],
+  "costs": null,
   "livro": "herois_de_arton"
 }

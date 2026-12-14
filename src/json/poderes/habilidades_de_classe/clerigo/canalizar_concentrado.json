@@ -3,7 +3,7 @@
   "name": "Canalizar Concentrado",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_clerigo",
-  "description": "Quando usa Canalizar Energia, você pode afetar apenas uma criatura no alcance (em vez de todas). Se fizer isso, a cura ou o dano da habilidade aumenta em +1 por dado e a CD aumenta em +2. Pré-requisitos: Canalizar Energia, 11° nível de clérigo.",
+  "description": "Quando usa Canalizar Energia, você pode afetar apenas uma criatura no alcance (em vez de todas). Se fizer isso, a cura ou o dano da habilidade aumenta em +1 por dado e a CD aumenta em +2.",
   "requirements": [
     {
       "type": "feature",
@@ -35,5 +35,6 @@
       "applies_to": "canalizar_energia"
     }
   ],
+  "costs": null,
   "livro": "herois_de_arton"
 }

@@ -3,7 +3,7 @@
   "name": "Magia Sagrada/Profana",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_clerigo",
-  "description": "Quando lança uma magia divina que causa dano, você pode gastar +1 PM. Se fizer isso, muda o tipo de dano da magia para luz ou trevas (de acordo com a sua divindade)",
+  "description": "Quando lança uma magia divina que causa dano, você pode gastar +1 PM. Se fizer isso, muda o tipo de dano da magia para luz (se sua divindade canaliza energia positiva) ou trevas (se canaliza energia negativa).",
   "requirements": [
     {
       "type": "magic_type",
@@ -14,13 +14,16 @@
   "effects": [
     {
       "type": "switch_damage_type",
-      "damage_type": ["luz", "trevas"]
+      "damage_type": [
+        "luz",
+        "trevas"
+      ]
     }
   ],
   "costs": [
     {
-    "value": 1,
-    "type": "PM"
+      "value": 1,
+      "type": "PM"
     }
   ]
 }

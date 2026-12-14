@@ -3,7 +3,7 @@
   "name": "Punição Divina",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_clerigo",
-  "description": "Uma vez por rodada, quando lança uma magia divina com tempo de execução de ação de movimento em si mesmo, você pode gastar +2 PM para fazer um ataque como ação livre. Pré-requisito: Prece de Combate.",
+  "description": "Uma vez por rodada, quando lança uma magia divina com tempo de execução de ação de movimento em si mesmo, você pode gastar +2 PM para fazer um ataque como ação livre.",
   "requirements": [
     {
       "type": "feature",

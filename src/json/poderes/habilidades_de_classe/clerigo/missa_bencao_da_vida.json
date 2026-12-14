@@ -1,10 +1,10 @@
 {
   "id": "missa_bencao_da_vida",
-  "name": "Missa: Benção da Vida",
+  "name": "Missa: Bênção da Vida",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_clerigo",
-  "description": "Você abençoa os presentes com energia positiva. Os participantes recebem pontos de vida temporários em um valor igual ao seu nível + seu bônus de Sabedoria.",
-  "requirements": null,
+  "description": "Os participantes recebem pontos de vida temporários em um valor igual ao seu nível + sua Sabedoria.",
+  "requirements": [],
   "effects": [
     {
       "type": "PV_improvement",
@@ -18,12 +18,12 @@
   ],
   "costs": [
     {
-    "value": 1,
-    "type": "hora"
+      "value": 1,
+      "type": "hora"
     },
     {
-    "value": 25,
-    "type": "tibares"
+      "value": 25,
+      "type": "tibares"
     }
   ]
 }

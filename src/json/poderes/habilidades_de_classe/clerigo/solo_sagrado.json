@@ -3,12 +3,12 @@
   "name": "Solo Sagrado",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_clerigo",
-  "description": "Quando você lança uma magia de luz dentro de uma área de Consagrar, criaturas a sua escolha nessa área recebem RD igual ao dobro do círculo da magia contra o próximo dano que sofrerem até o início do seu próximo turno. Pré-requisito: Consagrar.",
+  "description": "Quando você lança uma magia de luz dentro de uma área de Consagrar, criaturas a sua escolha nessa área recebem RD igual ao dobro do círculo da magia contra o próximo dano que sofrerem até o início do seu próximo turno.",
   "requirements": [
     {
-      "type": "feature",
+      "type": "spell_known",
       "sub_type": "hard",
-      "id": "magia_sagrada_profana"
+      "spell": "consagrar"
     }
   ],
   "effects": [
@@ -20,5 +20,6 @@
       "duration": "ate_inicio_do_proximo_turno_contra_o_proximo_dano"
     }
   ],
+  "costs": null,
   "livro": "herois_de_arton"
 }

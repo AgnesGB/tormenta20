@@ -3,7 +3,7 @@
   "name": "Canalizar Profanado",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_clerigo",
-  "description": "Quando você usa Canalizar Energia Negativa, pode gastar 1 PM. Se fizer isso, além do normal, criaturas que falhem na resistência não podem recuperar PV por 1 rodada. Pré-requisitos: Canalizar Energia Negativa, 11° nível de clérigo.",
+  "description": "Quando você usa Canalizar Energia Negativa, pode gastar 1 PM. Se fizer isso, além do normal, criaturas que falhem na resistência não podem recuperar PV por 1 rodada.",
   "requirements": [
     {
       "type": "feature",
@@ -14,6 +14,11 @@
       "type": "character_lvl",
       "sub_type": "hard",
       "value": 11
+    },
+    {
+      "type": "channel_energy",
+      "sub_type": "hard",
+      "energy": "negativa"
     }
   ],
   "effects": [

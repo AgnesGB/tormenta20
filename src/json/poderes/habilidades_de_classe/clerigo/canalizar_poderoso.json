@@ -3,7 +3,7 @@
   "name": "Canalizar Poderoso",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_clerigo",
-  "description": "Os dados de seu Canalizar Energia mudam para d10. Pré-requisitos: Canalizar Amplo, 9° nível de clérigo.",
+  "description": "Os dados de seu Canalizar Energia mudam para d10.",
   "requirements": [
     {
       "type": "feature",
@@ -23,5 +23,6 @@
       "applies_to": "canalizar_energia"
     }
   ],
+  "costs": null,
   "livro": "herois_de_arton"
 }

@@ -6,7 +6,7 @@
   "description": "Você aprende duas magias de qualquer círculo que possa lançar. Você pode escolher este poder quantas vezes quiser.",
   "requirements": [],
   "effects": [
-    { "type": "passivo", "efeito": "aprende 2 magias de qualquer círculo acessível", "repetivel": true }
+    { "type": "learn_magic", "value": 2, "requirements": "qualquer_circulo_que_possa_lancar" }
   ],
   "livro": "deuses_de_arton"
 }

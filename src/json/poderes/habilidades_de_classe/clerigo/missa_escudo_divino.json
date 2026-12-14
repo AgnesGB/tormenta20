@@ -3,8 +3,8 @@
   "name": "Missa: Escudo Divino",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_clerigo",
-  "description": "Sua fé protege os ouvintes. Os participantes recebem +1 em Defesa e testes de resistência.",
-  "requirements": null,
+  "description": "Os participantes recebem +1 na Defesa e testes de resistência.",
+  "requirements": [],
   "effects": [
     {
       "type": "create_item",
@@ -18,7 +18,10 @@
     },
     {
       "type": "manouver_improvement",
-      "manouver": ["derrubar", "empurrar"],
+      "manouver": [
+        "derrubar",
+        "empurrar"
+      ],
       "action": "livre"
     },
     {
@@ -42,12 +45,12 @@
   ],
   "costs": [
     {
-    "value": 1,
-    "type": "hora"
+      "value": 1,
+      "type": "hora"
     },
     {
-    "value": 25,
-    "type": "tibares"
+      "value": 25,
+      "type": "tibares"
     }
   ]
 }

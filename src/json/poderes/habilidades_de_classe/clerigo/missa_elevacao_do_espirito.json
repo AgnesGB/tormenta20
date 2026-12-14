@@ -3,8 +3,8 @@
   "name": "Missa: Elevação do Espírito",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_clerigo",
-  "description": "Você inflama a determinação dos ouvintes. Os participantes recebem pontos de mana temporários em um valor igual ao seu bônus de Sabedoria.",
-  "requirements": null,
+  "description": "Os participantes recebem pontos de mana temporários em um valor igual a sua Sabedoria.",
+  "requirements": [],
   "effects": [
     {
       "type": "PM_bonus_attr",
@@ -18,12 +18,12 @@
   ],
   "costs": [
     {
-    "value": 1,
-    "type": "hora"
+      "value": 1,
+      "type": "hora"
     },
     {
-    "value": 25,
-    "type": "tibares"
+      "value": 25,
+      "type": "tibares"
     }
   ]
 }

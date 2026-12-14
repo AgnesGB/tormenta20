@@ -3,7 +3,7 @@
   "name": "Força da Devoção",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_clerigo",
-  "description": "Quando você lança uma magia de clérigo, sua CD aumenta em +1 para cada dois poderes concedidos de sua divindade que você possui. Pré-requisito: 6º nível de clérigo.",
+  "description": "Quando você lança uma magia de clérigo, sua CD aumenta em +1 para cada dois poderes concedidos de sua divindade que você possui.",
   "requirements": [
     {
       "type": "character_lvl",
@@ -19,5 +19,6 @@
       "applies_to": "magias_de_clerigo"
     }
   ],
+  "costs": null,
   "livro": "herois_de_arton"
 }
