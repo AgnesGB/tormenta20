@@ -51,6 +51,12 @@ RSpec.describe "dados do Paladino" do
     expect(hard("investida_sagrada")).to contain_exactly(requer("montaria_sagrada"), nivel(10))
   end
 
+  it "Mensagem de Paz (paladino de Marah, Deuses de Arton p. 30): ação padrão e 1 PM, fora da lista de poderes" do
+    expect([pm("mensagem_de_paz"), acao("mensagem_de_paz")]).to eq([1, ["acao_padrao"]])
+    expect(poder("mensagem_de_paz").description).to include("Diplomacia oposto ao teste de Vontade", "A cada quatro níveis")
+    expect(paladino.powers).not_to include("mensagem_de_paz")
+  end
+
   it "os 13 Julgamentos Divinos são ação de movimento" do
     expect(julgamentos.size).to eq(13)
     julgamentos.each { |id| expect(acao(id)).to eq(["acao_de_movimento"]), id }
