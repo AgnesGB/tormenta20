@@ -8,7 +8,12 @@
   "effects": [
     {
       "type": "learn_magic",
-      "value": 2
+      "value": 2,
+      "magic_type": [
+        "arcana",
+        "divina"
+      ],
+      "schools": "escolas_que_sabe_usar"
     }
   ]
 }

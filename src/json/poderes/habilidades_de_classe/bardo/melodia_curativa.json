@@ -1,9 +1,9 @@
 {
   "id": "melodia_curativa",
-  "name": "Melodia Curativa",
+  "name": "Música: Melodia Curativa",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_bardo",
-  "description": "Você pode gastar uma ação padrão e 1 PM para gerar um efeito curativo. Você e todos os seus aliados em alcance curto recuperam 1d6 PV. Para cada 2 PM extras que você gastar, cura +1d6 PV (ou seja, pode gastar 3 PM para recuperar 2d6 PV, 5 PM para recuperar 3d6 PV e assim por diante).",
+  "description": "Criaturas a sua escolha no alcance recuperam 1d6 PV. Quando usa esta habilidade, você pode gastar mais pontos de mana. Para cada PM extra, aumente a cura em +1d6 PV.",
   "requirements": [
     {
       "type": "range",
@@ -18,18 +18,20 @@
   ],
   "effects": [
     {
-      "type": "PV_improvement",
-      "value": "1d6"
+      "type": "healing",
+      "value": "1d6",
+      "target": "criaturas_a_sua_escolha",
+      "range": "curto"
     }
   ],
   "costs": [
     {
-    "value": 1,
-    "type": "PM"
+      "value": 1,
+      "type": "PM"
     },
     {
-    "value": 1,
-    "type": "acao_padrao"
+      "value": 1,
+      "type": "acao_padrao"
     }
   ]
 }

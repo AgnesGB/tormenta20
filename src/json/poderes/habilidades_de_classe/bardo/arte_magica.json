@@ -3,7 +3,7 @@
   "name": "Arte Mágica",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_bardo",
-  "description": "Enquanto você estiver sob efeito de sua habilidade Inspiração, a CD para resistir a suas magias de bardo aumenta em +2",
+  "description": "Enquanto você estiver sob efeito de sua Inspiração, a CD para resistir a suas habilidades de bardo aumenta em +2.",
   "requirements": [
     {
       "type": "fearute_actived",

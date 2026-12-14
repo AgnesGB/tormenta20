@@ -3,7 +3,7 @@
   "name": "Golpe Elemental",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_bardo",
-  "description": "Enquanto estiver sob efeito de Inspiração, sempre que você acertar um ataque corpo a corpo, pode gastar 1 PM para causar 1d6 de dano adicional de ácido, eletricidade, fogo ou frio, a sua escolha. Para cada quatro níveis que possuir, pode gastar +1 PM para aumentar o dano em +1d6.",
+  "description": "Enquanto estiver sob efeito de Inspiração, sempre que você acertar um ataque corpo a corpo, pode gastar 1 PM para causar 1d6 de dano extra de ácido, eletricidade, fogo ou frio, a sua escolha. Para cada quatro níveis que possuir, pode gastar +1 PM para aumentar o dano em +1d6.",
   "requirements": [
     {
       "type": "fearute_actived",
@@ -19,18 +19,31 @@
       "type": "feature",
       "sub_type": "soft",
       "skill": "golpe_magico"
+    },
+    {
+      "type": "feature",
+      "sub_type": "hard",
+      "id": "golpe_magico"
     }
   ],
   "effects": [
     {
-      "type": "damage_improvement",
-      "value": "1d6"
+      "type": "extra_damage_on_hit",
+      "value": "1d6",
+      "damage_type": [
+        "acido",
+        "eletricidade",
+        "fogo",
+        "frio"
+      ],
+      "attack": "corpo_a_corpo",
+      "requirement": "sob_inspiracao"
     }
   ],
   "costs": [
     {
-    "value": 1,
-    "type": "PM"
+      "value": 1,
+      "type": "PM"
     }
   ]
 }

@@ -20,5 +20,11 @@
       "value": "pode_substituir_ataque_que_seja_parte_de_execucao_de_magia_ex_toque_chocante"
     }
   ],
+  "costs": [
+    {
+      "value": 1,
+      "type": "acao_padrao"
+    }
+  ],
   "livro": "herois_de_arton"
 }

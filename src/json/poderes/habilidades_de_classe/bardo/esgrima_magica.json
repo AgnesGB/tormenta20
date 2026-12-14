@@ -3,7 +3,7 @@
   "name": "Esgrima Mágica",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_bardo",
-  "description": "Sua arte mescla esgrima e magia, transformando dança em golpes. Enquanto estiver sob efeito de Inspiração, você pode substituir testes de Luta por testes de Atuação, mas apenas se estiver empunhando armas leves ou de uma mão.",
+  "description": "Sua arte mescla esgrima e magia, transformando dança em golpes. Se estiver sob efeito de Inspiração, você pode substituir testes de Luta por testes de Atuação, mas apenas para ataques com armas corpo a corpo leves ou de uma mão.",
   "requirements": [
     {
       "type": "fearute_actived",
@@ -13,7 +13,10 @@
     {
       "type": "weapon_type",
       "sub_type": "soft",
-      "weapon": ["leve", "uma_mao"]
+      "weapon": [
+        "leve",
+        "uma_mao"
+      ]
     }
   ],
   "effects": [

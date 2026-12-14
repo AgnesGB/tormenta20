@@ -1,9 +1,9 @@
 {
   "id": "cancao_assustadora",
-  "name": "Canção Assustadora",
+  "name": "Música: Canção Assustadora",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_bardo",
-  "description": "Você pode gastar uma ação padrão e 1 PM para forçar todas as criaturas a sua escolha em alcance curto a fazer um teste de Vontade (CD Car). Uma criatura que falhe fica abalada até o fim da cena. Uma criatura que passe se torna imune a esta habilidade até o fim do dia.",
+  "description": "Faça um teste de Atuação oposto pelo teste de Vontade de cada criatura a sua escolha dentro do alcance (você faz um único teste). Alvos que falhem ficam abalados até o fim da cena. Alvos que passem ficam imunes a este efeito por um dia.",
   "requirements": null,
   "effects": [
     {
@@ -14,12 +14,12 @@
   ],
   "costs": [
     {
-    "value": 1,
-    "type": "PM"
+      "value": 1,
+      "type": "PM"
     },
     {
-    "value": 1,
-    "type": "acao_padrao"
+      "value": 1,
+      "type": "acao_padrao"
     }
   ]
 }

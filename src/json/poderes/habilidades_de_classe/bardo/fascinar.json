@@ -1,9 +1,9 @@
 {
   "id": "fascinar",
-  "name": "Fascinar",
+  "name": "Música: Balada Fascinante",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_bardo",
-  "description": "Você pode gastar uma ação padrão e 1 PM para fascinar uma criatura a sua escolha em alcance curto. Faça um teste de Atuação oposto pelo teste de Vontade da criatura. Se você passar, ela fica fascinada enquanto você se concentrar (uma ação padrão por rodada). Se a criatura passar, fica imune a este efeito por um dia.",
+  "description": "Faça um teste de Atuação oposto pelo teste de Vontade de uma criatura no alcance. Se você passar, ela fica fascinada enquanto você se concentrar (uma ação padrão por rodada). Um alvo hostil ou envolvido em combate recebe +5 no teste de resistência e tem direito a um novo teste sempre que você se concentrar. Se a criatura passar, fica imune a este efeito por um dia.",
   "requirements": [
     {
       "type": "range",
@@ -25,12 +25,12 @@
   ],
   "costs": [
     {
-    "value": 1,
-    "type": "PM"
+      "value": 1,
+      "type": "PM"
     },
     {
-    "value": 1,
-    "type": "acao_padrao"
+      "value": 1,
+      "type": "acao_padrao"
     }
   ]
 }

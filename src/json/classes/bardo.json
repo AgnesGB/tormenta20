@@ -123,7 +123,27 @@
     "cancao_assustadora",
     "melodia_curativa",
     "parodia",
-    "prestidigitacao"
+    "prestidigitacao",
+    "acorde_mistico",
+    "acorde_poderoso",
+    "adereco_musical",
+    "apresentacao_impactante",
+    "balada_do_atirador",
+    "celebridade_artoniana",
+    "danca_acrobatica",
+    "espada_encantada",
+    "historia_de_acampamento",
+    "inspiracao_espirituosa",
+    "inspiracao_resoluta",
+    "inspiracao_revigorante",
+    "magia_performatica_bardo",
+    "mago_vermelho",
+    "musica_marcha_vitoriosa",
+    "musica_requiem_sombrio",
+    "musica_sonata_da_distracao",
+    "portas_da_fama",
+    "ressoar",
+    "triunfo_do_amor"
   ],
   "progression": [
     {

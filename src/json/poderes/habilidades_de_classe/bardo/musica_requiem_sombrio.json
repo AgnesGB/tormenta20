@@ -8,7 +8,7 @@
     {
       "type": "magic_school",
       "sub_type": "hard",
-      "school": "necromancia"
+      "school": "necro"
     }
   ],
   "effects": [
@@ -19,6 +19,16 @@
       "does_not_count_toward": "limite_de_parceiros",
       "max_simultaneous": "carisma",
       "duration": "cena"
+    }
+  ],
+  "costs": [
+    {
+      "value": 1,
+      "type": "PM"
+    },
+    {
+      "value": 1,
+      "type": "acao_padrao"
     }
   ],
   "livro": "herois_de_arton"

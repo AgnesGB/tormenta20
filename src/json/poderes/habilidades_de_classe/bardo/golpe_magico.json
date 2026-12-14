@@ -3,7 +3,7 @@
   "name": "Golpe Mágico",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_bardo",
-  "description": "Enquanto estiver sob efeito de Inspiração, sempre que você acertar um ataque corpo a corpo em um inimigo, recebe 2 PM temporários. Você pode ganhar um máximo de PM temporários por cena igual ao seu nível. PM temporários desaparecem no final da cena.",
+  "description": "Enquanto estiver sob efeito de Inspiração, sempre que você acertar um ataque corpo a corpo em um inimigo, recebe 2 PM temporários cumulativos. Você pode ganhar um máximo de PM temporários por cena igual ao seu nível. Esses pontos temporários desaparecem no final da cena.",
   "requirements": [
     {
       "type": "fearute_actived",
@@ -23,9 +23,12 @@
   ],
   "effects": [
     {
-      "type": "PM_improvement",
+      "type": "resource_gain",
+      "resource": "PM_temporario",
       "value": 2,
-      "duration": "cena"
+      "trigger": "acertar_ataque_corpo_a_corpo",
+      "limit": "nivel_por_cena",
+      "requirement": "sob_inspiracao"
     }
   ]
 }

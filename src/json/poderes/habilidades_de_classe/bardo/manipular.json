@@ -3,24 +3,32 @@
   "name": "Manipular",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_bardo",
-  "description": "Você pode gastar 1 PM para forçar uma criatura que esteja fascinada a fazer um teste de Vontade (CD Car). Se a criatura falhar, sofre o efeito da magia Enfeitiçar até o fim da cena. Se passar, fica imune a esta habilidade por um dia. Usar esta habilidade não conta como uma ameaça à criatura fascinada.",
+  "description": "Você pode gastar 1 PM para fazer uma criatura fascinada por você ficar enfeitiçada até o fim da cena (Von CD Car anula). Se a criatura passar, fica imune a este efeito por um dia. Usar esta habilidade não conta como ameaça à criatura fascinada.",
   "requirements": [
-    {
-      "type": "feature",
-      "sub_type": "hard",
-      "id": "fascinar"
-    },
     {
       "type": "codition_effect",
       "sub_type": "soft",
       "codition": "fascinada"
+    },
+    {
+      "type": "feature",
+      "sub_type": "hard",
+      "id": "fascinar"
     }
   ],
-  "effects": null,
+  "effects": [
+    {
+      "type": "condition",
+      "condition": "enfeiticada",
+      "duration": "cena",
+      "resistance": "vontade",
+      "CD": "carisma"
+    }
+  ],
   "costs": [
     {
-    "value": 1,
-    "type": "PM"
+      "value": 1,
+      "type": "PM"
     }
   ]
 }

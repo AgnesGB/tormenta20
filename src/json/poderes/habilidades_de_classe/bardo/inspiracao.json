@@ -3,12 +3,18 @@
   "name": "Inspiração",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_bardo",
-  "description": "Você pode gastar uma ação padrão e 2 PM para inspirar as pessoas com sua música (ou outro tipo de arte, como dança). Você e todos os seus aliados em alcance curto ganham +1 em testes de perícia até o fim da cena. A cada quatro níveis, pode gastar +2 PM para aumentar o bônus em +1.",
+  "description": "Você pode gastar uma ação padrão e 2 PM para inspirar as pessoas com sua arte. Você e todos os seus aliados em alcance curto ganham +1 em testes de perícia até o fim da cena. A cada quatro níveis, pode gastar +2 PM para aumentar o bônus em +1.",
   "requirements": [
-     {
+    {
       "type": "character_lvl",
       "sub_type": "soft",
-      "value": [1,5,9,13,17]
+      "value": [
+        1,
+        5,
+        9,
+        13,
+        17
+      ]
     }
   ],
   "effects": [
@@ -20,12 +26,12 @@
   ],
   "costs": [
     {
-    "value": 2,
-    "type": "PM"
+      "value": 2,
+      "type": "PM"
     },
     {
-    "value": 1,
-    "type": "acao_padrao"
+      "value": 1,
+      "type": "acao_padrao"
     }
   ]
 }

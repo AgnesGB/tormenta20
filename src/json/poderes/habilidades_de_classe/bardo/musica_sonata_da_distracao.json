@@ -15,5 +15,15 @@
       "on_success": "imune_por_1_dia"
     }
   ],
+  "costs": [
+    {
+      "value": 1,
+      "type": "PM"
+    },
+    {
+      "value": 1,
+      "type": "acao_padrao"
+    }
+  ],
   "livro": "herois_de_arton"
 }

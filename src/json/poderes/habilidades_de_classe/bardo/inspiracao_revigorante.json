@@ -4,13 +4,7 @@
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_bardo",
   "description": "Quando você usa Inspiração, você e seus aliados recebem uma quantidade de PV temporários igual a 5 vezes o bônus fornecido.",
-  "requirements": [
-    {
-      "type": "feature",
-      "sub_type": "hard",
-      "id": "inspiracao"
-    }
-  ],
+  "requirements": null,
   "effects": [
     {
       "type": "resource_gain",

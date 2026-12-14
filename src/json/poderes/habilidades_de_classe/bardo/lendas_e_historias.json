@@ -3,25 +3,30 @@
   "name": "Lendas e Histórias",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_bardo",
-  "description": "Você possui um acervo mental de relatos, canções e folclore, sendo um arquivo vivo de assuntos gerais. Além de outros benefícios a critério do mestre, você pode gastar 1 PM para rolar novamente um teste recém realizado de Conhecimento, Misticismo, Nobreza ou Religião para informação, identificar criaturas ou identificar itens mágicos.",
+  "description": "Você é um arquivo vivo de relatos, canções e folclore. Além de outros benefícios a critério do mestre, pode gastar 1 PM para rolar novamente um teste recém realizado de Conhecimento, Misticismo, Nobreza ou Religião para informação, identificar criaturas ou identificar itens mágicos.",
   "requirements": [
     {
       "type": "attr_value",
       "sub_type": "hard",
       "attr": "int",
-      "value": 13
+      "value": 1
     }
   ],
   "effects": [
     {
       "type": "reroll_skill_teste",
-      "skill": ["conhecimento", "misticismo", "nobreza", "religiao"]
+      "skill": [
+        "conhecimento",
+        "misticismo",
+        "nobreza",
+        "religiao"
+      ]
     }
   ],
   "costs": [
     {
-    "value": 1,
-    "type": "PM"
+      "value": 1,
+      "type": "PM"
     }
   ]
 }

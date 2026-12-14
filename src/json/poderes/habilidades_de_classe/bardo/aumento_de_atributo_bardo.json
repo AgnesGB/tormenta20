@@ -7,8 +7,8 @@
   "requirements": null,
   "effects": [
     {
-      "type": "skill_improvement",
-      "value": 2
+      "type": "attribute_increase",
+      "value": 1
     }
   ]
 }
