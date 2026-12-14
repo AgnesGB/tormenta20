@@ -19,8 +19,12 @@
   ],
   "costs": [
     {
-    "value": 5,
-    "type": "PM"
+      "value": 5,
+      "type": "PM"
+    },
+    {
+      "value": 1,
+      "type": "acao_de_movimento"
     }
   ]
 }

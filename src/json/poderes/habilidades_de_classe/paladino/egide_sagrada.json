@@ -1,0 +1,26 @@
+{
+  "id": "egide_sagrada",
+  "name": "Égide Sagrada",
+  "type": "habilidade_de_classe",
+  "sub_type": "poder_de_paladino",
+  "description": "Você pode gastar uma ação de movimento e 2 PM para recobrir de energia seu escudo ou símbolo sagrado. Até o fim da cena, você e todos os aliados adjacentes recebem um bônus na Defesa igual ao seu Carisma. A partir do 11º nível, você pode gastar 5 PM para rolar novamente um teste de resistência contra uma magia recém lançada contra você. Se você passar no teste de resistência e a magia tiver você como único alvo, ela é revertida de volta ao conjurador (que se torna o novo alvo da magia; todas as demais características da magia, incluindo CD do teste de resistência, se mantêm).",
+  "requirements": [],
+  "effects": [
+    {
+      "type": "defense_improvement",
+      "value": "carisma",
+      "target": "voce_e_aliados_adjacentes",
+      "duration": "cena"
+    }
+  ],
+  "costs": [
+    {
+      "value": 2,
+      "type": "PM"
+    },
+    {
+      "value": 1,
+      "type": "acao_de_movimento"
+    }
+  ]
+}

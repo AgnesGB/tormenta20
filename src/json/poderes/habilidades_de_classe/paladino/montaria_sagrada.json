@@ -1,0 +1,27 @@
+{
+  "id": "montaria_sagrada",
+  "name": "Montaria Sagrada",
+  "type": "habilidade_de_classe",
+  "sub_type": "poder_de_paladino",
+  "description": "Você pode gastar uma ação de movimento e 2 PM para invocar uma montaria sagrada. Ela aparece com um brilho de luz dourada ao seu lado e fica até o fim da cena, quando desaparece de volta para o mundo divino de onde veio. Normalmente será um cavalo de guerra para paladinos de tamanho Médio ou um pônei para Pequenos. Você e sua montaria têm um vínculo mental, sendo sempre capazes de entender um ao outro (não é preciso fazer testes de Adestramento). Ela fornece os benefícios de um parceiro veterano de seu tipo. No 11º nível, passa a fornecer os benefícios de um parceiro mestre. Uma montaria cumpre qualquer ordem sua, mesmo que signifique arriscar a vida. Se a montaria sagrada morrer, você fica atordoado por uma rodada. Você pode invocar uma nova montaria após um dia de prece e meditação.",
+  "requirements": [],
+  "effects": [
+    {
+      "type": "summon_partner",
+      "partner": "montaria",
+      "rank": "veterano",
+      "rank_at_level_11": "mestre",
+      "duration": "cena"
+    }
+  ],
+  "costs": [
+    {
+      "value": 2,
+      "type": "PM"
+    },
+    {
+      "value": 1,
+      "type": "acao_de_movimento"
+    }
+  ]
+}

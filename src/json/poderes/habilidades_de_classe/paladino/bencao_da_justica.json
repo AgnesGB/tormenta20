@@ -1,16 +1,18 @@
 {
   "id": "bencao_da_justica",
-  "name": "Benção da Justiça",
+  "name": "Bênção da Justiça",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_paladino",
-  "description": "No 5º nível, escolha entre égide sagrada e montaria sagrada. Uma vez feita, esta escolha não pode ser mudada.\nÉgide Sagrada. Você pode gastar uma ação de movimento e 2 PM para recobrir de energia seu escudo ou símbolo sagrado. Até o fim da cena, você e todos os aliados adjacentes recebem um bônus na Defesa igual ao seu bônus de Carisma. A partir do 11º nível, você pode gastar 5 PM para receber o mesmo bônus num teste de resistência contra uma magia recém lançada contra você. Se você passar no teste de resistência e a magia tiver você comoúnico alvo, ela é revertida de volta ao conjurador (que se torna o novo alvo da magia; todas as demais características da magia, incluindo CD do teste de resistência, se mantêm). e\nMontaria Sagrada. Você pode gastar uma ação de movimento e 2 PM para invocar uma montaria sagrada. Veja o quadro para mais detalhes.",
-  "requirements": [
-     {
-      "type": "character_lvl",
-      "sub_type": "hard",
-      "value": 5
+  "description": "No 5º nível, escolha entre égide sagrada e montaria sagrada. Uma vez feita, esta escolha não pode ser mudada.",
+  "requirements": [],
+  "effects": [
+    {
+      "type": "choose_feature",
+      "options": [
+        "egide_sagrada",
+        "montaria_sagrada"
+      ]
     }
   ],
-  "effects": "ver_texto",
-  "costs": "ver_texto"
+  "costs": []
 }

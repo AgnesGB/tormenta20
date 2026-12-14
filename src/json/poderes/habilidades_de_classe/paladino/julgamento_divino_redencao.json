@@ -12,6 +12,11 @@
       "note": "apenas_com_o_aprimoramento_que_divide_o_dano_entre_o_alvo_e_voce_sem_precisar_cumprir_requisito_de_circulo"
     }
   ],
-  "costs": null,
+  "costs": [
+    {
+      "value": 1,
+      "type": "acao_de_movimento"
+    }
+  ],
   "livro": "herois_de_arton"
 }

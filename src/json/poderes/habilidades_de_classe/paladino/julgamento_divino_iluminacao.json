@@ -19,11 +19,6 @@
       "type": "range_target",
       "sub_type": "soft",
       "range": "curto"
-    },
-    {
-      "type": "caminho_do_arcanista",
-      "sub_type": "hard",
-      "id": ["bruxo", "mago"]
     }
   ],
   "effects": [
@@ -33,5 +28,10 @@
       "duration": "cena"
     }
   ],
-  "costs": null
+  "costs": [
+    {
+      "value": 1,
+      "type": "acao_de_movimento"
+    }
+  ]
 }

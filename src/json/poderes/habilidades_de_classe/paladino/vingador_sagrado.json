@@ -3,14 +3,8 @@
   "name": "Vingador Sagrado",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_paladino",
-  "description": "No 20º nível, você pode gastar uma ação completa e 10 PM para se cobrir de energia divina, assumindo a forma de um vingador sagrado até o fim da cena. Nesta forma, você recebe deslocamento de voo 18m, resistência a dano 20 e soma seu modificador de Carisma em seus testes de ataque e rolagens de dano corpo a corpo.",
-  "requirements": [
-     {
-      "type": "character_lvl",
-      "sub_type": "hard",
-      "value": 20
-    }
-  ],
+  "description": "No 20º nível, você pode gastar uma ação completa e 10 PM para se cobrir de energia divina, assumindo a forma de um vingador sagrado até o fim da cena. Nesta forma, você recebe deslocamento de voo 18m e redução de dano 20. Além disso, seu Golpe Divino tem seu custo reduzido à metade e causa mais dois dados de dano.",
+  "requirements": [],
   "effects": [
     {
       "type": "damage_resistance",
@@ -21,21 +15,24 @@
       "value": 18
     },
     {
-      "type": "add_attack_attr",
-      "attr": "car"
+      "type": "reduce_PM_cost",
+      "value": "metade",
+      "feature": "golpe_divino"
     },
     {
-      "type": "add_damage_attr",
-      "attr": "car"
+      "type": "damage_improvement",
+      "value": "mais_dois_dados",
+      "feature": "golpe_divino"
     }
   ],
   "costs": [
     {
-    "value": 10,
-    "type": "PM"
+      "value": 10,
+      "type": "PM"
     },
     {
-    "type": "acao_completa"
+      "value": 1,
+      "type": "acao_completa"
     }
   ]
 }

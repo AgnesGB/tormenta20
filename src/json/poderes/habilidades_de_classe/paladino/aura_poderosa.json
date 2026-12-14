@@ -3,9 +3,9 @@
   "name": "Aura Poderosa",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_paladino",
-  "description": "O alcance da sua aura aumenta para médio.",
+  "description": "O raio da sua aura aumenta para 30m.",
   "requirements": [
-     {
+    {
       "type": "character_lvl",
       "sub_type": "hard",
       "value": 6
@@ -14,7 +14,7 @@
   "effects": [
     {
       "type": "range_feature_improvement",
-      "range": "medio",
+      "range": "30m",
       "feature": "aura_sagrada"
     }
   ],

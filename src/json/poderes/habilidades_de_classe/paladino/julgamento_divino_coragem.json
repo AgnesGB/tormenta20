@@ -3,7 +3,7 @@
   "name": "Julgamento Divino: Coragem",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_paladino",
-  "description": "Você pode gastar 2 PM para inspirar coragem em uma criatura em alcance curto, incluindo você mesmo. A criatura fica imune a efeitos de medo e recebe +2 em testes de ataque contra alvos de ND maior que o nível dela.",
+  "description": "Você pode gastar 2 PM para inspirar coragem em uma criatura em alcance curto, incluindo você mesmo. A criatura fica imune a efeitos de medo e recebe +2 em testes de ataque contra o inimigo com maior ND na cena.",
   "requirements": [
     {
       "type": "range_target",
@@ -20,8 +20,12 @@
   ],
   "costs": [
     {
-    "value": 2,
-    "type": "PM"
+      "value": 2,
+      "type": "PM"
+    },
+    {
+      "value": 1,
+      "type": "acao_de_movimento"
     }
   ]
 }

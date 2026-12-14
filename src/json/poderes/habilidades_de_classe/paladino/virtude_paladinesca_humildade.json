@@ -1,9 +1,9 @@
 {
   "id": "virtude_paladinesca_humildade",
-  "name": "Virtude Paladinesca: Humildade.",
+  "name": "Virtude Paladinesca: Humildade",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_paladino",
-  "description": "Na primeira rodada de um combate, você pode gastar uma ação completa para rezar e pedir orientação. Você recebe uma quantidade de PM temporários igual ao seu bônus de Carisma.",
+  "description": "Na primeira rodada de um combate, você pode gastar uma ação completa para rezar e pedir orientação. Você recebe uma quantidade de PM temporários igual ao seu Carisma (duram até o fim da cena).",
   "requirements": null,
   "effects": [
     {
@@ -15,7 +15,8 @@
   ],
   "costs": [
     {
-    "type": "acao_completa"
+      "value": 1,
+      "type": "acao_completa"
     }
   ]
 }

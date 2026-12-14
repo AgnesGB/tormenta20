@@ -3,12 +3,16 @@
   "name": "Arma Sagrada",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_paladino",
-  "description": "Se estiver empunhando a arma preferida de seu deus, o dado de dano que você rola por Golpe Divino aumenta para d12.",
+  "description": "Quando usa Golpe Divino para atacar com a arma preferida de sua divindade, o dado de dano que você rola por Golpe Divino aumenta para d12.",
   "requirements": [
     {
       "type": "devotee_of_divinity",
       "sub_type": "hard",
-      "divinity": "qualquer_uma_de_paladino_exceto_Lena_e_Marah"
+      "divinity": "qualquer",
+      "except": [
+        "lena",
+        "marah"
+      ]
     },
     {
       "type": "weapon_type",
