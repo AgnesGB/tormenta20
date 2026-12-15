@@ -3,7 +3,7 @@
   "name": "Investida Imprudente",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_barbaro",
-  "description": "Quando faz uma investida, você pode aumentar sua penalidade em Defesa pela investida para –5 para receber um bônus de +1d8 na rolagem de dano deste ataque.",
+  "description": "Quando faz uma investida, você pode aumentar sua penalidade na Defesa pela investida para –5 para receber um bônus de +1d12 na rolagem de dano deste ataque.",
   "requirements": [
     {
       "type": "manouver_attack",
@@ -12,12 +12,9 @@
   ],
   "effects": [
     {
-      "type": "defense_penalty",
-      "value": -5
-    },
-    {
-      "type": "damage_improvement",
-      "value": "+1d8"
+      "type": "charge_tradeoff",
+      "defense_penalty": -5,
+      "damage": "+1d12"
     }
   ]
 }

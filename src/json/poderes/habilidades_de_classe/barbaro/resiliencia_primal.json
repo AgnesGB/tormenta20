@@ -8,13 +8,21 @@
     {
       "type": "character_lvl",
       "sub_type": "soft",
-      "value": [5, 8, 11, 14, 17]
+      "value": [
+        5,
+        8,
+        11,
+        14,
+        17
+      ]
     }
   ],
   "effects": [
     {
-      "type": "RD_improvement",
-      "value": 3
+      "type": "class_damage_reduction",
+      "value": 3,
+      "every": 3,
+      "max": 15
     }
   ]
 }

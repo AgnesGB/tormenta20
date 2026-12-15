@@ -3,7 +3,7 @@
   "name": "Alma de Bronze",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_barbaro",
-  "description": "Quando entra em fúria, você recebe uma quantidade de pontos de vida temporários igual a metade do seu nível + mod. Força.",
+  "description": "Quando entra em fúria, você recebe uma quantidade de pontos de vida temporários igual a seu nível + sua Força.",
   "requirements": [
     {
       "type": "fearute_actived",
@@ -13,8 +13,9 @@
   ],
   "effects": [
     {
-      "type": "PV_improvement",
-      "value": "metade_do_lvl_mais_mod_de_forca"
+      "type": "temporary_pv",
+      "value": "nivel_mais_forca",
+      "trigger": "entrar_em_furia"
     }
   ]
 }

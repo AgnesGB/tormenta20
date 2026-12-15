@@ -3,23 +3,22 @@
   "name": "Crítico Brutal",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_barbaro",
-  "description": "Seu multiplicador de crítico com ataques corpo a corpo aumenta em +1. Por exemplo, se fizer um crítico com um machado de batalha, seu multiplicador será x4, em vez de x3.",
+  "description": "Seu multiplicador de crítico com armas corpo a corpo e de arremesso aumenta em +1. Por exemplo, seu multiplicador com um machado de batalha (normalmente x3) será x4.",
   "requirements": [
-     {
-      "type": "character_lvl",
-      "sub_type": "soft",
-      "value": 6
-    },
     {
-      "type": "weapon_type",
-      "sub_type": "soft",
-      "weapon": "corpo_a_corpo"
+      "type": "character_lvl",
+      "sub_type": "hard",
+      "value": 6
     }
   ],
   "effects": [
     {
-      "type": "critical_improvement",
-      "value": 1
+      "type": "critical_multiplier",
+      "value": 1,
+      "applies_to": [
+        "corpo_a_corpo",
+        "arremesso"
+      ]
     }
   ]
 }

@@ -8,9 +8,27 @@
     {
       "type": "character_lvl",
       "sub_type": "hard",
-      "value": [1, 9]
+      "value": [
+        1,
+        9
+      ]
     }
   ],
-  "effects": "ver_texto",
+  "effects": [
+    {
+      "type": "primitive_weapons",
+      "attack": 1,
+      "damage": 1,
+      "weapons": [
+        "adaga",
+        "azagaia",
+        "clava",
+        "funda",
+        "lanca",
+        "machadinha",
+        "tacape"
+      ]
+    }
+  ],
   "costs": null
 }

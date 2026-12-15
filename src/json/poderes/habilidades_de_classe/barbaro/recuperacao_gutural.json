@@ -11,10 +11,14 @@
       "id": "alma_de_bronze"
     },
     {
-      "type": "feature_group",
+      "type": "feature",
       "sub_type": "hard",
-      "group": "poder_de_brado",
-      "value": 1
+      "id": [
+        "brado_assustador",
+        "brado_assombroso",
+        "brado_retardante",
+        "brado_sismico"
+      ]
     }
   ],
   "effects": [

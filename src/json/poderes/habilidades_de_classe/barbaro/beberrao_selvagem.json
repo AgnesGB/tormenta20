@@ -26,5 +26,10 @@
       "duration": "cena"
     }
   ],
-  "livro": "herois_de_arton"
+  "livro": "herois_de_arton",
+  "costs": [
+    {
+      "type": "acao_de_movimento"
+    }
+  ]
 }

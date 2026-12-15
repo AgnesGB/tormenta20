@@ -16,11 +16,13 @@
       "id": "furia"
     }
   ],
-  "effects": "ver_texto",
-  "costs": [
+  "effects": [
     {
-      "value": 5,
-      "type": "PM"
+      "type": "fury_upgrade",
+      "pm": 5,
+      "fast_healing": 10,
+      "extra_unarmed_attack": true
     }
-  ]
+  ],
+  "costs": []
 }

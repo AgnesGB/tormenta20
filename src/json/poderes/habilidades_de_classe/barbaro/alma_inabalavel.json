@@ -20,9 +20,9 @@
     {
       "type": "condition_inflict",
       "condition": "abalado",
-      "duration": "1d4_rodadas",
+      "target_duration": "1d4_rodadas",
       "trigger": "passar_no_teste_com_fonte_sendo_criatura",
-      "save": "vontade_cd_resultado_do_teste"
+      "save": "vontade_cd_resultado_do_teste_de_intimidacao"
     }
   ],
   "costs": [

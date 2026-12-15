@@ -3,23 +3,25 @@
   "name": "Pele de Aço",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_barbaro",
-  "description": "O bônus de Pele de Ferro aumenta para +5.",
+  "description": "O bônus de Pele de Ferro aumenta para +8.",
   "requirements": [
-     {
-      "type": "character_lvl",
-      "sub_type": "soft",
-      "value": 8
-    },
     {
       "type": "feature",
       "sub_type": "hard",
       "id": "pele_de_ferro"
+    },
+    {
+      "type": "character_lvl",
+      "sub_type": "hard",
+      "value": 8
     }
   ],
   "effects": [
     {
       "type": "defense_improvement",
-      "value": 5
+      "value": 8,
+      "replaces": "pele_de_ferro",
+      "requirements": "sem_armadura_pesada"
     }
   ]
 }

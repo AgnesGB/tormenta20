@@ -45,6 +45,9 @@
     {
       "value": 2,
       "type": "PM"
+    },
+    {
+      "type": "acao_completa"
     }
   ],
   "livro": "herois_de_arton"

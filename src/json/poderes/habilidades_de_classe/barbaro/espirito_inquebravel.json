@@ -3,7 +3,7 @@
   "name": "Espírito Inquebrável",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_barbaro",
-  "description": "Enquanto está em fúria, você não fica inconsciente por estar com 0 ou menos pontos de vida (você ainda morre se chegar em um valor negativo igual à metade de seus PV máximos).",
+  "description": "Enquanto está em fúria, você não fica inconsciente por estar com 0 PV ou menos (você ainda morre se chegar em um valor negativo igual à metade de seus pontos de vida máximos).",
   "requirements": [
     {
       "type": "feature",
@@ -16,5 +16,5 @@
       "skill": "furia"
     }
   ],
-  "effects": "ver_texto"
+  "effects": []
 }

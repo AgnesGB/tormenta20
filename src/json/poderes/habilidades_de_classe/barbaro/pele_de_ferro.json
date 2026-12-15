@@ -3,18 +3,13 @@
   "name": "Pele de Ferro",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_barbaro",
-  "description": "Você recebe +2 na Defesa, mas apenas se não estiver usando armadura pesada.",
-  "requirements": [
-    {
-      "type": "armor_type",
-      "sub_type": "soft",
-      "armor": "leve"
-    }
-  ],
+  "description": "Você recebe +4 na Defesa, mas apenas se não estiver usando armadura pesada.",
+  "requirements": [],
   "effects": [
     {
       "type": "defense_improvement",
-      "value": 2
+      "value": 4,
+      "requirements": "sem_armadura_pesada"
     }
   ]
 }

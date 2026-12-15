@@ -3,18 +3,18 @@
   "name": "Vigor Primal",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_barbaro",
-  "description": "Você pode gastar uma ação de movimento e 1 PM para recuperar 1d12 pontos de vida. Para cada 2 PM extras que você gastar, cura +1d12 PV (pode gastar 3 PM para recuperar 2d12 PV, 5 PM para recuperar 3d12 PV e assim por diante).",
-  "requirements": null,
+  "description": "Você pode gastar uma ação de movimento e uma quantidade de PM limitada por sua Constituição. Para cada PM que gastar, você recupera 1d12 pontos de vida.",
+  "requirements": [],
   "effects": [
     {
       "type": "recover_life",
-      "value": "1d12"
+      "value": "1d12",
+      "per": "PM"
     }
   ],
   "costs": [
     {
-    "value": 1,
-    "type": "PM"
+      "type": "acao_de_movimento"
     }
   ]
 }

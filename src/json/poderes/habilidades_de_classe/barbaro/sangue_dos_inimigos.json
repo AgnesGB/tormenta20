@@ -13,12 +13,11 @@
   ],
   "effects": [
     {
-      "type": "attack_improvement",
-      "value": "1_por_critico_ou_inimigo_a_0_PV"
-    },
-    {
-      "type": "damage_improvement",
-      "value": "1_por_critico_ou_inimigo_a_0_PV"
+      "type": "stacking_bonus",
+      "attack": 1,
+      "damage": 1,
+      "limit": "nivel",
+      "trigger": "critico_ou_inimigo_a_0_pv_em_furia"
     }
   ]
 }

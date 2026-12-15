@@ -11,6 +11,17 @@
       "value": 2
     }
   ],
-  "effects": "ver_texto",
+  "effects": [
+    {
+      "type": "fury_discount",
+      "value": 1,
+      "requirements": "sem_armadura_e_arma_do_machado_de_pedra"
+    },
+    {
+      "type": "temporary_pv",
+      "value": "nivel_mais_constituicao",
+      "frequency": "uma_vez_por_cena"
+    }
+  ],
   "costs": null
 }

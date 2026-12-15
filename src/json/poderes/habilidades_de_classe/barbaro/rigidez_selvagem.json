@@ -4,7 +4,13 @@
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_barbaro",
   "description": "Enquanto está em fúria, você soma o bônus da fúria na Defesa, em Fortitude e em RD.",
-  "requirements": null,
+  "requirements": [
+    {
+      "type": "fearute_actived",
+      "sub_type": "soft",
+      "skill": "furia"
+    }
+  ],
   "effects": [
     {
       "type": "defense_improvement",

@@ -3,7 +3,7 @@
   "name": "Frenesi",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_barbaro",
-  "description": "Se estiver em fúria e usar a ação atacar para fazer um ataque corpo a corpo, você pode gastar 2 PM para fazer um ataque adicional.",
+  "description": "Uma vez por rodada, se estiver em fúria e usar a ação agredir para fazer um ataque corpo a corpo ou com uma arma de arremesso, você pode gastar 2 PM para fazer um ataque adicional.",
   "requirements": [
     {
       "type": "fearute_actived",
@@ -23,8 +23,8 @@
   ],
   "costs": [
     {
-    "value": 2,
-    "type": "PM"
+      "value": 2,
+      "type": "PM"
     }
   ]
 }

@@ -3,40 +3,31 @@
   "name": "Fúria",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_barbaro",
-  "description": "Você pode gastar 2 PM para invocar uma fúria selvagem, tornando-se temível em combate. Você recebe +2 em testes de ataque e rolagens de dano corpo a corpo, mas não pode fazer nenhuma ação que exija calma e concentração (como usar a perícia Furtividade ou lançar magias). A cada cinco níveis, pode gastar +2 PM para aumentar os bônus em +1./nA Fúria termina se, ao fim da rodada, você não tiver atacado nem sido alvo de um efeito (ataque, habilidade, magia...) hostil.",
+  "description": "Você pode gastar 2 PM para invocar uma fúria selvagem. Você recebe +2 em testes de ataque e rolagens de dano corpo a corpo, mas não pode fazer nenhuma ação que exija calma e concentração (como usar a perícia Furtividade ou lançar magias). A cada cinco níveis, pode gastar +1 PM para aumentar os bônus em +1.\nA Fúria termina se, ao fim da rodada, você não tiver atacado nem sido alvo de um efeito (ataque, habilidade, magia...) hostil.",
   "requirements": [
-     {
+    {
       "type": "character_lvl",
       "sub_type": "soft",
-      "value": [1, 6, 11, 16]
+      "value": [
+        1,
+        6,
+        11,
+        16
+      ]
     }
   ],
   "effects": [
     {
-      "type": "attack_improvment",
-      "value": 2,
-      "duration": "fim da rodada se você não tiver atacado nem sido alvo de um efeito hostil."
-    },
-    {
-      "type": "damage_improvement",
-      "value": 2,
-      "duration": "fim da rodada se você não tiver atacado nem sido alvo de um efeito hostil.",
-      "requirements": "dano_corpo_a_corpo"
-    },
-    {
-      "type": "switch_skill_attr",
-      "skill": "luta",
-      "attr": "des"
-    },
-    {
-      "type": "use_damage_attr",
-      "attr": "des"
+      "type": "fury",
+      "attack": 2,
+      "damage": 2,
+      "applies_to": "corpo_a_corpo"
     }
   ],
   "costs": [
     {
-    "value": 2,
-    "type": "PM"
+      "value": 2,
+      "type": "PM"
     }
   ]
 }

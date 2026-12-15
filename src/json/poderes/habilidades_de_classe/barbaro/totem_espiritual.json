@@ -3,19 +3,24 @@
   "name": "Totem Espiritual",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_barbaro",
-  "description": "Você soma seu bônus de Sabedoria no seu total de pontos de mana. Escolha um animal totêmico (veja o quadro). Você pode lançar uma magia definida pelo animal escolhido (atributo-chave Sabedoria).",
+  "description": "Você soma sua Sabedoria no seu total de pontos de mana. Escolha um animal totêmico (veja o quadro). Você aprende e pode lançar uma magia definida pelo animal escolhido (atributo-chave Sabedoria) e pode lançá-la mesmo em fúria.",
   "requirements": [
-     {
-      "type": "character_lvl",
-      "sub_type": "soft",
-      "value": 4
-    },
     {
       "type": "attr_value",
       "sub_type": "hard",
       "attr": "sab",
-      "value": 13
+      "value": 1
+    },
+    {
+      "type": "character_lvl",
+      "sub_type": "hard",
+      "value": 4
     }
   ],
-  "effects": "veja_texto"
+  "effects": [
+    {
+      "type": "totem",
+      "pm": "sabedoria"
+    }
+  ]
 }
