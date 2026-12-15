@@ -6,7 +6,18 @@
   "description": "Escolha duas perícias. Quando faz um teste de uma dessas perícias (exceto testes de ataque), você pode gastar 1 PM para rolar novamente esse teste, usando Religião. Você pode escolher este poder outras vezes para perícias diferentes.",
   "requirements": [],
   "effects": [
-    { "type": "ativado", "custo_pm": 1, "gatilho": "teste de uma das duas perícias escolhidas (exceto ataque)", "efeito": "rola novamente o teste usando Religião" }
+    {
+      "type": "ativado",
+      "custo_pm": 1,
+      "gatilho": "teste de uma das duas perícias escolhidas (exceto ataque)",
+      "efeito": "rola novamente o teste usando Religião"
+    }
+  ],
+  "costs": [
+    {
+      "value": 1,
+      "type": "PM"
+    }
   ],
   "livro": "deuses_de_arton"
 }

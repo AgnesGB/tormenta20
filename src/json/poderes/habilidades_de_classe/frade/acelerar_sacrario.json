@@ -5,10 +5,26 @@
   "sub_type": "poder_de_frade",
   "description": "Quando cria um sacrário, você pode gastar +2 PM para criá-lo como uma ação de movimento (em vez de uma ação padrão).",
   "requirements": [
-    { "type": "character_lvl", "sub_type": "hard", "value": 5, "note": "5º nível de frade" }
+    {
+      "type": "character_lvl",
+      "sub_type": "hard",
+      "value": 5,
+      "note": "5º nível de frade"
+    }
   ],
   "effects": [
-    { "type": "ativado", "gatilho": "criar um sacrário", "custo_pm_adicional": 2, "efeito": "ação de movimento em vez de padrão" }
+    {
+      "type": "ativado",
+      "gatilho": "criar um sacrário",
+      "custo_pm_adicional": 2,
+      "efeito": "ação de movimento em vez de padrão"
+    }
+  ],
+  "costs": [
+    {
+      "value": 2,
+      "type": "PM"
+    }
   ],
   "livro": "deuses_de_arton"
 }

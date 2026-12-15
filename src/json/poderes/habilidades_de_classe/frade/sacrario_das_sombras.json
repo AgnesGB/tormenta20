@@ -6,7 +6,19 @@
   "description": "A área do sacrário é coberta por sombras; criaturas dentro dela recebem camuflagem leve e, se forem mortos-vivos, também recebem +2 na Defesa e em testes de perícia. Segue as regras gerais de Sacrários.",
   "requirements": [],
   "effects": [
-    { "type": "sacrario", "efeito": "criaturas na área recebem camuflagem leve; mortos-vivos na área também recebem +2 na Defesa e em testes de perícia" }
+    {
+      "type": "sacrario",
+      "efeito": "criaturas na área recebem camuflagem leve; mortos-vivos na área também recebem +2 na Defesa e em testes de perícia"
+    }
+  ],
+  "costs": [
+    {
+      "value": 3,
+      "type": "PM"
+    },
+    {
+      "type": "acao_padrao"
+    }
   ],
   "livro": "deuses_de_arton"
 }
