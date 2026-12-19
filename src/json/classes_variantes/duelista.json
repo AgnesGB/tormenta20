@@ -13,7 +13,13 @@
         {
           "id": "duelo",
           "name": "Duelo",
-          "description": "Você pode gastar 2 PM para escolher um oponente em alcance curto e receber +2 em testes de ataque e rolagens de dano contra ele até o fim da cena. Se atacar outro oponente, o bônus termina. A cada cinco níveis, você pode gastar +1 PM para aumentar o bônus em +1 (máximo +5 no 17º nível)."
+          "description": "Você pode gastar 2 PM para escolher um oponente em alcance curto e receber +2 em testes de ataque e rolagens de dano contra ele até o fim da cena. Se atacar outro oponente, o bônus termina. A cada cinco níveis, você pode gastar +1 PM para aumentar o bônus em +1.",
+          "costs": [
+            {
+              "value": 2,
+              "type": "PM"
+            }
+          ]
         }
       ]
     },
@@ -26,7 +32,7 @@
         {
           "id": "escola_de_duelo",
           "name": "Escola de Duelo",
-          "description": "Escolha, permanentemente, uma escola: Ambidestra (empunhando duas armas, uma leve: +2 na Defesa e em Reflexos), Clássica (arma corpo a corpo em uma mão, nada na outra: +2 em rolagens de dano com essa arma), ou de Tiro (proficiência com armas de fogo leves e de uma mão; se já possuir, pode usar habilidades de bucaneiro de armas corpo a corpo leves/ágeis com elas)."
+          "description": "Escolha uma escola de duelo; uma vez feita, essa escolha não pode ser mudada. Escola Ambidestra: se estiver empunhando duas armas (e pelo menos uma delas for leve), você recebe +2 na Defesa e em Reflexos. Escola Clássica: se estiver usando uma arma corpo a corpo em uma das mãos e nada na outra, você recebe +2 em rolagens de dano com essa arma. Escola de Tiro: você recebe proficiência com armas de fogo leves e de uma mão; caso receba essa proficiência novamente, com essas armas você pode usar suas habilidades de bucaneiro normalmente usadas com armas corpo a corpo leves ou ágeis."
         }
       ]
     },
@@ -37,7 +43,13 @@
         {
           "id": "truques_de_capa",
           "name": "Truques de Capa",
-          "description": "Usando uma capa esvoaçante (ou item similar aprovado pelo mestre), pode gastar 2 PM e uma ação para gerar efeitos com ela."
+          "description": "Se estiver usando uma capa esvoaçante (ou outro item semelhante aprovado pelo mestre), você pode gastar 2 PM e a ação indicada para gerar um dos efeitos a seguir. Capa Inoportuna (livre): reduz a ação necessária para fintar em um passo até o fim do seu turno. Distração Oportuna (reação): quando faz um teste de Reflexos ou Vontade, você recebe +5 nesse teste. Efeito Dramático (livre): você recebe +5 em um teste de perícia baseada em Carisma feito nesse turno. Impulso (livre): você recebe deslocamento +9m e +5 em Acrobacia e Atletismo por 1 rodada. Paraquedas (reação): quando cai, você reduz o dano da queda em 6d6. Rasgar a Capa (reação): quando sofre dano, você reduz esse dano à metade; fazer isso destrói a capa.",
+          "costs": [
+            {
+              "value": 2,
+              "type": "PM"
+            }
+          ]
         }
       ]
     },
@@ -47,6 +59,32 @@
         "panache"
       ],
       "adiciona": []
+    },
+    {
+      "nivel": 10,
+      "remove": [
+        "evasao_aprimorada"
+      ],
+      "adiciona": [
+        {
+          "id": "tecnica_avancada",
+          "name": "Técnica Avançada",
+          "description": "Você aprende uma técnica de combate conforme sua escola de duelo. Você só pode usar esta habilidade se estiver usando sua escola. Escola Ambidestra: uma vez por rodada, se uma criatura atacá-lo e errar, você pode gastar 1 PM para fazer um ataque corpo a corpo contra essa criatura (desde que ela esteja em seu alcance). Escola Clássica: o dano de sua escola aumenta para +5; além disso, uma vez por rodada, quando usa a ação agredir, você pode gastar 1 PM e, se pelo menos um de seus ataques for um acerto crítico, pode fazer um ataque adicional nessa ação. Escola de Tiro: seu dano com armas de fogo aumenta em um passo e seu alcance com essas armas aumenta em uma categoria (de curto para médio, de médio para longo)."
+        }
+      ]
+    },
+    {
+      "nivel": 20,
+      "remove": [
+        "sorte_de_nimb"
+      ],
+      "adiciona": [
+        {
+          "id": "duelista_lendario",
+          "name": "Duelista Lendário",
+          "description": "Seu domínio de sua escola atinge o ápice. Quando faz um ataque utilizando sua escola de duelo, você pode gastar 1 PM para rolá-lo novamente. Quando um oponente o ataca enquanto você está usando sua escola de duelo, você pode gastar 1 PM para forçá-lo a rolar o teste novamente (apenas uma vez por ataque)."
+        }
+      ]
     }
   ],
   "livro": "herois_de_arton"

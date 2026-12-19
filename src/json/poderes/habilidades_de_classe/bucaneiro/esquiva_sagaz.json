@@ -3,18 +3,33 @@
   "name": "Esquiva Sagaz",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_bucaneiro",
-  "description": "No 3º nível, você recebe +1 na Defesa. Esse bônus aumenta em +1 a cada quatro níveis. Esta habilidade exige liberdade de movimentos; você não pode usá-la se estiver de armadura pesada ou na condição imóvel.",
+  "description": "No 3º nível, você recebe +1 na Defesa e em Reflexos. Esse bônus aumenta em +1 a cada quatro níveis. Esta habilidade exige liberdade de movimentos; você não pode usá-la se estiver de armadura pesada ou na condição imóvel.",
   "requirements": [
-     {
+    {
       "type": "character_lvl",
-      "sub_type": "hard",
-      "value": [3,7,11,15,19]
+      "sub_type": "soft",
+      "value": [
+        3,
+        7,
+        11,
+        15,
+        19
+      ]
+    },
+    {
+      "type": "free_moviment",
+      "sub_type": "soft"
     }
   ],
   "effects": [
     {
-      "type": "defense_improvement",
-      "value": 1
+      "type": "cunning_dodge",
+      "value": 1,
+      "every_levels": 4,
+      "applies_to": [
+        "defesa",
+        "reflexos"
+      ]
     }
   ],
   "costs": null

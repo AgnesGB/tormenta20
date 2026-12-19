@@ -3,15 +3,15 @@
   "name": "Folião",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_bucaneiro",
-  "description": "Você tem facilidade em criar amizades durante festas, de noitadas em tavernas a bailes na corte. O mestre define exatamente o que você pode fazer com este poder. Como regra geral, a atitude de todas as pessoas em relação a você durante uma festa melhora em uma categoria.",
+  "description": "Você sabe fazer amizades durante festas, de noitadas em tavernas a bailes na corte. Nesses locais, você recebe +2 em testes de perícias de Carisma e a atitude de todas as pessoas em relação a você melhora em uma categoria.",
   "requirements": [
     {
       "type": "attr_value",
       "sub_type": "hard",
       "attr": "car",
-      "value": 13
+      "value": 1
     }
   ],
-  "effects": "definido_pelo_mestre",
+  "effects": null,
   "costs": null
 }

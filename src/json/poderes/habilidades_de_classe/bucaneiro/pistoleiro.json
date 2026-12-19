@@ -13,9 +13,13 @@
   ],
   "effects": [
     {
+      "type": "proficiency",
+      "weapons": "armas_de_fogo"
+    },
+    {
       "type": "damage_improvement",
       "value": 2,
-      "duration": "permanent"
+      "weapon": "fogo"
     }
   ],
   "costs": null

@@ -3,12 +3,15 @@
   "name": "Aparar",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_bucaneiro",
-  "description": "Uma vez por rodada, quando é atingido por um ataque corpo a corpo, você pode gastar 1 PM para apará-lo. Faça um teste de ataque. Se o resultado do seu teste for maior que o do oponente, você evita o ataque. Você só pode usar este poder se estiver usando uma arma leve ou ágil.",
+  "description": "Uma vez por rodada, quando é atingido por um ataque, você pode gastar 1 PM para fazer um teste de ataque com bônus igual ao seu nível (além do normal). Se o resultado do seu teste for maior que o do oponente, você evita o ataque. Você só pode usar este poder se estiver usando uma arma corpo a corpo leve ou ágil.",
   "requirements": [
     {
       "type": "weapon_type",
       "sub_type": "soft",
-      "weapon": ["leve", "agil"]
+      "weapon": [
+        "leve",
+        "agil"
+      ]
     },
     {
       "type": "feature",
@@ -16,11 +19,17 @@
       "id": "esgrimista"
     }
   ],
-  "effects": null,
+  "effects": [
+    {
+      "type": "parry",
+      "attack_bonus": "nivel",
+      "frequency": "uma_vez_por_rodada"
+    }
+  ],
   "costs": [
     {
-    "value": 1,
-    "type": "PM"
+      "value": 1,
+      "type": "PM"
     }
   ]
 }

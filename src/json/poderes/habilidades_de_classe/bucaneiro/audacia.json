@@ -3,7 +3,7 @@
   "name": "Audácia",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_bucaneiro",
-  "description": "Quando faz um teste de perícia, você pode gastar 2 PM para receber um bônus igual ao seu modificador de Carisma no teste. Você não pode usar esta habilidade em testes de ataque.",
+  "description": "Quando faz um teste de perícia, você pode gastar 2 PM para somar seu Carisma no teste. Você não pode usar esta habilidade em testes de ataque.",
   "requirements": [
     {
       "type": "test_type",
@@ -19,8 +19,8 @@
   ],
   "costs": [
     {
-    "value": 2,
-    "type": "PM"
+      "value": 2,
+      "type": "PM"
     }
   ]
 }

@@ -3,13 +3,18 @@
   "name": "Pernas do Mar",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_bucaneiro",
-  "description": "Você está acostumado à superfície oscilante do convés. Você recebe +2 em Acrobacia e Atletismo e não fica desprevenido quando está se equilibrando ou escalando.",
+  "description": "Você recebe +2 em Acrobacia e Atletismo. Além disso, quando está se equilibrando ou escalando, você não fica desprevenido e seu deslocamento não é reduzido à metade.",
   "requirements": null,
   "effects": [
     {
       "type": "skill_improvement",
-      "value": 2,
-      "duration": ["acrobacia", "atletismo"]
+      "skill": "acrobacia",
+      "value": 2
+    },
+    {
+      "type": "skill_improvement",
+      "skill": "atletismo",
+      "value": 2
     }
   ],
   "costs": null

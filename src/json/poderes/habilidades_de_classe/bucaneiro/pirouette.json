@@ -19,5 +19,10 @@
       "effect": "mais_5_na_defesa_por_1_rodada"
     }
   ],
-  "livro": "herois_de_arton"
+  "livro": "herois_de_arton",
+  "costs": [
+    {
+      "type": "acao_de_movimento"
+    }
+  ]
 }

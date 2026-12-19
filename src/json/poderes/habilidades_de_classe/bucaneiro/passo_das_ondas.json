@@ -1,6 +1,6 @@
 {
   "id": "passo_das_ondas",
-  "name": "Passo Das Ondas",
+  "name": "Passo das Ondas",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_bucaneiro",
   "description": "Uma vez por rodada, quando acerta um ataque em um inimigo, você pode gastar 2 PM para se mover até a metade do seu deslocamento. Esse deslocamento ignora terreno difícil e não ativa reações dos inimigos (como pelo poder Ataque Reflexo). Pré-requisito: Pernas do Mar.",

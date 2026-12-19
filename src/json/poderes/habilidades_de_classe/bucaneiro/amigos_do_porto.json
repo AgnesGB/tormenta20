@@ -1,27 +1,22 @@
 {
   "id": "amigos_do_porto",
-  "name": "Amigo do Porto",
+  "name": "Amigos no Porto",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_bucaneiro",
-  "description": "Quando chega em uma comunidade portuária, você pode gastar 2 PM para fazer um teste de Carisma (CD 10). Se passar, encontra um amigo para o qual pode pedir um favor (veja a perícia Diplomacia) ou que pode ajudá-lo como um aliado por uma cena.",
+  "description": "Quando chega em uma comunidade portuária, você pode fazer um teste de Carisma (CD 10). Se passar, encontra um amigo para o qual pode pedir um favor ou que pode ajudá-lo como parceiro veterano de um tipo a sua escolha por um dia.",
   "requirements": [
-     {
-      "type": "character_lvl",
-      "sub_type": "hard",
-      "value": 6
-    },
     {
       "type": "attr_value",
       "sub_type": "hard",
       "attr": "car",
-      "value": 13
+      "value": 1
+    },
+    {
+      "type": "character_lvl",
+      "sub_type": "hard",
+      "value": 6
     }
   ],
-  "effects": null, 
-  "costs": [
-    {
-    "value": 2,
-    "type": "PM"
-    }
-  ]
+  "effects": null,
+  "costs": []
 }

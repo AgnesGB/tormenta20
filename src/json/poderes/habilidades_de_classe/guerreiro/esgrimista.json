@@ -3,7 +3,7 @@
   "name": "Esgrimista",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_guerreiro",
-  "description": "Quando usa uma arma leve ou ágil,você soma seu bônus de Inteligência nas rolagens de dano (limitado pelo seu nível).",
+  "description": "Quando usa uma arma corpo a corpo leve ou ágil, você soma sua Inteligência nas rolagens de dano (limitado pelo seu nível).",
   "requirements": [
     {
       "type": "weapon_type",
@@ -14,7 +14,7 @@
       "type": "attr_value",
       "sub_type": "hard",
       "attr": "int",
-      "value": 13
+      "value": 1
     }
   ],
   "effects": [
