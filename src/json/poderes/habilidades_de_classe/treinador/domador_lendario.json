@@ -6,19 +6,14 @@
   "description": "Quando usa Domar Criatura, você pode gastar +2 PM para mudar os dados de dano para d12 e atingir todos os alvos dentro do alcance. Pré-requisitos: Domador Cativante, 17º nível de treinador.",
   "requirements": [
     {
-      "type": "character_lvl",
-      "sub_type": "hard",
-      "value": 17
-    },
-    {
-      "type": "fearute_actived",
-      "sub_type": "soft",
-      "feature": "domador_cativante"
-    },
-    {
       "type": "feature",
       "sub_type": "hard",
       "id": "domador_cativante"
+    },
+    {
+      "type": "character_lvl",
+      "sub_type": "hard",
+      "value": 17
     }
   ],
   "effects": [
@@ -39,5 +34,6 @@
       "value": 2,
       "type": "PM"
     }
-  ]
+  ],
+  "livro": "herois_de_arton"
 }

@@ -6,19 +6,10 @@
   "description": "Quando usa Direcionar, você pode aplicar o bônus ao próximo teste de perícia de outros melhores amigos com a mesma ação ao custo de +1 PM por amigo adicional. O bônus só afeta o teste se ele for feito até o fim do seu turno. Pré-requisito: Conquistar pelos Números.",
   "requirements": [
     {
-      "type": "character_lvl",
+      "type": "power_option",
       "sub_type": "hard",
-      "value": 5
-    },
-    {
-      "type": "fearute_actived",
-      "sub_type": "soft",
-      "feature": "treino_especializado"
-    },
-    {
-      "type": "feature",
-      "sub_type": "hard",
-      "id": "treino_especializado"
+      "power": "treino_especializado",
+      "option": "conquistar_pelos_numeros"
     }
   ],
   "effects": [
@@ -33,5 +24,6 @@
       }
     }
   ],
-  "costs": null
+  "costs": null,
+  "livro": "herois_de_arton"
 }

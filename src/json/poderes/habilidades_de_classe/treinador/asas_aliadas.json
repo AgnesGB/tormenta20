@@ -1,0 +1,23 @@
+{
+  "id": "asas_aliadas",
+  "name": "Asas Aliadas",
+  "type": "habilidade_de_classe",
+  "sub_type": "poder_de_treinador",
+  "description": "Uma vez por rodada, se você estiver em alcance curto de seu melhor amigo e ele usar deslocamento de voo, você pode pagar 1 PM para ser alçado aos céus. Se fizer isso, você se desloca para um quadrado desocupado no trajeto do amigo. Além disso, seu próximo ataque nesse turno conta como uma investida.",
+  "requirements": null,
+  "effects": [
+    {
+      "type": "extra_movement",
+      "trigger": "melhor_amigo_usa_deslocamento_de_voo",
+      "frequency": "1_por_rodada",
+      "note": "proximo_ataque_conta_como_investida"
+    }
+  ],
+  "costs": [
+    {
+      "value": 1,
+      "type": "PM"
+    }
+  ],
+  "livro": "herois_de_arton"
+}

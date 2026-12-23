@@ -3,17 +3,8 @@
   "name": "Coração Grande",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_treinador",
-  "description": "Seu limite de parceiros aumenta em +1. No 11º nível, esse limite aumenta em +1 novamente.",
-  "requirements": [
-    {
-      "type": "character_lvl",
-      "sub_type": "hard",
-      "value": [
-        2,
-        11
-      ]
-    }
-  ],
+  "description": "Seu limite de parceiros aumenta em +1. No 11º nível, esse limite aumenta em +1.",
+  "requirements": null,
   "effects": [
     {
       "type": "partner_limit_improvement",
@@ -29,5 +20,6 @@
       ]
     }
   ],
-  "costs": null
+  "costs": null,
+  "livro": "herois_de_arton"
 }

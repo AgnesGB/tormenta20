@@ -6,19 +6,10 @@
   "description": "Um de seus melhores amigos aprende um truque adicional. Você pode escolher este poder uma vez por patamar por amigo.",
   "requirements": [
     {
-      "type": "character_lvl",
+      "type": "per_tier_limit",
       "sub_type": "hard",
-      "value": 2
-    },
-    {
-      "type": "fearute_actived",
-      "sub_type": "soft",
-      "feature": "melhor_amigo"
-    },
-    {
-      "type": "feature",
-      "sub_type": "hard",
-      "id": "melhor_amigo"
+      "power": "ensinar_truque",
+      "per": "melhor_amigo"
     }
   ],
   "effects": [
@@ -28,5 +19,6 @@
       "frequency": "1_por_patamar_por_amigo"
     }
   ],
-  "costs": null
+  "costs": null,
+  "livro": "herois_de_arton"
 }

@@ -7,12 +7,10 @@
   "requirements": [
     {
       "type": "character_lvl",
-      "sub_type": "hard",
+      "sub_type": "soft",
       "value": [
         2,
-        5,
         6,
-        8,
         10,
         14,
         18
@@ -22,49 +20,23 @@
   "effects": [
     {
       "type": "damage",
-      "damage_type": "psiquico_nao_letal",
-      "value_progression": [
-        {
-          "level": 2,
-          "value": "2d8"
-        },
-        {
-          "level": 6,
-          "value": "4d8"
-        },
-        {
-          "level": 10,
-          "value": "6d8"
-        },
-        {
-          "level": 14,
-          "value": "8d8"
-        },
-        {
-          "level": 18,
-          "value": "10d8"
-        }
-      ],
-      "range": "curto",
-      "opposed_test": {
-        "attacker": "adestramento",
-        "defender": "vontade"
-      }
-    },
-    {
-      "type": "control_creature",
-      "control_duration_progression": [
-        {
-          "level": 5,
-          "duration": "cena",
-          "nd_max": "nivel_do_treinador"
-        },
-        {
-          "level": 8,
-          "duration": "dia",
-          "nd_max": "nivel_do_treinador_menos_3"
-        }
-      ]
+      "damage_type": "psiquico",
+      "lethal": "nao_letal",
+      "damage_by_level": {
+        "2": "2d8",
+        "6": "4d8",
+        "10": "6d8",
+        "14": "8d8",
+        "18": "10d8"
+      },
+      "extra_pm_per_step": 1,
+      "test": {
+        "skill": [
+          "adestramento"
+        ],
+        "opposed": "vontade"
+      },
+      "range": "curto"
     }
   ],
   "costs": [
@@ -73,8 +45,8 @@
       "type": "PM"
     },
     {
-      "value": 1,
       "type": "acao_de_movimento"
     }
-  ]
+  ],
+  "livro": "herois_de_arton"
 }

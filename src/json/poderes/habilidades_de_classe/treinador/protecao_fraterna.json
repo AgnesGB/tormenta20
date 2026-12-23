@@ -4,13 +4,7 @@
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_treinador",
   "description": "Quando você e/ou seu melhor amigo sofre um efeito que permite um teste de resistência, se ele estiver em alcance curto, você pode gastar 2 PM para coordenar seus esforços. Os dois fazem o teste de resistência, mas ambos usam o melhor resultado. Se um de vocês tiver uma habilidade que modifica o efeito por passar no teste de resistência (como Evasão), ambos são afetados por ela.",
-  "requirements": [
-    {
-      "type": "character_lvl",
-      "sub_type": "hard",
-      "value": 2
-    }
-  ],
+  "requirements": null,
   "effects": [
     {
       "type": "shared_saving_throw",
@@ -24,5 +18,6 @@
       "value": 2,
       "type": "PM"
     }
-  ]
+  ],
+  "livro": "herois_de_arton"
 }

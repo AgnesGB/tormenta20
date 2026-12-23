@@ -94,6 +94,7 @@
   ],
   "powers": [
     "amigo_divino",
+    "asas_aliadas",
     "aumento_de_atributo",
     "bom_garoto",
     "comando_defensivo",
@@ -144,15 +145,15 @@
     {
       "level": 5,
       "abilities": [
-        "poder_de_treinador",
-        "treino_especializado"
+        "treino_especializado",
+        "poder_de_treinador"
       ]
     },
     {
       "level": 6,
       "abilities": [
-        "poder_de_treinador",
-        "sincronia_de_combate"
+        "sincronia_de_combate",
+        "poder_de_treinador"
       ]
     },
     {
@@ -236,8 +237,8 @@
     {
       "level": 20,
       "abilities": [
-        "poder_de_treinador",
-        "sincronia_perfeita"
+        "sincronia_perfeita",
+        "poder_de_treinador"
       ]
     }
   ],

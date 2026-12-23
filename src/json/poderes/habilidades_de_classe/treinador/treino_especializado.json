@@ -12,5 +12,6 @@
     }
   ],
   "effects": "ver_texto",
-  "costs": null
+  "costs": null,
+  "livro": "herois_de_arton"
 }

@@ -4,13 +4,7 @@
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_treinador",
   "description": "Você pode gastar uma ação completa para fazer um teste de Adestramento em um melhor amigo adjacente. Ele recupera uma quantidade de PV igual ao resultado do teste. Você só pode usar este poder uma vez por dia num mesmo alvo.",
-  "requirements": [
-    {
-      "type": "character_lvl",
-      "sub_type": "hard",
-      "value": 2
-    }
-  ],
+  "requirements": null,
   "effects": [
     {
       "type": "healing",
@@ -21,8 +15,8 @@
   ],
   "costs": [
     {
-      "value": 1,
       "type": "acao_completa"
     }
-  ]
+  ],
+  "livro": "herois_de_arton"
 }

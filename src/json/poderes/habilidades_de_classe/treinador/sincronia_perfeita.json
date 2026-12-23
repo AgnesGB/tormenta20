@@ -30,8 +30,8 @@
       "type": "PM"
     },
     {
-      "value": 1,
       "type": "acao_de_movimento"
     }
-  ]
+  ],
+  "livro": "herois_de_arton"
 }

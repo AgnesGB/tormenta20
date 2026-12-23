@@ -4,13 +4,7 @@
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_treinador",
   "description": "Você pode se comunicar com criaturas não inteligentes (Int –4 ou –5) por meio de linguagem corporal e vocalizações. Você pode usar Adestramento com essas criaturas para mudar atitude e persuasão (Tormenta20, p. 118).",
-  "requirements": [
-    {
-      "type": "character_lvl",
-      "sub_type": "hard",
-      "value": 2
-    }
-  ],
+  "requirements": null,
   "effects": [
     {
       "type": "communication",
@@ -18,5 +12,6 @@
       "skill_use": "adestramento_para_atitude_e_persuasao"
     }
   ],
-  "costs": null
+  "costs": null,
+  "livro": "herois_de_arton"
 }

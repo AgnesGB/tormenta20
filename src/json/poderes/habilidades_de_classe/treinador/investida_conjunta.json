@@ -6,18 +6,8 @@
   "description": "Uma vez por rodada, quando um melhor amigo no qual você está montado faz uma investida, você pode gastar 2 PM para fazer um ataque corpo a corpo (que também conta como uma investida). Pré-requisito: melhor amigo montaria.",
   "requirements": [
     {
-      "type": "character_lvl",
-      "sub_type": "hard",
-      "value": 2
-    },
-    {
-      "type": "feature",
-      "sub_type": "hard",
-      "id": "melhor_amigo"
-    },
-    {
       "type": "mount",
-      "sub_type": "hard",
+      "sub_type": "soft",
       "value": "melhor_amigo_como_montaria"
     }
   ],
@@ -35,5 +25,6 @@
       "value": 2,
       "type": "PM"
     }
-  ]
+  ],
+  "livro": "herois_de_arton"
 }

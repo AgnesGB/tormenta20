@@ -20,5 +20,6 @@
       "frequency": "1_por_rodada"
     }
   ],
-  "costs": null
+  "costs": null,
+  "livro": "herois_de_arton"
 }
