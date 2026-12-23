@@ -23,6 +23,9 @@
     {
       "value": 1,
       "type": "PM"
+    },
+    {
+      "type": "acao_de_movimento"
     }
   ],
   "livro": "herois_de_arton"

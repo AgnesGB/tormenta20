@@ -3,8 +3,24 @@
   "name": "Armadilha: Rede",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_cacador",
-  "description": "Todas as criaturas na área devem fazer um teste de Reflexos (CD Sab) para não ficarem enredadas. Uma vítima pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo (CD 25). Além disso, a área ocupada pela rede é considerada terreno difícil.",
+  "description": "Todas as criaturas na área ficam enredadas e não podem sair da área. Uma vítima pode se libertar com uma ação padrão e um teste de Força ou Acrobacia (CD 25). Além disso, a área ocupada pela rede é considerada terreno difícil. Nesta armadilha você escolhe quantas criaturas precisam estar na área para ativá-la.",
   "requirements": null,
-  "effects": "ver_texto",
-  "costs": null
+  "effects": [
+    {
+      "type": "trap",
+      "condition": "enredada",
+      "escape": "forca_ou_acrobacia",
+      "dc": 25,
+      "terrain": "dificil"
+    }
+  ],
+  "costs": [
+    {
+      "value": 3,
+      "type": "PM"
+    },
+    {
+      "type": "acao_completa"
+    }
+  ]
 }

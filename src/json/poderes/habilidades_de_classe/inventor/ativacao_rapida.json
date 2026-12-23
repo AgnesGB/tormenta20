@@ -3,29 +3,30 @@
   "name": "Ativação Rápida",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_inventor",
-  "description": "Ao ativar uma engenhoca com ação padrão, você pode pagar 2 PM para ativá-la com uma ação de movimento, ao invés disto.",
+  "description": "Ao ativar uma engenhoca com ação padrão, você pode pagar 2 PM para ativá-la com uma ação de movimento, em vez disto.",
   "requirements": [
-     {
-      "type": "character_lvl",
-      "sub_type": "hard",
-      "value": 7
-    },
     {
       "type": "feature",
       "sub_type": "hard",
       "id": "engenhoqueiro"
+    },
+    {
+      "type": "character_lvl",
+      "sub_type": "hard",
+      "value": 7
     }
   ],
   "effects": [
     {
       "type": "switch_action_type",
-      "action": "movimento"
+      "action": "movimento",
+      "requirement": "engenhoca_de_acao_padrao"
     }
   ],
   "costs": [
     {
-    "value": 2,
-    "type": "PM"
+      "value": 2,
+      "type": "PM"
     }
   ]
 }

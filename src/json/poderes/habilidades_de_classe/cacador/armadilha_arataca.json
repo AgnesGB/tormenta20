@@ -3,18 +3,25 @@
   "name": "Armadilha: Arataca",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_cacador",
-  "description": "A vítima sofre 2d6 pontos de dano de perfuração e fica agarrada. Uma criatura agarrada pode escapar com uma ação padrão e um teste de Acrobacia ou Atletismo (CD Sab).",
+  "description": "A vítima sofre 2d6 pontos de dano de perfuração e fica agarrada. Uma criatura agarrada pode escapar com uma ação padrão e um teste de Força ou Acrobacia (CD Sab).",
   "requirements": null,
   "effects": [
     {
-      "type": "condition",
+      "type": "trap",
+      "damage": "2d6",
+      "damage_type": "perfuracao",
       "condition": "agarrada",
-      "duration": "ate_se_soltar"
-    },
-    {
-      "type": "damage_improvement",
-      "value": "2d6"
+      "escape": "forca_ou_acrobacia",
+      "dc": "sab"
     }
   ],
-  "costs": null
+  "costs": [
+    {
+      "value": 3,
+      "type": "PM"
+    },
+    {
+      "type": "acao_completa"
+    }
+  ]
 }

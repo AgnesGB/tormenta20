@@ -7,8 +7,13 @@
   "requirements": null,
   "effects": [
     {
-      "type": "PM_improvement",
-      "value": "2_por_10_pontos_no_teste_de_diplomacia_ou_intimidacao",
+      "type": "temporary_PM",
+      "value": 2,
+      "per": "10_pontos_no_teste",
+      "test": [
+        "diplomacia",
+        "intimidacao"
+      ],
       "duration": "cena",
       "requirement": "primeiro_turno_de_combate"
     }

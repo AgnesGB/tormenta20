@@ -3,7 +3,7 @@
   "name": "Catalisador Instável",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_inventor",
-  "description": "Você pode gastar uma ação completa e 3 PM para fabricar um item alquímico ou poção cuja fórmula conheça instantaneamente. O custo do item é reduzido à metade e você não precisa fazer o teste de Ofício (alquimia). Contudo, ele só dura até o fim da cena.",
+  "description": "Você pode gastar uma ação completa e 3 PM para fabricar um preparado alquímico ou poção cuja fórmula conheça instantaneamente. O custo do item é reduzido à metade e você não precisa fazer o teste de Ofício (alquimista), mas ele só dura até o fim da cena.",
   "requirements": [
     {
       "type": "feature",
@@ -14,7 +14,10 @@
   "effects": [
     {
       "type": "create_item",
-      "item": "pocao",
+      "item": [
+        "preparado_alquimico",
+        "pocao"
+      ],
       "action": "instantaneamente",
       "duration": "cena",
       "cost": "reduzido_a_metade"
@@ -22,11 +25,11 @@
   ],
   "costs": [
     {
-    "value": 3,
-    "type": "PM"
+      "value": 3,
+      "type": "PM"
     },
     {
-    "type": "acao_completa"
+      "type": "acao_completa"
     }
   ]
 }

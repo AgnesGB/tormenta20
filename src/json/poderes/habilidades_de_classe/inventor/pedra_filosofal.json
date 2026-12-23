@@ -3,7 +3,7 @@
   "name": "Pedra Filosofal",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_inventor",
-  "description": "No 20º nível, você recebe uma pedra filosofal, um material que combina alquimia, magia e sua própria energia vital em uma fórmula única. Enquanto estiver de posse dela, você tem Cura Acelerada 10 e, quando faz um teste de Fortitude, rola dois dados e usa o melhor resultado. Além disso, se você ou um aliado em alcance curto for reduzido a 0 PV ou morrer, você pode sacrificar sua pedra filosofal para salvar essa criatura: ela se estilhaça em uma explosão de energia positiva que fornece ao alvo o efeito básico da magia Segunda Chance (com o efeito adicional de reconstruir o corpo do alvo, caso tenha sido destruído ou desintegrado). Você só pode ter uma pedra filosofal por vez; se perdê-la, pode fabricar outra com uma semana de trabalho e o gasto de T$ 18.000.",
+  "description": "No 20º nível, você recebe uma pedra filosofal, um material que combina alquimia, magia e sua própria energia vital em uma fórmula única. Enquanto estiver de posse de sua pedra filosofal, você tem Cura Acelerada 10 e, quando faz um teste de Fortitude, rola dois dados e usa o melhor resultado. Além disso, se você ou um aliado em alcance curto for reduzido a 0 PV ou morrer, você pode sacrificar sua pedra filosofal para salvar essa criatura. A pedra se estilhaça em uma explosão de energia positiva que fornece ao alvo o efeito básico da magia Segunda Chance (com o efeito adicional de reconstruir o corpo do alvo, caso tenha sido destruído ou desintegrado). Você só pode ter uma pedra filosofal por vez; se perdê-la, pode fabricar outra com uma semana de trabalho e o gasto de T$ 18.000.",
   "requirements": [
     {
       "type": "character_lvl",
@@ -11,6 +11,21 @@
       "value": 20
     }
   ],
-  "effects": "ver_texto",
-  "costs": null
+  "effects": [
+    {
+      "type": "fast_healing",
+      "value": 10
+    },
+    {
+      "type": "roll_twice",
+      "skill": "fortitude"
+    },
+    {
+      "type": "sacrifice_item",
+      "effect": "segunda_chance",
+      "range": "curto"
+    }
+  ],
+  "costs": null,
+  "livro": "herois_de_arton"
 }

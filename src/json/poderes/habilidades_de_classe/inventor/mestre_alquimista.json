@@ -6,20 +6,26 @@
   "description": "Você pode fabricar poções com fórmulas que conheça de qualquer círculo.",
   "requirements": [
     {
-      "type": "character_lvl",
+      "type": "attr_value",
       "sub_type": "hard",
-      "value": 10
+      "attr": "int",
+      "value": 3
     },
     {
       "type": "attr_value",
       "sub_type": "hard",
-      "attr": ["int", "sab"],
-      "value": 17
+      "attr": "sab",
+      "value": 3
     },
     {
       "type": "feature",
       "sub_type": "hard",
       "id": "alquimista_iniciado"
+    },
+    {
+      "type": "character_lvl",
+      "sub_type": "hard",
+      "value": 10
     }
   ],
   "effects": [

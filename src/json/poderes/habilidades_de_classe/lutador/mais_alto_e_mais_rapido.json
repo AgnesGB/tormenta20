@@ -3,7 +3,7 @@
   "name": "Mais Alto e Mais Rápido",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_lutador",
-  "description": "No 5º nível, seu deslocamento aumenta em +3m. Além disso, você recebe deslocamento de escalada e natação igual à metade de seu deslocamento normal (se já os possui, em vez disso eles aumentam em +3m). Ao contrário do normal, esse deslocamento de natação não fornece a capacidade de respirar debaixo d'água, mas você soma seu nível de atleta no total de rodadas para prender sua respiração.",
+  "description": "No 5º nível, seu deslocamento aumenta em +3m. Além disso, você recebe deslocamento de escalada e natação igual à metade de seu deslocamento normal (se já os possui, em vez disso eles aumentam em +3m). Ao contrário do normal, esse deslocamento de natação não fornece a capacidade de respirar debaixo d’água, mas você soma seu nível de atleta no total de rodadas para prender sua respiração (veja Tormenta20, p. 319).",
   "requirements": [
     {
       "type": "character_lvl",
@@ -13,9 +13,22 @@
   ],
   "effects": [
     {
-      "type": "speed_improvement",
-      "value": "+3m"
+      "type": "move_improvement",
+      "value": 3
+    },
+    {
+      "type": "move_improvement",
+      "move": [
+        "escalada",
+        "natacao"
+      ],
+      "value": "metade_do_deslocamento_normal"
+    },
+    {
+      "type": "hold_breath_improvement",
+      "value": "nivel_de_atleta"
     }
   ],
-  "costs": null
+  "costs": null,
+  "livro": "herois_de_arton"
 }

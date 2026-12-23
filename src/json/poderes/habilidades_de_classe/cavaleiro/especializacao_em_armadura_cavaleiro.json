@@ -3,7 +3,7 @@
   "name": "Especialização em Armadura",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_cavaleiro",
-  "description": "Se estiver usando armadura pesada, você recebe resistência a dano 5 (cumulativa com a RD fornecida por Bastião).",
+  "description": "Se estiver usando armadura pesada, você recebe redução de dano 5 (cumulativa com a RD fornecida por Bastião).",
   "requirements": [
     {
       "type": "character_lvl",
@@ -18,8 +18,9 @@
   ],
   "effects": [
     {
-      "type": "damage_resitence_improvement",
-      "value": 5
+      "type": "damage_reduction",
+      "value": 5,
+      "condition": "usando_armadura_pesada"
     }
   ],
   "costs": null

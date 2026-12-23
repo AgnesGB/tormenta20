@@ -11,10 +11,20 @@
       "value": 8
     }
   ],
-  "effects": "ver_texto",
+  "effects": [
+    {
+      "type": "detect_item",
+      "item_type": [
+        "item_alquimico",
+        "pocao"
+      ],
+      "range": "medio"
+    }
+  ],
   "costs": [
     {
       "type": "acao_completa"
     }
-  ]
+  ],
+  "livro": "herois_de_arton"
 }

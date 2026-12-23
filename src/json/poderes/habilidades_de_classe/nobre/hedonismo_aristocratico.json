@@ -13,9 +13,15 @@
   ],
   "effects": [
     {
-      "type": "PM_improvement",
-      "value": "4_5_ou_6_por_patamar_conforme_o_valor_gasto",
-      "duration": "dia"
+      "type": "temporary_PM",
+      "per": "patamar",
+      "value_by_price": {
+        "100": 4,
+        "500": 5,
+        "2000": 6
+      },
+      "duration": "dia",
+      "uses": "uma_vez_por_dia"
     }
   ],
   "costs": [

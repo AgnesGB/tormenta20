@@ -11,6 +11,16 @@
       "value": 1
     }
   ],
-  "effects": "ver_texto",
-  "costs": null
+  "effects": [
+    {
+      "type": "grant_item",
+      "item": [
+        "instrumentos_de_alquimista_aprimorados",
+        "10_itens_alquimicos"
+      ],
+      "price_limit": 300
+    }
+  ],
+  "costs": null,
+  "livro": "herois_de_arton"
 }

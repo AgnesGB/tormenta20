@@ -73,6 +73,7 @@
     "shields": false
   },
   "abilities": [
+    "briga",
     "golpe_relampago",
     "casca_grossa",
     "golpe_cruel",
@@ -102,7 +103,27 @@
     "trocacao",
     "trocacao_tumultuosa",
     "valentao_lutador",
-    "voadora"
+    "voadora",
+    "aquecimento",
+    "caminhar_pelas_paredes",
+    "caminho_suave",
+    "combinacao_boca_do_estomago",
+    "combinacao_chute_circular",
+    "combinacao_chute_no_joelho",
+    "combinacao_esquiva_tecnica",
+    "combinacao_quebra_guarda",
+    "combinacao_um_dois",
+    "combinacao_tecnica_de_sacrificio",
+    "corpo_fechado",
+    "danca_marcial",
+    "gingado_elusivo",
+    "invencivel",
+    "jogo_de_pernas",
+    "mestre_das_combinacoes",
+    "rilhar_os_dentes",
+    "rolamento_escapatorio",
+    "ruas_furiosas",
+    "sequencia_defensiva"
   ],
   "progression": [
     {

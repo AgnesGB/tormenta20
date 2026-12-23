@@ -3,24 +3,24 @@
   "name": "Postura de Combate: Foco de Batalha",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_cavaleiro",
-  "description": "Sempre que um inimigo atacá-lo, você recebe 1 PM temporário. Pontos de mana temporários desaparecem no final da cena.",
+  "description": "Sempre que um inimigo atacá-lo, você recebe 1 PM temporário (cumulativos). Você pode ganhar um máximo de PM temporários por cena igual ao seu nível. Esses pontos temporários desaparecem no final da cena.",
   "requirements": null,
   "effects": [
     {
-      "type": "PM_improvement",
+      "type": "temporary_PM",
       "value": 1,
       "duration": "cena",
-      "requirements": "sofrer_ataque"
+      "requirement": "sofrer_ataque",
+      "max": "nivel"
     }
   ],
   "costs": [
     {
-    "value": 2,
-    "type": "PM"
+      "value": 2,
+      "type": "PM"
     },
     {
-     "action": "moviment",
-     "type": "acao" 
+      "type": "acao_de_movimento"
     }
   ]
 }

@@ -7,7 +7,7 @@
   "requirements": [
     {
       "type": "equipment",
-      "sub_type": "hard",
+      "sub_type": "soft",
       "value": "armadura_pesada"
     }
   ],
@@ -16,8 +16,18 @@
       "type": "extra_attack",
       "value": 1,
       "weapon": "desarmado",
-      "trigger": "acao_agredir"
+      "trigger": "acao_agredir",
+      "duration": "cena"
     }
   ],
-  "livro": "herois_de_arton"
+  "livro": "herois_de_arton",
+  "costs": [
+    {
+      "value": 2,
+      "type": "PM"
+    },
+    {
+      "type": "acao_de_movimento"
+    }
+  ]
 }

@@ -11,7 +11,12 @@
       "value": 5
     }
   ],
-  "effects": "ver_texto",
+  "effects": [
+    {
+      "type": "use_two_items",
+      "item_type": "preparado_alquimico"
+    }
+  ],
   "costs": [
     {
       "value": 2,
@@ -20,5 +25,6 @@
     {
       "type": "acao_completa"
     }
-  ]
+  ],
+  "livro": "herois_de_arton"
 }

@@ -1,6 +1,6 @@
 {
   "id": "lingua_de_prata",
-  "name": "Lingua de Prata",
+  "name": "Língua de Prata",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_nobre",
   "description": "Quando faz um teste de perícia baseada em Carisma, você pode gastar 2 PM para receber um bônus no teste igual a metade do seu nível.",
@@ -14,8 +14,8 @@
   ],
   "costs": [
     {
-    "value": 2,
-    "type": "PM"
+      "value": 2,
+      "type": "PM"
     }
   ]
 }

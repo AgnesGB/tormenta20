@@ -3,18 +3,20 @@
   "name": "Braços Calejados",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_lutador",
-  "description": "Se você não estiver usando armadura, soma seu bônus de Força na Defesa, limitado pelo seu nível.",
+  "description": "Se você não estiver usando armadura, soma sua Força na Defesa, limitado pelo seu nível.",
   "requirements": [
     {
-      "type": "weapon_type",
+      "type": "armor_type",
       "sub_type": "soft",
-      "weapon": "sem_armadura"
+      "armor": "sem_armadura"
     }
   ],
   "effects": [
     {
       "type": "add_defense_bonus_attr",
-      "attr": "for"
+      "attr": "for",
+      "limit": "nivel_do_personagem",
+      "requirement": "sem_armadura"
     }
   ],
   "costs": null

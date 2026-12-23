@@ -15,15 +15,17 @@
     {
       "type": "skill_improvement",
       "value": 5,
-      "skills": [
-        "diplomacia",
-        "nobreza"
-      ]
+      "skill": "diplomacia"
+    },
+    {
+      "type": "skill_improvement",
+      "value": 5,
+      "skill": "nobreza"
     },
     {
       "type": "extra_damage_die",
       "value": 2,
-      "condition": "atacando_alvo_de_duelo_ou_fazendo_investida"
+      "requirement": "atacando_alvo_de_duelo_ou_fazendo_investida"
     }
   ],
   "livro": "herois_de_arton"

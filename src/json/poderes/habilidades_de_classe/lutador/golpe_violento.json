@@ -5,7 +5,7 @@
   "sub_type": "poder_de_lutador",
   "description": "No 9º nível, você bate com muita força. Seu multiplicador de crítico com ataques desarmados aumenta em +1.",
   "requirements": [
-     {
+    {
       "type": "character_lvl",
       "sub_type": "hard",
       "value": 9
@@ -19,7 +19,8 @@
   "effects": [
     {
       "type": "critical_damage_improvement",
-      "value": 1
+      "value": 1,
+      "weapon": "desarmado"
     }
   ],
   "costs": null

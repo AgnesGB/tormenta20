@@ -9,17 +9,22 @@
       "type": "character_lvl",
       "sub_type": "hard",
       "value": 11
-    },
-    {
-      "type": "fearute_use_time",
-      "sub_type": "soft",
-      "time": "uma_vez_por_aventura_ou_mes"
     }
   ],
   "effects": [
     {
-      "type": "reduce_PM_cost",
-      "note": "usa_engenhosidade_duas_vezes_no_mesmo_teste_ou_fabrica_item_superior_ou_magico_em_uma_semana_em_vez_de_um_mes"
+      "type": "use_twice",
+      "feature": "engenhosidade",
+      "frequency": "uma_vez_por_aventura"
+    },
+    {
+      "type": "create_item",
+      "item": [
+        "item_superior",
+        "item_magico"
+      ],
+      "time": "uma_semana",
+      "frequency": "uma_vez_por_aventura"
     }
   ],
   "costs": null,

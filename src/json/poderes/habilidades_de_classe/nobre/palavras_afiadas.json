@@ -3,16 +3,50 @@
   "name": "Palavras Afiadas",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_nobre",
-  "description": "Você pode gastar uma ação padrão e 1 PM para submeter a sua vontade uma criatura inteligente (Int 3 ou mais) em alcance curto. Faça um teste de Diplomacia ou Intimidação (a sua escolha) oposto ao teste de Vontade da criatura. Se vencer, você causa 2d6 pontos de dano mental não letal à criatura. Se perder, causa metade deste dano. Para cada PM extra que você gastar quando ativar o poder, o dano aumenta em +1d6. Caso a criatura seja reduzida a 0 ou menos PV, rende-se (caso você tenha usado Diplomacia) ou fica apavorada (caso tenha usado Intimidação), em vez de cair inconsciente.",
-  "requirements": null,
-  "effects": "ver_texto",
+  "description": "No 2º nível, você pode gastar uma ação padrão e 1 PM para fazer um teste de Diplomacia ou Intimidação oposto ao teste de Vontade de uma criatura inteligente (Int –3 ou maior) em alcance curto. Se vencer, você causa 2d6 pontos de dano psíquico não letal à criatura. Se perder, causa metade deste dano. Se a criatura for reduzida a 0 ou menos PV, em vez de cair inconsciente, ela se rende (se você usou Diplomacia) ou fica apavorada e foge de você da maneira mais eficiente possível (se usou Intimidação). A cada quatro níveis, você pode gastar +1 PM para aumentar o dano (veja a tabela da classe).",
+  "requirements": [
+    {
+      "type": "character_lvl",
+      "sub_type": "soft",
+      "value": [
+        2,
+        6,
+        10,
+        14,
+        18
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "type": "damage",
+      "damage_type": "psiquico",
+      "lethal": "nao_letal",
+      "damage_by_level": {
+        "2": "2d6",
+        "6": "4d6",
+        "10": "6d6",
+        "14": "8d6",
+        "18": "10d6"
+      },
+      "extra_pm_per_step": 1,
+      "test": {
+        "skill": [
+          "diplomacia",
+          "intimidacao"
+        ],
+        "opposed": "vontade"
+      },
+      "range": "curto"
+    }
+  ],
   "costs": [
     {
-    "value": 1,
-    "type": "PM"
+      "value": 1,
+      "type": "PM"
     },
     {
-    "type": "acao_padrao"
+      "type": "acao_padrao"
     }
   ]
 }

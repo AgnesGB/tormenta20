@@ -13,11 +13,12 @@
   ],
   "effects": [
     {
-      "type": "attack_penalty",
+      "type": "damage_penalty",
       "target": "alvo_marcado",
       "value": -1,
       "duration": "cena",
-      "cumulative": true
+      "cumulative": true,
+      "max": "pm_gastos_em_marca_da_presa"
     }
   ],
   "costs": null

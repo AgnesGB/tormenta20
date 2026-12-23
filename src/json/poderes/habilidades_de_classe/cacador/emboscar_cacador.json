@@ -11,14 +11,15 @@
       "skill": "furtividade"
     },
     {
-      "type": "fisrt_round",
+      "type": "first_round",
       "sub_type": "soft"
     }
   ],
   "effects": [
     {
       "type": "extra_action",
-      "axtion": "padrão"
+      "action": "padrao",
+      "condition": "primeira_rodada_de_combate"
     }
   ],
   "costs": [

@@ -3,7 +3,7 @@
   "name": "Homúnculo",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_inventor",
-  "description": "Você possui um homúnculo, uma criatura Minúscula feita de alquimia. Vocês podem se comunicar telepaticamente em alcance médio e ele obedece a suas ordens, mas ainda está limitado ao que uma criatura de seu tamanho e forma pode fazer. Um homúnculo funciona como um aliado que fornece +2 em testes de uma perícia a sua escolha. Você pode sofrer 1d6 pontos de dano para seu homúnculo assumir uma forma capaz de protegê-lo. Se fizer isso, ele fornece +2 de Defesa até o fim da cena.",
+  "description": "Você possui um homúnculo, uma criatura Minúscula feita de alquimia. Vocês podem se comunicar telepaticamente em alcance longo e ele obedece a suas ordens, mas ainda está limitado ao que uma criatura de seu tamanho pode fazer. Um homúnculo é um parceiro ajudante iniciante. Você pode perder 1d6 pontos de vida para seu homúnculo assumir uma forma capaz de protegê-lo e se tornar também um parceiro guardião iniciante até o fim da cena.",
   "requirements": [
     {
       "type": "feature",
@@ -11,6 +11,19 @@
       "id": "alquimista_iniciado"
     }
   ],
-  "effects": "ver_texto",
+  "effects": [
+    {
+      "type": "partner",
+      "partner": "ajudante",
+      "tier": "iniciante"
+    },
+    {
+      "type": "partner",
+      "partner": "guardiao",
+      "tier": "iniciante",
+      "cost": "1d6_PV",
+      "duration": "cena"
+    }
+  ],
   "costs": null
 }

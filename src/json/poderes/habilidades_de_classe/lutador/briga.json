@@ -1,0 +1,40 @@
+{
+  "id": "briga",
+  "name": "Briga",
+  "type": "habilidade_de_classe",
+  "sub_type": "poder_de_lutador",
+  "description": "Seus ataques desarmados causam 1d6 pontos de dano e podem causar dano letal ou não letal (sem penalidades). A cada quatro níveis, seu dano desarmado aumenta, conforme a tabela.\nO dano na tabela é para criaturas Pequenas e Médias. Criaturas Minúsculas diminuem esse dano em um passo, Grandes e Enormes aumentam em um passo e Colossais aumentam em dois passos.",
+  "requirements": [
+    {
+      "type": "character_lvl",
+      "sub_type": "soft",
+      "value": [
+        1,
+        5,
+        9,
+        13,
+        17
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "type": "unarmed_damage",
+      "damage_by_level": {
+        "1": "1d6",
+        "5": "1d8",
+        "9": "1d10",
+        "13": "2d6",
+        "17": "2d8"
+      },
+      "lethal": "letal_ou_nao_letal",
+      "size_steps": {
+        "minusculo": -1,
+        "grande": 1,
+        "enorme": 1,
+        "colossal": 2
+      }
+    }
+  ],
+  "costs": null
+}

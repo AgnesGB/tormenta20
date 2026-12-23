@@ -3,13 +3,13 @@
   "name": "Inspirar Confiança",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_nobre",
-  "description": "Sua presença faz as pessoas darem o melhor de si. Você pode gastar 2 PM para fazer um aliado em alcance curto rolar novamente um teste recém realizado.",
+  "description": "Sua presença faz as pessoas darem o melhor de si. Quando um aliado em alcance curto faz um teste, você pode gastar 2 PM para fazer com que ele possa rolar esse teste novamente.",
   "requirements": null,
   "effects": "ver_texto",
   "costs": [
     {
-    "value": 2,
-    "type": "PM"
+      "value": 2,
+      "type": "PM"
     }
   ]
 }

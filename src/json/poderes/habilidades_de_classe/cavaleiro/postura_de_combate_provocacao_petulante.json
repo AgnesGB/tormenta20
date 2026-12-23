@@ -3,17 +3,25 @@
   "name": "Postura de Combate: Provocação Petulante",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_cavaleiro",
-  "description": "Enquanto esta postura estiver ativa, todos os inimigos que iniciarem seus turnos dentro de seu alcance curto devem fazer um teste de Vontade (CD Car). Se falharem, devem atacar você nessa rodada.",
+  "description": "Enquanto esta postura estiver ativa, todos os inimigos que iniciarem seus turnos em alcance curto devem fazer um teste de Vontade (CD Car). Se falharem, qualquer ação hostil que realizarem deve ter você como alvo (mas suas outras ações não têm esta restrição). Ações hostis incluem ataques e outras ações que causem dano e/ou condições negativas. Mental.",
   "requirements": null,
-  "effects": "ver_texto",
+  "effects": [
+    {
+      "type": "taunt",
+      "save": "vontade",
+      "dc": "car",
+      "range": "curto",
+      "duration": "cena",
+      "tag": "mental"
+    }
+  ],
   "costs": [
     {
-    "value": 2,
-    "type": "PM"
+      "value": 2,
+      "type": "PM"
     },
     {
-     "action": "moviment",
-     "type": "acao" 
+      "type": "acao_de_movimento"
     }
   ]
 }

@@ -3,7 +3,7 @@
   "name": "Chutes e Palavrões",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_inventor",
-  "description": "Uma vez por rodada, você pode pagar 1 PM para repetir um teste falho de Ofício (engenhoqueiro) recém realizado para ativar uma engenhoca.",
+  "description": "Uma vez por rodada, você pode pagar 1 PM para repetir um teste de Ofício (engenhoqueiro) recém realizado para ativar uma engenhoca.",
   "requirements": [
     {
       "type": "feature",
@@ -14,13 +14,14 @@
   "effects": [
     {
       "type": "reroll_dice",
-      "duration": "uma_vez_por_rodada"
+      "frequency": "uma_vez_por_rodada",
+      "requirement": "teste_de_oficio_engenhoqueiro_para_ativar_engenhoca"
     }
   ],
   "costs": [
     {
-    "value": 1,
-    "type": "PM"
+      "value": 1,
+      "type": "PM"
     }
   ]
 }

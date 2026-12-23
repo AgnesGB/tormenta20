@@ -7,7 +7,7 @@
   "requirements": null,
   "effects": [
     {
-      "type": "skill_traning",
+      "type": "skill_training",
       "amount": 2,
       "skill": "pericias_de_nobre"
     }

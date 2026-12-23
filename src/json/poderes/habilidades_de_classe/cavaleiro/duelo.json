@@ -3,12 +3,17 @@
   "name": "Duelo",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_cavaleiro",
-  "description": "A partir do 2º nível, você pode gastar 2 PM para escolher um inimigo em alcance curto e receber +1 em testes de ataque e rolagens de dano contra ele até o fim da cena. Se atacar outro inimigo, o bônus termina. Para cada 2 PM extras que você gastar, o bônus aumenta em +1.",
+  "description": "A partir do 2º nível, você pode gastar 2 PM para escolher um oponente em alcance curto e receber +2 em testes de ataque e rolagens de dano contra ele até o fim da cena. Se atacar outro oponente, o bônus termina. A cada cinco níveis, você pode gastar +1 PM para aumentar o bônus em +1.",
   "requirements": [
-     {
+    {
       "type": "character_lvl",
       "sub_type": "soft",
-      "value": 2
+      "value": [
+        2,
+        7,
+        12,
+        17
+      ]
     },
     {
       "type": "enemy_range",
@@ -18,20 +23,20 @@
   ],
   "effects": [
     {
-      "type": "damage_improvement",
-      "value": 1,
+      "type": "attack_improvement",
+      "value": 2,
       "duration": "cena"
     },
     {
-      "type": "attack_improvement",
-      "value": 1,
+      "type": "damage_improvement",
+      "value": 2,
       "duration": "cena"
     }
   ],
   "costs": [
     {
-    "value": 2,
-    "type": "PM"
+      "value": 2,
+      "type": "PM"
     }
   ]
 }

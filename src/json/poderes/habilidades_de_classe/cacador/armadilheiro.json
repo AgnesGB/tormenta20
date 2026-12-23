@@ -1,0 +1,36 @@
+{
+  "id": "armadilheiro",
+  "name": "Armadilheiro",
+  "type": "habilidade_de_classe",
+  "sub_type": "poder_de_cacador",
+  "description": "Você soma sua Sabedoria no dano e na CD de suas armadilhas (cumulativo).",
+  "requirements": [
+    {
+      "type": "feature",
+      "sub_type": "hard",
+      "id": [
+        "armadilha_arataca",
+        "armadilha_espinhos",
+        "armadilha_laco",
+        "armadilha_rede"
+      ]
+    },
+    {
+      "type": "character_lvl",
+      "sub_type": "hard",
+      "value": 5
+    }
+  ],
+  "effects": [
+    {
+      "type": "trap_improvement",
+      "attr": "sab",
+      "applies_to": [
+        "dano",
+        "cd"
+      ],
+      "cumulative": true
+    }
+  ],
+  "costs": null
+}

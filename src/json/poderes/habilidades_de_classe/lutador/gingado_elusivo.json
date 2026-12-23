@@ -30,7 +30,8 @@
     {
       "type": "skill_improvement",
       "skill": "reflexos",
-      "value": 5
+      "value": 5,
+      "requirement": "contra_o_efeito_hostil_sob_danca_marcial"
     },
     {
       "type": "displacement_improvement",

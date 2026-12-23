@@ -3,18 +3,31 @@
   "name": "Etiqueta",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_cavaleiro",
-  "description": "Você pode gastar 1 PM para rolar novamente um teste recém realizado de Diplomacia ou Nobreza.",
+  "description": "Você recebe +2 em Diplomacia ou Nobreza e pode gastar 1 PM para rolar novamente um teste recém realizado de uma dessas perícias.",
   "requirements": null,
   "effects": [
     {
-      "type": "rerol_skill_test",
-      "skill": ["nobraza", "diplomacia"]
+      "type": "skill_improvement",
+      "value": 2,
+      "skill": [
+        "diplomacia",
+        "nobreza"
+      ],
+      "choose": 1,
+      "requirement": "pericia_escolhida"
+    },
+    {
+      "type": "reroll_skill_test",
+      "skill": [
+        "diplomacia",
+        "nobreza"
+      ]
     }
   ],
   "costs": [
     {
-    "value": 1,
-    "type": "PM"
+      "value": 1,
+      "type": "PM"
     }
   ]
 }

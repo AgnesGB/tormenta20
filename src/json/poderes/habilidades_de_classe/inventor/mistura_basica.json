@@ -11,6 +11,12 @@
       "value": 3
     }
   ],
-  "effects": "ver_texto",
-  "costs": null
+  "effects": [
+    {
+      "type": "use_catalyst",
+      "item_type": "item_alquimico"
+    }
+  ],
+  "costs": null,
+  "livro": "herois_de_arton"
 }

@@ -5,17 +5,28 @@
   "sub_type": "poder_de_lutador",
   "description": "Se estiver agarrando uma criatura, você pode gastar uma ação completa para imobilizá-la. Faça um teste de manobra contra ela. Se você passar, imobiliza a criatura — ela fica indefesa e não pode realizar nenhuma ação, exceto tentar se soltar (o que exige um teste de manobra). Se a criatura se soltar da imobilização, ainda fica agarrada. Enquanto estiver imobilizando uma criatura, você sofre as penalidades de agarrar.",
   "requirements": [
-     {
-      "type": "character_lvl",
-      "sub_type": "hard",
-      "value": 8
-    },
     {
       "type": "feature",
       "sub_type": "hard",
       "id": "chave"
+    },
+    {
+      "type": "character_lvl",
+      "sub_type": "hard",
+      "value": 8
     }
   ],
-  "effects": "ver_texto",
-  "costs": null
+  "effects": [
+    {
+      "type": "condition",
+      "condition": "indefeso",
+      "requirement": "vencer_teste_de_manobra_contra_criatura_agarrada",
+      "note": "voce_sofre_as_penalidades_de_agarrar"
+    }
+  ],
+  "costs": [
+    {
+      "type": "acao_completa"
+    }
+  ]
 }

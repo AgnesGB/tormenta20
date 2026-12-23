@@ -3,8 +3,32 @@
   "name": "Autômato",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_inventor",
-  "description": "Você fabrica um autômato, uma criatura mecânica que obedece a seus comandos. Ele um aliado Iniciante de um tipo a sua escolha entre ajudante, assassino, atirador, combatente, guardião, montaria ou vigilante. No 7º nível, ele muda para Veterano e, no 15º nível, para Mestre. Se o autômato for destruído, você pode fabricar um novo com uma semana de trabalho e T$ 100.",
-  "requirements": null,
-  "effects":"ver_texto",
+  "description": "Você fabrica um autômato, um construto que obedece a seus comandos. Ele é um parceiro iniciante de um tipo a sua escolha entre ajudante, assassino, atirador, combatente, guardião, montaria ou vigilante. No 7º nível, ele muda para veterano e, no 15º nível, para mestre. Se o autômato for destruído, você pode fabricar um novo com uma semana de trabalho e T$ 100.",
+  "requirements": [
+    {
+      "type": "feature",
+      "sub_type": "hard",
+      "id": "engenhoqueiro"
+    }
+  ],
+  "effects": [
+    {
+      "type": "partner",
+      "options": [
+        "ajudante",
+        "assassino",
+        "atirador",
+        "combatente",
+        "guardiao",
+        "montaria",
+        "vigilante"
+      ],
+      "tier_by_level": {
+        "1": "iniciante",
+        "7": "veterano",
+        "15": "mestre"
+      }
+    }
+  ],
   "costs": null
 }

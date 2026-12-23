@@ -3,24 +3,31 @@
   "name": "Sequência Destruidora",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_lutador",
-  "description": "No início do seu turno, você pode gastar 2 PM para dizer um número (no mínimo 2). Se fizer e acertar uma quantidade de ataques igual ao número dito, o último tem seu dano aumentado um número de passos igual à quantidade de ataques feitos. Por exemplo, se você falar “três\" e fizer e acertar três ataques, o último ataque (o terceiro) terá seu dano aumentado em três passos.",
+  "description": "No início do seu turno, você pode gastar 2 PM para dizer um número (no mínimo 2). Se fizer e acertar uma quantidade de ataques igual ao número dito, o último recebe um bônus cumulativo de +4 na rolagem de dano por ataque feito. Por exemplo, se você falar “três” e fizer e acertar três ataques, o último ataque (o terceiro) receberá +12 na rolagem de dano.",
   "requirements": [
-     {
-      "type": "character_lvl",
-      "sub_type": "hard",
-      "value": 12
-    },
     {
       "type": "feature",
       "sub_type": "hard",
       "id": "trocacao"
+    },
+    {
+      "type": "character_lvl",
+      "sub_type": "hard",
+      "value": 12
     }
   ],
-  "effects": "vert_texto",
+  "effects": [
+    {
+      "type": "damage_improvement",
+      "value": "4_por_ataque_feito",
+      "requirement": "acertar_a_quantidade_de_ataques_declarada",
+      "applies_to": "ultimo_ataque"
+    }
+  ],
   "costs": [
     {
-    "value": 2,
-    "type": "PM"
+      "value": 2,
+      "type": "PM"
     }
   ]
 }

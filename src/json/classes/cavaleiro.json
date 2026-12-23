@@ -100,7 +100,27 @@
     "postura_de_combate_torre_inabalavel",
     "solidez",
     "titulo_cavaleiro",
-    "torre_armada"
+    "torre_armada",
+    "armas_da_cavalaria",
+    "cavaleiro_das_paixoes",
+    "cavaleiro_bandido",
+    "cavaleiro_sagrado",
+    "duelista_escudado",
+    "duelo_irrecusavel",
+    "grao_mestre",
+    "honra_compartilhada",
+    "inercia_do_aco_cavaleiro",
+    "investida_convicta",
+    "investida_defensiva",
+    "mestre_das_posturas",
+    "paixao_amor",
+    "paixao_honra",
+    "paixao_hospitalidade",
+    "paixao_lealdade",
+    "postura_de_combate_armamento_pesado",
+    "postura_de_combate_quebra_magia",
+    "postura_de_combate_sequencia_blindada",
+    "presenca_de_muralha"
   ],
   "progression": [
     {

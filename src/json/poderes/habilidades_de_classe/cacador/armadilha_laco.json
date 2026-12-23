@@ -5,6 +5,23 @@
   "sub_type": "poder_de_cacador",
   "description": "A vítima deve fazer um teste de Reflexos (CD Sab). Se passar, fica caída. Se falhar, fica agarrada. Uma criatura agarrada pode se soltar com uma ação padrão e um teste de Força ou Acrobacia (CD Sab).",
   "requirements": null,
-  "effects": "ver texto",
-  "costs": null
+  "effects": [
+    {
+      "type": "trap",
+      "save": "reflexos",
+      "on_save": "caida",
+      "on_fail": "agarrada",
+      "escape": "forca_ou_acrobacia",
+      "dc": "sab"
+    }
+  ],
+  "costs": [
+    {
+      "value": 3,
+      "type": "PM"
+    },
+    {
+      "type": "acao_completa"
+    }
+  ]
 }

@@ -8,13 +8,14 @@
     {
       "type": "skill_training",
       "sub_type": "hard",
-      "skill": "oficio_culinaria"
+      "skill": "oficio_cozinheiro"
     }
   ],
   "effects": [
     {
       "type": "bonus_improvement",
-      "value": 1
+      "value": 1,
+      "item_type": "comida_que_voce_cozinha"
     }
   ],
   "costs": null

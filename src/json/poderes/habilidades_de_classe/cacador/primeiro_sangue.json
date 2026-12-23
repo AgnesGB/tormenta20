@@ -15,13 +15,13 @@
     {
       "type": "attack_improvement",
       "value": 2,
-      "condition": "primeira_rodada_de_combate"
+      "duration": "primeira_rodada_de_combate"
     },
     {
       "type": "damage_improvement",
       "value": 2,
       "unit": "passo",
-      "condition": "primeira_rodada_de_combate"
+      "duration": "primeira_rodada_de_combate"
     }
   ],
   "livro": "herois_de_arton"

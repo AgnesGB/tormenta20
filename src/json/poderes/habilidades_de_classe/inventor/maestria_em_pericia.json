@@ -3,13 +3,20 @@
   "name": "Maestria em Perícia",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_inventor",
-  "description": "Escolha um número de perícias treinadas igual ao seu bônus de Inteligência. Com essas perícias, você pode gastar 1 PM para escolher 10 em qualquer situação, exceto testes de ataque.",
+  "description": "Escolha um número de perícias treinadas igual a sua Inteligência, exceto bônus temporários. Com essas perícias, você pode gastar 1 PM para escolher 10 em qualquer situação, exceto testes de ataque.",
   "requirements": null,
-  "effects": "ver_texto",
+  "effects": [
+    {
+      "type": "take_10",
+      "skills": "treinadas_a_escolha",
+      "amount": "inteligencia",
+      "requirement": "exceto_testes_de_ataque"
+    }
+  ],
   "costs": [
     {
-    "value": 1,
-    "type": "PM"
+      "value": 1,
+      "type": "PM"
     }
   ]
 }

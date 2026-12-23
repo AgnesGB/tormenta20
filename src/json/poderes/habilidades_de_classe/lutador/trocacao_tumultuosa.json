@@ -3,9 +3,14 @@
   "name": "Trocação Tumultuosa",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_lutador",
-  "description": "Quando usa a ação atacar para fazer um ataque desarmado, você pode gastar2 PM para atingir todas as criaturas adjacentes — incluindo aliados! Você deve usar este poder antes de rolar o ataque e compara o resultado de seu teste contra a Defesa de cada criatura.",
+  "description": "Quando usa a ação agredir para fazer um ataque desarmado, você pode gastar 2 PM para atingir todas as criaturas adjacentes — incluindo aliados! Você deve usar este poder antes de rolar o ataque e compara o resultado de seu teste contra a Defesa de cada criatura.",
   "requirements": [
-     {
+    {
+      "type": "feature",
+      "sub_type": "hard",
+      "id": "trocacao"
+    },
+    {
       "type": "character_lvl",
       "sub_type": "hard",
       "value": 8
@@ -14,18 +19,19 @@
       "type": "attack_type",
       "sub_type": "soft",
       "attack": "desarmado"
-    },
-    {
-      "type": "feature",
-      "sub_type": "hard",
-      "id": "trocacao"
     }
   ],
-  "effects": "ver_texto",
+  "effects": [
+    {
+      "type": "area_attack",
+      "target": "todas_as_criaturas_adjacentes",
+      "note": "inclui_aliados"
+    }
+  ],
   "costs": [
     {
-    "value": 2,
-    "type": "PM"
+      "value": 2,
+      "type": "PM"
     }
   ]
 }

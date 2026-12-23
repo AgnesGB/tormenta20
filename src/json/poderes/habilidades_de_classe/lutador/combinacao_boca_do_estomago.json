@@ -3,7 +3,7 @@
   "name": "Combinação: Boca do Estômago",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_lutador",
-  "description": "Quando faz um ataque, você pode gastar 1 PM para que seu golpe seja debilitante. Se acertar, você recebe um bônus na rolagem de dano igual à sua contagem de combinações e o oponente fica enjoado até o fim do seu próximo turno. Combinações só podem ser usadas com ataques desarmados; cada uma só pode ser usada uma vez por rodada e a contagem de combinações zera se você passar uma rodada sem acertar um ataque de Combinação.",
+  "description": "Quando faz um ataque, você pode gastar 1 PM para que seu golpe seja debilitante. Se acertar, você recebe um bônus na rolagem de dano igual à sua contagem de combinações e o oponente fica enjoado até o fim do seu próximo turno.",
   "requirements": [
     {
       "type": "attack_type",

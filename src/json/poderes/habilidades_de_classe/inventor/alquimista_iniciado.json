@@ -3,25 +3,41 @@
   "name": "Alquimista Iniciado",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_inventor",
-  "description": "Você recebe um livro de fórmulas e pode fabricar poções com fórmulas que conheça de 1º e 2º círculos. Veja a página 327 para as regras de poções.",
+  "description": "Você recebe um livro de fórmulas e pode fabricar poções com fórmulas que conheça de 1º e 2º círculos. Veja as páginas 333 e 341 para as regras de poções.",
   "requirements": [
     {
       "type": "attr_value",
       "sub_type": "hard",
-      "attr": ["int", "sab"],
-      "value": 13
+      "attr": "int",
+      "value": 1
+    },
+    {
+      "type": "attr_value",
+      "sub_type": "hard",
+      "attr": "sab",
+      "value": 1
     },
     {
       "type": "skill_training",
       "sub_type": "hard",
-      "skill": "oficio_alquimia"
+      "skill": "oficio_alquimista"
     }
   ],
   "effects": [
     {
       "type": "create_item",
-      "item": "pocao"
+      "item": "pocao",
+      "circulo": [
+        1,
+        2
+      ]
+    },
+    {
+      "type": "learn_formulas",
+      "amount": 3,
+      "circulo": 1,
+      "per_level": 1
     }
   ],
-  "costs": "ver_texto"
+  "costs": null
 }

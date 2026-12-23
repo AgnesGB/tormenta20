@@ -3,18 +3,24 @@
   "name": "Desprezar os Covardes",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_cavaleiro",
-  "description": "Você recebe resistência a dano 5 se estiver caído, desprevenido ou flanqueado.",
+  "description": "Você recebe redução de dano 5 se estiver caído, desprevenido ou flanqueado.",
   "requirements": [
     {
       "type": "under_condition",
       "sub_type": "soft",
-      "condition": ["caido", "desprevinido", "flanqueado"]
+      "condition": [
+        "caido",
+        "desprevenido",
+        "flanqueado"
+      ]
     }
   ],
   "effects": [
     {
-      "type": "damage_resist_improvement",
-      "value": 5
+      "type": "damage_reduction",
+      "value": 5,
+      "condition": "caido_desprevenido_ou_flanqueado",
+      "duration": "enquanto_durar_a_condicao"
     }
   ],
   "costs": null

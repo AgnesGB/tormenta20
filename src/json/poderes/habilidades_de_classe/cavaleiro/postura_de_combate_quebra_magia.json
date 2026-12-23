@@ -9,19 +9,23 @@
     {
       "type": "magic_resistance_improvement",
       "value": 2,
+      "duration": "cena",
       "scalable_with_pm": true
     },
     {
-      "type": "active",
+      "type": "reaction_attack",
+      "cost_pm": 1,
       "frequency": "1_por_rodada",
-      "trigger": "criatura_no_alcance_usa_habilidade_magica",
-      "effect": "ataque_corpo_a_corpo_contra_ela"
+      "trigger": "criatura_no_alcance_usa_habilidade_magica"
     }
   ],
   "costs": [
     {
-      "value": 1,
+      "value": 2,
       "type": "PM"
+    },
+    {
+      "type": "acao_de_movimento"
     }
   ],
   "livro": "herois_de_arton"

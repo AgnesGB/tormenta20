@@ -1,31 +1,24 @@
 {
   "id": "grito_tiranico",
-  "name": "Grito Titânico",
+  "name": "Grito Tirânico",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_nobre",
-  "description": "Quando usa a habilidade Palavras Afiadas, você pode gastar +2 PM. Se fizer isso, seus dados de dano aumentam para d8 e você atinge todos os inimigos em alcance curto.",
+  "description": "Você pode usar Palavras Afiadas como uma ação completa, em vez de padrão. Se fizer isso, seus dados de dano aumentam para d8 e você atinge todos os inimigos em alcance curto.",
   "requirements": [
-     {
+    {
       "type": "character_lvl",
       "sub_type": "hard",
       "value": 8
-    },
-    {
-      "type": "feature",
-      "sub_type": "hard",
-      "id": "palavras_afiadas"
     }
   ],
   "effects": [
     {
       "type": "target_improvement",
-      "target": "todos_inimigos_em_alcance_curto"
+      "target": "todos_inimigos_em_alcance_curto",
+      "feature": "palavras_afiadas",
+      "die": "d8",
+      "action": "acao_completa"
     }
   ],
-  "costs": [
-    {
-    "value": 2,
-    "type": "PM"
-    }
-  ]
+  "costs": null
 }

@@ -3,13 +3,16 @@
   "name": "Convencido",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_lutador",
-  "description": "Acostumado a contar apenas com seus músculos, você adquiriu certo desdém por artes mais sofisticadas. Você recebe +5 em testes de resistência contra efeitos de Encantamento.",
+  "description": "Acostumado a contar apenas com seus músculos, você adquiriu certo desdém por artes mais sofisticadas. Você recebe resistência a medo e mental +5.",
   "requirements": null,
   "effects": [
     {
       "type": "resistence_test_improvement",
       "value": 5,
-      "resistence": "encantamento"
+      "resistence": [
+        "medo",
+        "mental"
+      ]
     }
   ],
   "costs": null

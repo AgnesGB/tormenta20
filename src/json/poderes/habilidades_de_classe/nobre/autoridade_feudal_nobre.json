@@ -3,7 +3,7 @@
   "name": "Autoridade Feudal",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_nobre",
-  "description": "Você pode gastar 2 PM para conclamar o povo a realizar uma tarefa para você. Em termos de jogo, passa automaticamente em um teste de perícia com CD máxima igual ao seu nível +5. O tempo necessário para conclamar o povo é o tempo do uso da perícia em questão. Esta habilidade só pode ser usada em locais onde sua posição carregue alguma influência (a critério do mestre).",
+  "description": "Você pode gastar uma hora e 2 PM para conclamar o povo a ajudá-lo (qualquer pessoa sem um título de nobreza ou uma posição numa igreja reconhecida pelo seu reino). Em termos de jogo, essas pessoas contam como um parceiro iniciante de um tipo a sua escolha (aprovado pelo mestre) que lhe acompanha até o fim da aventura. Esta habilidade só pode ser usada em locais onde sua posição carregue alguma influência (a critério do mestre).",
   "requirements": [
     {
       "type": "character_lvl",
@@ -11,11 +11,14 @@
       "value": 6
     }
   ],
-  "effects": "veja_texto",
+  "effects": "ver_texto",
   "costs": [
     {
       "value": 2,
       "type": "PM"
+    },
+    {
+      "type": "hora"
     }
   ]
 }

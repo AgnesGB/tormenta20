@@ -3,7 +3,7 @@
   "name": "Rasteira",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_lutador",
-  "description": "Quando faz um ataque desarmado, você pode gastar 2 PM. Se fizer isso e acertar o ataque, o oponente fica caído.",
+  "description": "Quando faz um ataque desarmado contra uma criatura até uma categoria de tamanho maior que a sua, você pode gastar 2 PM. Se fizer isso e acertar o ataque, a criatura fica caída.",
   "requirements": [
     {
       "type": "attack_type",
@@ -14,14 +14,15 @@
   "effects": [
     {
       "type": "condition",
-      "condition": "acaido",
-      "requirement": "acertar_ataque"
+      "condition": "caido",
+      "requirement": "acertar_ataque",
+      "target_size": "ate_uma_categoria_maior"
     }
   ],
   "costs": [
     {
-    "value": 2,
-    "type": "PM"
+      "value": 2,
+      "type": "PM"
     }
   ]
 }

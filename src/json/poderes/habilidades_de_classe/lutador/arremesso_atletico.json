@@ -7,10 +7,31 @@
   "requirements": [
     {
       "type": "character_lvl",
-      "sub_type": "hard",
-      "value": [2, 10]
+      "sub_type": "soft",
+      "value": [
+        2,
+        10
+      ]
     }
   ],
-  "effects": "ver_texto",
-  "costs": null
+  "effects": [
+    {
+      "type": "range_improvement",
+      "value": "um_passo",
+      "weapon": "arremesso"
+    },
+    {
+      "type": "damage_improvement",
+      "value": "dano_da_briga",
+      "weapon": "arremesso"
+    },
+    {
+      "type": "weapon_equivalence",
+      "weapon": "arremesso",
+      "counts_as": "desarmado",
+      "level": 10
+    }
+  ],
+  "costs": null,
+  "livro": "herois_de_arton"
 }

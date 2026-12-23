@@ -3,17 +3,22 @@
   "name": "Título",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_nobre",
-  "description": "Você adquire um título de nobreza. Converse com o mestre para definir os benefícios exatos de seu título. Como regra geral, você recebe 10 TO por nível de nobre no início de cada aventura (rendimentos dos impostos) ou a ajuda de um aliado veterano (um membro de sua corte).",
+  "description": "Você adquire um título de nobreza. Converse com o mestre para definir os benefícios exatos de seu título. Como regra geral, no início de cada aventura você recebe 20 TO por nível de nobre (rendimentos dos impostos) ou a ajuda de um parceiro veterano (um membro de sua corte). Para adquirir este poder, você precisa ter conquistado terras ou realizado um serviço para um nobre que possa se tornar seu suserano.",
   "requirements": [
+    {
+      "type": "feature",
+      "sub_type": "hard",
+      "id": "autoridade_feudal_nobre"
+    },
     {
       "type": "character_lvl",
       "sub_type": "hard",
       "value": 10
     },
     {
-      "type": "feature",
-      "sub_type": "hard",
-      "id": "autoridade_feudal_nobre"
+      "type": "narrative",
+      "sub_type": "soft",
+      "note": "ter_conquistado_terras_ou_realizado_servico_para_um_suserano"
     }
   ],
   "effects": "ver_texto",

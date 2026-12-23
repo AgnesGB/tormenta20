@@ -5,7 +5,7 @@
   "sub_type": "poder_de_inventor",
   "description": "No 3º nível, você pode vender itens 10% mais caro (não cumulativo com barganha).",
   "requirements": [
-     {
+    {
       "type": "character_lvl",
       "sub_type": "hard",
       "value": 3
@@ -14,7 +14,8 @@
   "effects": [
     {
       "type": "item_cost_improvement",
-      "value": "10%_mais_caro"
+      "value": "10%_mais_caro",
+      "requirement": "nao_cumulativo_com_barganha"
     }
   ],
   "costs": null

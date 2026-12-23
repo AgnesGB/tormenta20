@@ -13,18 +13,19 @@
   ],
   "effects": [
     {
-      "type": "damage_resistance",
+      "type": "spell_resistance",
       "value": "pm_gastos_limitado_pela_inteligencia",
       "duration": "cena"
     }
   ],
   "costs": [
     {
-      "type": "acao_de_movimento"
+      "value": "a_sua_escolha",
+      "type": "PM",
+      "limit": "inteligencia"
     },
     {
-      "value": "limitado_pela_inteligencia",
-      "type": "PM"
+      "type": "acao_de_movimento"
     }
   ],
   "livro": "herois_de_arton"

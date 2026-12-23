@@ -7,9 +7,21 @@
   "requirements": null,
   "effects": [
     {
-      "type": "damage_improvement",
-      "value": "6d6"
+      "type": "trap",
+      "damage": "6d6",
+      "damage_type": "perfuracao",
+      "save": "reflexos",
+      "on_save": "metade",
+      "dc": "sab"
     }
   ],
-  "costs": null
+  "costs": [
+    {
+      "value": 3,
+      "type": "PM"
+    },
+    {
+      "type": "acao_completa"
+    }
+  ]
 }

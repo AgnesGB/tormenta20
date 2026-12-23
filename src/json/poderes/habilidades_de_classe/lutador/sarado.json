@@ -3,13 +3,13 @@
   "name": "Sarado",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_lutador",
-  "description": "Você soma seu bônus de Força no seu total de pontos de vida e em testes de Fortitude. A critério do mestre, você pode chamar a atenção de pessoas que se atraiam por físicos bem definidos.",
+  "description": "Você soma sua Força no seu total de pontos de vida e em Fortitude. Você pode usar Força em vez de Carisma em testes de Diplomacia com pessoas que se atraiam por físicos bem definidos.",
   "requirements": [
     {
       "type": "attr_value",
       "sub_type": "hard",
       "attr": "for",
-      "value": 17
+      "value": 3
     }
   ],
   "effects": [
@@ -18,9 +18,15 @@
       "attr": "for"
     },
     {
-      "type": "add_skill_attr",
+      "type": "add_attr_to_skill",
       "attr": "for",
-      "skill": "fortidude"
+      "skill": "fortitude"
+    },
+    {
+      "type": "switch_skill_attr",
+      "skill": "diplomacia",
+      "attr": "for",
+      "requirement": "pessoas_que_se_atraiam_por_fisicos_bem_definidos"
     }
   ],
   "costs": null

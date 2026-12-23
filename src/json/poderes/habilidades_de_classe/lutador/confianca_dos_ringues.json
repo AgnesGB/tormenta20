@@ -3,19 +3,22 @@
   "name": "Confiança dos Ringues",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_lutador",
-  "description": "Quando um oponente erra um ataque corpo a corpo contra você, você recebe 1 PM temporário. PM temporários desaparecem no final da cena.",
+  "description": "Quando um inimigo erra um ataque corpo a corpo contra você, você recebe 2 PM temporários (cumulativos). Você pode ganhar um máximo de PM temporários por cena igual ao seu nível. Esses pontos temporários desaparecem no final da cena.",
   "requirements": [
-     {
+    {
       "type": "character_lvl",
       "sub_type": "hard",
-      "value": 10
+      "value": 8
     }
   ],
   "effects": [
     {
-      "type": "PM_improvement",
-      "value": 1,
-      "duration": "cena"
+      "type": "temporary_PM",
+      "value": 2,
+      "cumulative": true,
+      "limit_per_scene": "nivel_do_personagem",
+      "duration": "cena",
+      "requirement": "inimigo_errar_ataque_corpo_a_corpo_contra_voce"
     }
   ],
   "costs": null

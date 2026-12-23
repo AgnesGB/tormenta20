@@ -25,7 +25,10 @@
     },
     {
       "type": "skill_improvement",
-      "skill": ["diplomacia", "enganacao"],
+      "skill": [
+        "diplomacia",
+        "enganacao"
+      ],
       "requirement": "contra_criaturas_inteligentes_int_-3_ou_maior"
     }
   ],

@@ -14,13 +14,14 @@
   "effects": [
     {
       "type": "damage_improvement",
-      "value":"2d8" 
+      "value": "2d8",
+      "requirement": "investida"
     }
   ],
   "costs": [
     {
-    "value": 2,
-    "type": "PM"
+      "value": 2,
+      "type": "PM"
     }
   ]
 }

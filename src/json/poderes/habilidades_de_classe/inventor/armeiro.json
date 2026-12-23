@@ -3,12 +3,17 @@
   "name": "Armeiro",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_inventor",
-  "description": "Você recebe proficiência com armas marciais corpo a corpo. Quando usa uma arma corpo a corpo, pode usar seu modificador de Inteligência em vez de Força nos testes de ataque e rolagens de dano.",
+  "description": "Você recebe proficiência com armas marciais corpo a corpo. Quando empunha uma arma corpo a corpo, pode usar sua Inteligência em vez de Força nos testes de ataque e rolagens de dano.",
   "requirements": [
     {
       "type": "skill_training",
       "sub_type": "hard",
-      "skill": ["luta", "oficio_armeiro"]
+      "skill": "luta"
+    },
+    {
+      "type": "skill_training",
+      "sub_type": "hard",
+      "skill": "oficio_armeiro"
     }
   ],
   "effects": [
@@ -19,7 +24,12 @@
     {
       "type": "switch_skill_attr",
       "skill": "luta",
-      "attr": "int"
+      "attr": "int",
+      "applies_to": [
+        "ataque",
+        "dano"
+      ],
+      "requirement": "arma_corpo_a_corpo"
     }
   ],
   "costs": null

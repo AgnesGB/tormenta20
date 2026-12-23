@@ -5,10 +5,16 @@
   "sub_type": "poder_de_cacador",
   "description": "Você pode gastar uma ação de movimento e 1 PM para analisar uma criatura em alcance curto. Até o fim da cena, você recebe +1d4 nas rolagens de dano contra essa criatura. A cada quatro níveis, você pode gastar +1 PM para aumentar o bônus de dano (veja a tabela da classe).",
   "requirements": [
-     {
+    {
       "type": "character_lvl",
-      "sub_type": "hard",
-      "value": [1,5,9,13,17]
+      "sub_type": "soft",
+      "value": [
+        1,
+        5,
+        9,
+        13,
+        17
+      ]
     },
     {
       "type": "range",
@@ -20,17 +26,23 @@
     {
       "type": "damage_improvement",
       "value": "1d4",
-      "duration": "cena"
+      "duration": "cena",
+      "by_level": {
+        "1": "1d4",
+        "5": "1d8",
+        "9": "1d12",
+        "13": "2d8",
+        "17": "2d10"
+      }
     }
   ],
   "costs": [
     {
-    "value": 1,
-    "type": "PM"
+      "value": 1,
+      "type": "PM"
     },
     {
-    "value": 1,
-    "type": "acao_de_movimento"
+      "type": "acao_de_movimento"
     }
   ]
 }

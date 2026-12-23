@@ -1,0 +1,40 @@
+{
+  "id": "balistica",
+  "name": "Balística",
+  "type": "habilidade_de_classe",
+  "sub_type": "poder_de_inventor",
+  "description": "Você recebe proficiência com armas marciais de ataque à distância ou com armas de fogo. Quando usa uma arma de ataque à distância, pode usar sua Inteligência em vez de Destreza nos testes de ataque (e, caso possua o poder Estilo de Disparo, nas rolagens de dano).",
+  "requirements": [
+    {
+      "type": "skill_training",
+      "sub_type": "hard",
+      "skill": "pontaria"
+    },
+    {
+      "type": "skill_training",
+      "sub_type": "hard",
+      "skill": "oficio_armeiro"
+    }
+  ],
+  "effects": [
+    {
+      "type": "weapon_proficiency",
+      "weapon": [
+        "marciais_a_distancia",
+        "armas_de_fogo"
+      ],
+      "choose": 1
+    },
+    {
+      "type": "switch_skill_attr",
+      "skill": "pontaria",
+      "attr": "int",
+      "applies_to": [
+        "ataque"
+      ],
+      "requirement": "arma_de_ataque_a_distancia",
+      "note": "com_estilo_de_disparo_tambem_nas_rolagens_de_dano"
+    }
+  ],
+  "costs": null
+}

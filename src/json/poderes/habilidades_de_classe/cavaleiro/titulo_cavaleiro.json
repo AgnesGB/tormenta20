@@ -3,19 +3,31 @@
   "name": "Título",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_cavaleiro",
-  "description": "Você adquire um título de nobreza. Converse com o mestre para definir os benefícios exatos de seu título. Como regra geral, você recebe 10 TO por nível de cavaleiro no início de cada aventura (rendimentos dos impostos) ou a ajuda de um aliado veterano (um membro de sua corte).",
+  "description": "Você adquire um título de nobreza. Converse com o mestre para definir os benefícios exatos de seu título. Como regra geral, no início de cada aventura você recebe 20 TO por nível de cavaleiro (rendimentos dos impostos) ou a ajuda de um parceiro veterano (um membro de sua corte).",
   "requirements": [
+    {
+      "type": "feature",
+      "sub_type": "hard",
+      "id": "autoridade_feudal_cavaleiro"
+    },
     {
       "type": "character_lvl",
       "sub_type": "hard",
       "value": 10
     },
     {
-      "type": "feature",
-      "sub_type": "hard",
-      "id": "autoridade_feudal_cavaleiro"
+      "type": "narrative",
+      "sub_type": "soft",
+      "value": "ter_conquistado_terras_ou_realizado_um_servico_para_um_nobre_que_possa_se_tornar_seu_suserano"
     }
   ],
-  "effects": "a_definir_com_o_mestre",
+  "effects": [
+    {
+      "type": "income",
+      "value": "20_TO_por_nivel_de_cavaleiro",
+      "frequency": "inicio_de_cada_aventura",
+      "alternative": "parceiro_veterano"
+    }
+  ],
   "costs": null
 }

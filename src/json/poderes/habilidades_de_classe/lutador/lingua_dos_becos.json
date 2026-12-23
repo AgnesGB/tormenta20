@@ -3,13 +3,13 @@
   "name": "Língua dos Becos",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_lutador",
-  "description": "Você pode pagar 1 PM para usar seu bônus de Força no lugar de Carisma em um teste de perícia baseada em Carisma.",
+  "description": "Você pode pagar 1 PM para usar sua Força no lugar de Carisma em um teste de perícia baseada em Carisma.",
   "requirements": [
     {
       "type": "attr_value",
       "sub_type": "hard",
       "attr": "for",
-      "value": 13
+      "value": 1
     },
     {
       "type": "skill_training",
@@ -26,8 +26,8 @@
   ],
   "costs": [
     {
-    "value": 1,
-    "type": "PM"
+      "value": 1,
+      "type": "PM"
     }
   ]
 }

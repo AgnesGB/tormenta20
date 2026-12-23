@@ -1,14 +1,14 @@
 {
   "id": "armadura_de_honra",
-  "name": "Armadura de Honra",
+  "name": "Armadura da Honra",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_cavaleiro",
-  "description": "No início de cada cena, você recebe uma quantidade de pontos de vida temporários igual a 5 + seu bônus de Carisma. Os PV temporários duram até o final da cena.",
+  "description": "No início de cada cena, você recebe uma quantidade de pontos de vida temporários igual a seu nível + seu Carisma. Os PV temporários duram até o final da cena.",
   "requirements": null,
   "effects": [
-   {
-      "type": "PV_improvement",
-      "value": "5_mais_bonus_de_car",
+    {
+      "type": "temporary_PV",
+      "value": "nivel_mais_carisma",
       "duration": "cena"
     }
   ],

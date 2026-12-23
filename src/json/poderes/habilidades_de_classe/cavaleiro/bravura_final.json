@@ -3,19 +3,24 @@
   "name": "Bravura Final",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_cavaleiro",
-  "description": "No 20º nível, sua virtude vence a morte. Se for reduzido a 0 ou menos PV, você pode continuar consciente e agindo normalmente. Se fizer isso, deve gastar 5 PM no início de cada um de seus turnos. Caso contrário, cai inconsciente ou morto, conforme seus PV atuais.",
+  "description": "No 20º nível, sua virtude vence a morte. Se for reduzido a 0 ou menos PV, pode gastar 3 PM para continuar consciente e de pé. Esta habilidade tem duração sustentada. Quando se encerra, você sofre os efeitos de seus PV atuais, podendo cair inconsciente ou mesmo morrer.",
   "requirements": [
-     {
+    {
       "type": "character_lvl",
       "sub_type": "hard",
       "value": 20
     }
   ],
-  "effects": "ver_texto",
+  "effects": [
+    {
+      "type": "stay_conscious",
+      "duration": "sustentada"
+    }
+  ],
   "costs": [
     {
-    "value": "5_por_turno",
-    "type": "PM"
+      "value": 3,
+      "type": "PM"
     }
   ]
 }

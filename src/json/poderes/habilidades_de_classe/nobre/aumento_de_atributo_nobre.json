@@ -7,8 +7,9 @@
   "requirements": null,
   "effects": [
     {
-      "type": "skill_improvement",
-      "value": 2
+      "type": "attribute_improvement",
+      "value": 1
     }
-  ]
+  ],
+  "costs": null
 }

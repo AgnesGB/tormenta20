@@ -4,13 +4,7 @@
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_cacador",
   "description": "Se você causar dano em uma criatura analisada por sua Marca da Presa, ela fica sangrando. Se ela já estiver sangrando, a perda de vida por sangramento aumenta em um passo (cumulativo até um máximo de d12) e ela falha automaticamente em seu próximo teste de Constituição para remover essa condição.",
-  "requirements": [
-    {
-      "type": "feature",
-      "sub_type": "hard",
-      "id": "marca_da_presa"
-    }
-  ],
+  "requirements": null,
   "effects": [
     {
       "type": "condition_inflict",

@@ -5,26 +5,22 @@
   "sub_type": "poder_de_inventor",
   "description": "Quando usa uma arma de disparo feita por você mesmo, ela recebe +1 na margem de ameaça.",
   "requirements": [
-     {
-      "type": "character_lvl",
-      "sub_type": "hard",
-      "value": 5
-    },
-    {
-      "type": "weapon_type",
-      "sub_type": "soft",
-      "weapon": "disparo_feita_por_voce"
-    },
     {
       "type": "feature",
       "sub_type": "hard",
       "id": "balistica"
+    },
+    {
+      "type": "character_lvl",
+      "sub_type": "hard",
+      "value": 5
     }
   ],
   "effects": [
     {
       "type": "critical_improvement",
-      "value": 1
+      "value": 1,
+      "requirement": "arma_de_disparo_feita_por_voce"
     }
   ],
   "costs": null

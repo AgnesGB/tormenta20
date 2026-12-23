@@ -2,7 +2,7 @@
   "id": "vassalo",
   "name": "Vassalo",
   "base_class_id": "cavaleiro",
-  "description": "O cavaleiro vassalo é um servo por natureza: possui um lorde, um nobre a quem deve obedecer, e faz parte de uma estrutura social rígida. À medida que adquire experiência, o vassalo recebe responsabilidades e posições de prestígio em seu reino, feudo ou domínio, começando como um mero pajem e terminando como um grande senhor de terras. É uma classe variante de progressão em grande parte fixa e imutável — exige combinar com o mestre uma ascensão narrativa dentro da campanha (veja 'Vassalo em Campanha' e 'O Treinamento de um Vassalo', p. 43-44 do livro). Sempre que uma habilidade de vassalo concede treinamento em uma perícia da qual você já é treinado, você recebe +2 nela em vez do treinamento. Perícias e proficiências: como o cavaleiro básico.",
+  "description": "O cavaleiro vassalo é um servo por natureza: possui um lorde, um nobre a quem deve obedecer, e faz parte de uma estrutura social rígida. À medida que adquire experiência, o vassalo recebe responsabilidades e posições de prestígio em seu reino, feudo ou domínio, começando como um mero pajem e terminando como um grande senhor de terras. É uma classe variante de progressão em grande parte fixa e imutável — exige combinar com o mestre uma ascensão narrativa dentro da campanha (veja 'Vassalo em Campanha' e 'O Treinamento de um Vassalo', p. 43-44 do livro). Sempre que uma habilidade de vassalo concede treinamento em uma perícia da qual você já é treinado, você recebe +2 nela em vez do treinamento. Perícias: como o cavaleiro básico. Proficiências: armas marciais e escudos.",
   "diffs": [
     {
       "nivel": 1,

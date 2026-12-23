@@ -3,14 +3,46 @@
   "name": "Fabricar Emulsão",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_inventor",
-  "description": "No 9º nível, você aprende a fabricar emulsões com um encanto. Uma emulsão é um óleo que concede propriedades mágicas a um item: usá-la é uma ação padrão e fornece um ou mais encantos para um item até o fim da cena, sem custo adicional além do gasto do óleo, e conta no limite de encantos do item. Fabricar uma emulsão segue as mesmas regras para itens alquímicos, mas o custo e a CD dependem da quantidade de encantos contidos no óleo (1 encanto: T$ 250, CD 25; 2 encantos: T$ 750, CD 30; 3 encantos: T$ 1.500, CD 35). Por sua volatilidade, emulsões não são comercializadas. Nos níveis 13 e 17, você aprende a fabricar emulsões com respectivamente dois e três encantos.",
+  "description": "No 9º nível, você aprende a fabricar emulsões com um encanto. Nos níveis 13 e 17, você aprende a fabricar emulsões com respectivamente dois e três encantos.\nUma emulsão é um óleo que concede propriedades mágicas a um item. Usá-la é uma ação padrão e fornece um ou mais encantos para um item até o fim da cena. Conceder um encanto através de uma emulsão não tem custo adicional (além do gasto do óleo) e conta no limite de encantos do item. Existem emulsões com um, dois e três encantos. Se um encanto contido em uma emulsão tiver outro como pré-requisito, a emulsão deve incluir também esse pré-requisito. Fabricar uma emulsão segue as mesmas regras para itens alquímicos, mas o custo e a CD dependem da quantidade de encantos contidos no óleo (1 encanto: T$ 250, CD 25; 2 encantos: T$ 750, CD 30; 3 encantos: T$ 1.500, CD 35). Por sua volatilidade, que exige do criador manutenção constante, além da necessidade de supervisão em sua aplicação, emulsões não são comercializadas.",
   "requirements": [
     {
       "type": "character_lvl",
-      "sub_type": "hard",
-      "value": [9, 13, 17]
+      "sub_type": "soft",
+      "value": [
+        9,
+        13,
+        17
+      ]
     }
   ],
-  "effects": "ver_texto",
-  "costs": "ver_texto"
+  "effects": [
+    {
+      "type": "create_item",
+      "item": "emulsao",
+      "enchantments_by_level": {
+        "9": 1,
+        "13": 2,
+        "17": 3
+      },
+      "table": [
+        {
+          "enchantments": 1,
+          "cost": 250,
+          "cd": 25
+        },
+        {
+          "enchantments": 2,
+          "cost": 750,
+          "cd": 30
+        },
+        {
+          "enchantments": 3,
+          "cost": 1500,
+          "cd": 35
+        }
+      ]
+    }
+  ],
+  "costs": null,
+  "livro": "herois_de_arton"
 }

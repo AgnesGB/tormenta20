@@ -11,9 +11,10 @@
       "skill": "religiao"
     },
     {
-      "type": "devoto",
+      "type": "devotee_of_divinity",
       "sub_type": "hard",
-      "value": "divindade_que_aceite_paladinos"
+      "divinity": "qualquer",
+      "accepts": "paladino"
     }
   ],
   "effects": [

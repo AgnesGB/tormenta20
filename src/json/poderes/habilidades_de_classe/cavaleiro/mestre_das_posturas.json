@@ -6,10 +6,10 @@
   "description": "O custo para assumir uma postura de combate diminui em –1 PM e você pode assumir e manter duas posturas ao mesmo tempo. Pré-requisitos: dois poderes de postura, 11º nível de cavaleiro.",
   "requirements": [
     {
-      "type": "feature_group",
+      "type": "any_feature_prefix",
       "sub_type": "hard",
-      "group": "postura_de_combate",
-      "value": 2
+      "prefix": "postura_de_combate_",
+      "count": 2
     },
     {
       "type": "character_lvl",

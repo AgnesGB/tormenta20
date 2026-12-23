@@ -6,10 +6,11 @@
   "description": "Quando faz um ataque, você pode gastar 2 PM para que seu golpe seja giratório. Se acertar, para cada ponto em sua contagem de combinações você causa +1d6 pontos de dano. Além disso, você pode fazer uma manobra empurrar contra o mesmo oponente como uma ação livre (use o resultado do ataque como o teste de manobra).",
   "requirements": [
     {
-      "type": "feature",
+      "type": "any_feature_prefix",
       "sub_type": "hard",
-      "id": "outro_poder_de_combinacao",
-      "note": "requer_qualquer_outro_poder_da_familia_combinacao"
+      "prefix": "combinacao_",
+      "count": 1,
+      "except": "combinacao_chute_circular"
     },
     {
       "type": "attack_type",

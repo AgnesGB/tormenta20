@@ -6,7 +6,10 @@
   "diffs": [
     {
       "nivel": 1,
-      "remove": ["autoconfianca", "espolio"],
+      "remove": [
+        "autoconfianca",
+        "espolio"
+      ],
       "adiciona": [
         {
           "id": "meios_de_producao",
@@ -16,51 +19,59 @@
         {
           "id": "poder_monetario",
           "name": "Poder Monetário",
-          "description": "Quando usa uma habilidade com um custo em PM, você pode consumir uma quantidade de tibares de ouro (limitada pelo seu Carisma). Cada TO consumido paga 1 PM do custo da habilidade. Você pode consumir um número de TO por dia igual ao seu nível (dobro a partir do 5º nível)."
+          "description": "Quando usa uma habilidade com um custo em PM, você pode consumir uma quantidade de tibares de ouro (limitada pelo seu Carisma). Cada TO consumido dessa forma paga 1 PM do custo da habilidade. Você pode consumir um número de TO por dia igual ao seu nível. No 5º nível, este limite aumenta para o dobro do seu nível."
         }
       ]
     },
     {
       "nivel": 2,
-      "remove": ["palavras_afiadas"],
+      "remove": [
+        "palavras_afiadas"
+      ],
       "adiciona": [
         {
           "id": "desmoralizar",
           "name": "Desmoralizar",
-          "description": "No 2º nível, você aprende e pode lançar Perdição apenas em criaturas inteligentes, usando aprimoramentos como um clérigo de seu nível. Não é uma habilidade mágica (Magias Simuladas, efeito Mental). A penalidade em testes de ataque aumenta em -1 a cada quatro níveis (2º: -1, 6º: -2, 10º: -3, 14º: -4, 18º: -5)."
+          "description": "No 2º nível, você aprende e pode lançar Perdição, e pode usar seus aprimoramentos como se tivesse acesso aos mesmos círculos de magia que um clérigo de seu nível. Entretanto, pode lançá-la apenas em criaturas inteligentes (Int –3 ou maior). Esta não é uma habilidade mágica e provém da sua capacidade de abalar a autoconfiança de outras pessoas (veja “Magias Simuladas”). Mental."
         }
       ]
     },
     {
       "nivel": 3,
-      "remove": ["riqueza"],
+      "remove": [
+        "riqueza"
+      ],
       "adiciona": [
         {
           "id": "negociante_nato",
           "name": "Negociante Nato",
-          "description": "No 3º nível, ao chegar em uma nova comunidade, você pode gastar 1 dia fazendo contatos com o comércio local e um teste de Diplomacia (CD 20) para vender itens por 60% do preço (até 100% conforme o resultado exceda a CD)."
+          "description": "No 3º nível, quando chega em uma nova comunidade, você pode gastar 1 dia fazendo contatos com o comércio local para fazer um teste de Diplomacia (CD 20). Se passar, pode vender itens nessa comunidade por 60% do seu preço (em vez de 50%). Para cada 10 pontos pelos quais o resultado do teste exceder a CD, você aumenta o preço de venda em +10% (até o máximo de 100%). Esta habilidade não se acumula com barganha, e NPCs ainda estão limitados a comprar somente o que desejam, com o dinheiro que possuem."
         }
       ]
     },
     {
       "nivel": 4,
-      "remove": ["gritar_ordens"],
+      "remove": [
+        "gritar_ordens"
+      ],
       "adiciona": [
         {
           "id": "suborno",
           "name": "Suborno",
-          "description": "No 4º nível, você aprende e pode lançar Enfeitiçar (atributo-chave Carisma), não sendo uma habilidade mágica (Magias Simuladas). A CD aumenta em +2 se você consumir pelo menos 1 tibar de ouro para pagar seu custo."
+          "description": "No 4º nível, você aprende e pode lançar Enfeitiçar (atributo-chave Carisma). Esta não é uma habilidade mágica e provém de sua capacidade de instigar os outros com promessas de enriquecimento (veja “Magias Simuladas”). A CD para resistir a essa magia aumenta em +2 se você tiver consumido pelo menos 1 tibar de ouro para pagar seu custo."
         }
       ]
     },
     {
       "nivel": 5,
-      "remove": ["presenca_aristocratica"],
+      "remove": [
+        "presenca_aristocratica"
+      ],
       "adiciona": [
         {
           "id": "ostentacao",
           "name": "Ostentação",
-          "description": "A partir do 5º nível, você pode se beneficiar de um item vestido adicional. A CD para resistir às suas habilidades de burguês aumenta em +1 por item banhado a ouro, cravejado de gemas ou de mitral que possuir (cumulativo, até +3)."
+          "description": "A partir do 5º nível, você pode se beneficiar de um item vestido adicional. Além disso, a CD para resistir às suas habilidades de burguês aumenta em +1 se você possuir um item banhado a ouro, cravejado de gemas ou de mitral. Esse aumento é cumulativo; possuir três itens diferentes com as três modificações aumenta a CD em +3."
         }
       ]
     },
@@ -77,12 +88,14 @@
     },
     {
       "nivel": 20,
-      "remove": ["realeza"],
+      "remove": [
+        "realeza"
+      ],
       "adiciona": [
         {
           "id": "magnata",
           "name": "Magnata",
-          "description": "No 20º nível, quando usa Desmoralizar, a penalidade em testes de ataque também se aplica à CD das habilidades das criaturas afetadas. Sempre que consome um tibar de ouro para pagar o custo em PM de uma habilidade, você recebe 10 PV temporários cumulativos, que duram até o fim da cena."
+          "description": "No 20º nível, quando você usa Desmoralizar, a penalidade em testes de ataque também se aplica à CD das habilidades das criaturas afetadas. Além disso, sempre que consome um tibar de ouro para pagar o custo em PM de uma habilidade, você recebe 10 PV temporários cumulativos, que duram até o fim da cena."
         }
       ]
     }

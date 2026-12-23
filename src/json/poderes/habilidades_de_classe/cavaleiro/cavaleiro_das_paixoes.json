@@ -6,10 +6,9 @@
   "description": "Você recebe +5 em testes de atributo para usar suas Paixões. Pré-requisito: um poder de Paixão.",
   "requirements": [
     {
-      "type": "feature_group",
+      "type": "any_feature_prefix",
       "sub_type": "hard",
-      "group": "poder_de_paixao",
-      "value": 1
+      "prefix": "paixao_"
     }
   ],
   "effects": [

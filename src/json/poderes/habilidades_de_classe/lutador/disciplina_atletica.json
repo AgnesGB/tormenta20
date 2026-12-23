@@ -11,11 +11,18 @@
       "value": 9
     }
   ],
-  "effects": "ver_texto",
+  "effects": [
+    {
+      "type": "reroll",
+      "requirement": "falhar_em_teste_de_resistencia",
+      "skill": "atletismo"
+    }
+  ],
   "costs": [
     {
       "value": 2,
       "type": "PM"
     }
-  ]
+  ],
+  "livro": "herois_de_arton"
 }

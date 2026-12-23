@@ -3,24 +3,25 @@
   "name": "Blindagem",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_inventor",
-  "description": "Você pode somar o modificador de Inteligência na Defesa quando usa armadura pesada. Se fizer isso, não pode somar o modificador de Destreza, mesmo que outras habilidades ou efeitos permitam isso (como a modificação Delicada, por exemplo).",
+  "description": "Você pode usar sua Inteligência na Defesa quando usa armadura pesada. Se fizer isso, não pode somar sua Destreza, mesmo que outras habilidades ou efeitos permitam isso.",
   "requirements": [
-     {
-      "type": "character_lvl",
-      "sub_type": "hard",
-      "value": 8
-    },
     {
       "type": "feature",
       "sub_type": "hard",
       "id": "couraceiro"
+    },
+    {
+      "type": "character_lvl",
+      "sub_type": "hard",
+      "value": 8
     }
   ],
   "effects": [
     {
       "type": "use_defense_attr",
       "attr": "int",
-      "requirements": "nao_somar_mod_des"
+      "requirement": "armadura_pesada",
+      "note": "nao_soma_destreza"
     }
   ],
   "costs": null

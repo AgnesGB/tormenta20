@@ -24,7 +24,10 @@
     },
     {
       "type": "skill_improvement",
-      "skill": ["acrobacia", "enganacao_para_fintar"],
+      "skill": [
+        "acrobacia",
+        "enganacao_para_fintar"
+      ],
       "value": 2,
       "duration": "cena_ou_ate_atordoado_ou_condicao_de_movimento"
     },

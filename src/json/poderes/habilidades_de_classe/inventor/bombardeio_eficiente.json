@@ -14,7 +14,8 @@
   "effects": [
     {
       "type": "ignore_RD",
-      "value": 10
+      "value": 10,
+      "item_type": "preparado_alquimico_ou_pocao_de_dano"
     }
   ],
   "costs": [
@@ -22,5 +23,6 @@
       "value": 1,
       "type": "PM"
     }
-  ]
+  ],
+  "livro": "herois_de_arton"
 }

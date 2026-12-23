@@ -9,11 +9,6 @@
       "type": "character_lvl",
       "sub_type": "hard",
       "value": 17
-    },
-    {
-      "type": "feature",
-      "sub_type": "hard",
-      "id": "orgulho"
     }
   ],
   "effects": [
@@ -27,12 +22,6 @@
       "note": "uma_vez_por_cena_gasta_5_pm_extras_para_dobrar_o_bonus_de_orgulho_e_rolar_dois_dados_no_teste_usando_o_melhor_resultado"
     }
   ],
-  "costs": [
-    {
-      "value": 5,
-      "type": "PM",
-      "note": "apenas_para_o_efeito_de_dobrar_o_bonus_uma_vez_por_cena"
-    }
-  ],
+  "costs": null,
   "livro": "herois_de_arton"
 }

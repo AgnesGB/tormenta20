@@ -3,9 +3,9 @@
   "name": "Mestre Caçador",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_cacador",
-  "description": "No 20º nível, você pode usar a habilidade Marca da Presa como uma ação livre. Além disso, quando usa a habilidade, pode gastar +5 PM para aumentar sua margem de ameaça contra a criatura em +2. Se você reduz uma criatura contra a qual usou Marca da Presa a 0 pontos de vida, recupera 5 PM.",
+  "description": "No 20º nível, você pode usar a habilidade Marca da Presa como uma ação livre. Além disso, quando usa a habilidade, pode pagar 5 PM para aumentar sua margem de ameaça contra a criatura em +2. Se você reduz uma criatura contra a qual usou Marca da Presa a 0 pontos de vida, recupera 5 PM.",
   "requirements": [
-     {
+    {
       "type": "character_lvl",
       "sub_type": "hard",
       "value": 20
@@ -16,11 +16,24 @@
       "feature": "marca_da_presa"
     }
   ],
-  "effects": "ver_texto",
-  "costs": [
+  "effects": [
     {
-    "value": 5,
-    "type": "PM"
+      "type": "change_action_type",
+      "ability": "marca_da_presa",
+      "action": "livre"
+    },
+    {
+      "type": "critical_range_improvement",
+      "value": 2,
+      "extra_pm": 5,
+      "applies_to": "criatura_marcada"
+    },
+    {
+      "type": "resource_gain",
+      "resource": "PM",
+      "value": 5,
+      "trigger": "reduzir_criatura_marcada_a_0_pv"
     }
-  ]
+  ],
+  "costs": null
 }

@@ -3,7 +3,7 @@
   "name": "Cabeçada",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_lutador",
-  "description": "Quando faz um ataque desarmado, você pode gastar 2 PM. Se fizer isso, o oponente fica desprevenido contra este ataque. Você só pode usar este poder uma vez por cena contra uma mesma criatura.",
+  "description": "Quando faz um ataque desarmado, você pode gastar 2 PM. Se fizer isso, o oponente fica desprevenido contra este ataque. Você só pode usar este poder uma vez por cena contra um mesmo alvo.",
   "requirements": [
     {
       "type": "attack_type",
@@ -14,14 +14,15 @@
   "effects": [
     {
       "type": "condition",
-      "condition": "desprevinido",
-      "duration": "instantaneo"
+      "condition": "desprevenido",
+      "duration": "instantaneo",
+      "uses": "uma_vez_por_cena_por_alvo"
     }
   ],
   "costs": [
     {
-    "value": 2,
-    "type": "PM"
+      "value": 2,
+      "type": "PM"
     }
   ]
 }

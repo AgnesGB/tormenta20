@@ -3,28 +3,56 @@
   "name": "Explorador",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_cacador",
-  "description": "No 3º nível, escolha um tipo de terreno entre aquático ártico, colina, deserto, floresta, montanha, pântano, planície, subterrâneo ou urbano. A partir do 11º nível, você também pode escolher área de Tormenta. Quando estiver no tipo de terreno escolhido, você soma seu bônus de Sabedoria (mínimo +1) na Defesa e nos testes de Acrobacia, Atletismo, Furtividade, Percepção e Sobrevivência. A cada quatro níveis, escolha outro tipo de terreno para receber o bônus ou aumente o bônus em um tipo de terreno já escolhido em +2.",
+  "description": "No 3º nível, escolha um tipo de terreno entre aquático, ártico, colina, deserto, floresta, montanha, pântano, planície, subterrâneo ou urbano. A partir do 11º nível, você também pode escolher área de Tormenta. Quando estiver no tipo de terreno escolhido, você soma sua Sabedoria (mínimo +1) na Defesa e nos testes de Acrobacia, Atletismo, Furtividade, Percepção e Sobrevivência. A cada quatro níveis, escolha outro tipo de terreno para receber o bônus ou aumente o bônus em um tipo de terreno já escolhido em +2.",
   "requirements": [
-     {
+    {
       "type": "character_lvl",
-      "sub_type": "hard",
-      "value": [3,7,11,15,19]
+      "sub_type": "soft",
+      "value": [
+        3,
+        7,
+        11,
+        15,
+        19
+      ]
     },
     {
       "type": "terrain_type",
       "sub_type": "soft",
-      "terrain": ["aquatico", "artico", "colina", "deserto", "floresta", "montanha", "pantano", "planicie", "subterraneo", "urbano", "tormenta"]
+      "terrain": [
+        "aquatico",
+        "artico",
+        "colina",
+        "deserto",
+        "floresta",
+        "montanha",
+        "pantano",
+        "planicie",
+        "subterraneo",
+        "urbano",
+        "tormenta"
+      ]
     }
   ],
   "effects": [
     {
       "type": "add_attr_bonus_to_defense",
-      "attr": "sab"
+      "attr": "sab",
+      "minimum": 1,
+      "requirement": "terreno_escolhido"
     },
     {
       "type": "add_attr_bonus_to_skill",
       "attr": "sab",
-      "skil": ["acrobacia", "atletismo", "furtividade", "percepcao", "sobrevivencia"]
+      "minimum": 1,
+      "requirement": "terreno_escolhido",
+      "skill": [
+        "acrobacia",
+        "atletismo",
+        "furtividade",
+        "percepcao",
+        "sobrevivencia"
+      ]
     }
   ],
   "costs": null

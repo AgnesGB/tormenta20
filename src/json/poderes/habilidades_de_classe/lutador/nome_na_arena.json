@@ -3,18 +3,36 @@
   "name": "Nome na Arena",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_lutador",
-  "description": "Você construiu uma reputação no circuito de lutas de Arton. Escolha uma perícia que represente a característica pela qual você é conhecido, como Atletismo para uma fama de musculoso ou Intimidação para uma fama de “malvado\". Uma vez por cena, você pode gastar uma ação de movimento para fazer um teste dessa perícia (CD 10) e impressionar os presentes. Se passar, você recebe +1 em todos os seus testes de perícias baseadas em Carisma até o fim da cena. Esse bônus aumenta em +1 para cada 5 pontos pelos quais o resultado do teste exceder a CD (+2 para um resultado 15 +3 para 20 e assim por diante). Como alternativa, você pode aplicar esse bônus em seu próximo teste de ataque.",
+  "description": "Você construiu uma reputação no circuito de lutas de Arton. Uma vez por cena, pode gastar uma ação completa para fazer um teste de Luta (CD 10) e impressionar os presentes. Se passar, você recebe +2 em todos os seus testes de perícias originalmente baseadas em Carisma até o fim da cena e a atitude de qualquer pessoa que seja fã de lutas aumenta em uma categoria em relação a você (veja a página 259). Esse bônus aumenta em +2 para cada 10 pontos pelos quais o resultado do teste exceder a CD (+4 para um resultado 20, +6 para 30 e assim por diante).",
   "requirements": [
-     {
+    {
       "type": "character_lvl",
       "sub_type": "hard",
-      "value": 12
+      "value": 11
     }
   ],
-  "effects": "ver_texto",
+  "effects": [
+    {
+      "type": "skill_improvement",
+      "skill": "pericias_baseadas_em_carisma",
+      "value": 2,
+      "duration": "cena",
+      "test": {
+        "skill": "luta",
+        "cd": 10
+      },
+      "scaling": "mais_2_a_cada_10_pontos_acima_da_cd",
+      "uses": "uma_vez_por_cena"
+    },
+    {
+      "type": "attitude_improvement",
+      "value": 1,
+      "target": "fas_de_lutas"
+    }
+  ],
   "costs": [
     {
-    "type": "acao_de_movimento"
+      "type": "acao_completa"
     }
   ]
 }

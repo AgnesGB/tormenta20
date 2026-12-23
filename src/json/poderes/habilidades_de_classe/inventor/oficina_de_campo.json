@@ -3,7 +3,7 @@
   "name": "Oficina de Campo",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_inventor",
-  "description": "Você pode gastar uma hora e 2 PM para fazer a manutenção do equipamento de seu grupo. Cada membro do grupo escolhe uma arma, armadura ou escudo para manutenção. Armas recebem +1 em testes de ataque, armaduras e escudos têm sua penalidade de armadura reduzida em 1. Os benefícios duram um dia.",
+  "description": "Você pode gastar uma hora e 2 PM para fazer a manutenção do equipamento de seu grupo. Cada membro do grupo escolhe uma arma, armadura ou escudo para manutenção. Armas recebem +1 em testes de ataque, armaduras e escudos aumentam seu bônus na Defesa em +1. Os benefícios duram um dia.",
   "requirements": [
     {
       "type": "skill_training",
@@ -11,15 +11,28 @@
       "skill": "oficio_armeiro"
     }
   ],
-  "effects": "ver_texto",
-  "costs": [
+  "effects": [
     {
-    "value": 1,
-    "type": "PM"
+      "type": "attack_improvement",
+      "value": 1,
+      "item_type": "arma",
+      "duration": "um_dia"
     },
     {
-    "value": 1,
-    "type": "hora"
+      "type": "defense_improvement",
+      "value": 1,
+      "item_type": "armadura_ou_escudo",
+      "duration": "um_dia"
+    }
+  ],
+  "costs": [
+    {
+      "value": 2,
+      "type": "PM"
+    },
+    {
+      "value": 1,
+      "type": "hora"
     }
   ]
 }

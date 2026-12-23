@@ -14,13 +14,14 @@
   "effects": [
     {
       "type": "damage_improvement",
-      "value": "1d6_a_cada_3m_de_deslocamento"
+      "value": "1d6_a_cada_3m_de_deslocamento",
+      "limit": "nivel_do_personagem"
     }
   ],
   "costs": [
     {
-    "value": 2,
-    "type": "PM"
+      "value": 2,
+      "type": "PM"
     }
   ]
 }

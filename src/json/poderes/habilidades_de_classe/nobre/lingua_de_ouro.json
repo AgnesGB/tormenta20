@@ -1,19 +1,19 @@
 {
   "id": "lingua_de_ouro",
-  "name": "Lingua de Ouro",
+  "name": "Língua de Ouro",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_nobre",
-  "description": "Você pode gastar uma ação padrão e 6 PM para gerar o efeito da magia Enfeitiçar com os aprimoramentos de sugerir ação e afetar todas as criaturas dentro do alcance (CD Car). Esta não é uma habilidade mágica e provém de sua capacidade de influenciar outras pessoas.",
+  "description": "Você pode gastar uma ação padrão e 4 PM para gerar o efeito da magia Enfeitiçar com os aprimoramentos de sugerir ação e afetar todas as criaturas dentro do alcance (CD Car). Esta não é uma habilidade mágica e provém de sua capacidade de influenciar outras pessoas.",
   "requirements": [
-     {
-      "type": "character_lvl",
-      "sub_type": "hard",
-      "value": 8
-    },
     {
       "type": "feature",
       "sub_type": "hard",
       "id": "lingua_de_prata"
+    },
+    {
+      "type": "character_lvl",
+      "sub_type": "hard",
+      "value": 8
     }
   ],
   "effects": [
@@ -24,11 +24,11 @@
   ],
   "costs": [
     {
-    "value": 5,
-    "type": "PM"
+      "value": 4,
+      "type": "PM"
     },
     {
-    "type": "acao_padrao"
+      "type": "acao_padrao"
     }
   ]
 }

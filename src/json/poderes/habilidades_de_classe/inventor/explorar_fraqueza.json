@@ -13,9 +13,9 @@
   ],
   "effects": [
     {
-      "type": "damage_resist_improvement",
+      "type": "ignore_RD",
       "value": 5,
-      "note": "ignora_5_pontos_de_rd_do_alvo_de_encontrar_fraqueza",
+      "requirement": "inimigo_alvo_de_encontrar_fraqueza",
       "duration": "cena"
     }
   ],

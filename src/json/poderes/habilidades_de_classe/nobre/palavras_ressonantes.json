@@ -9,11 +9,6 @@
       "type": "character_lvl",
       "sub_type": "hard",
       "value": 5
-    },
-    {
-      "type": "feature",
-      "sub_type": "hard",
-      "id": "palavras_afiadas"
     }
   ],
   "effects": [

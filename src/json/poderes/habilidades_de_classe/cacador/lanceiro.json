@@ -7,26 +7,17 @@
   "requirements": null,
   "effects": [
     {
-      "type": "attack_improvement",
-      "value": 2,
+      "type": "weapon_group_bonus",
+      "attack": 2,
+      "damage": 2,
       "applies_to": "lancas_exceto_montadas_e_de_justa"
     },
     {
-      "type": "damage_improvement",
-      "value": 2,
-      "applies_to": "lancas_exceto_montadas_e_de_justa"
-    },
-    {
-      "type": "damage_improvement",
-      "value": 1,
-      "unit": "passo",
-      "condition": "empunhando_com_duas_maos",
-      "applies_to": "lancas_exceto_montadas_e_de_justa"
-    },
-    {
-      "type": "special",
-      "value": "considerada_arma_alongada",
-      "condition": "empunhando_com_duas_maos"
+      "type": "weapon_group_bonus",
+      "damage_steps": 1,
+      "requirement": "empunhando_com_duas_maos",
+      "applies_to": "lancas_exceto_montadas_e_de_justa",
+      "special": "considerada_arma_alongada"
     }
   ],
   "livro": "herois_de_arton"

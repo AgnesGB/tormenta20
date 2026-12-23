@@ -3,7 +3,7 @@
   "name": "Poderio Muscular",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_lutador",
-  "description": "No 2º nível, você aprende e pode lançar Primor Atlético, mas apenas em si mesmo. Esta não é uma habilidade mágica e provém de seu extenso treinamento físico (Magias Simuladas).",
+  "description": "No 2º nível, você aprende e pode lançar Primor Atlético, mas apenas em si mesmo. Esta não é uma habilidade mágica e provém de seu extenso treinamento físico (veja “Magias Simuladas”, p. 44).",
   "requirements": [
     {
       "type": "character_lvl",
@@ -11,6 +11,14 @@
       "value": 2
     }
   ],
-  "effects": "ver_texto",
-  "costs": null
+  "effects": [
+    {
+      "type": "grant_spell",
+      "spell": "primor_atletico",
+      "target": "apenas_em_si_mesmo",
+      "simulated": true
+    }
+  ],
+  "costs": null,
+  "livro": "herois_de_arton"
 }

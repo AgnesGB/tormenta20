@@ -3,7 +3,7 @@
   "name": "Postura de Combate: Muralha Intransponível",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_cavaleiro",
-  "description": "Para assumir esta postura você precisa estar empunhando um escudo. Você recebe +1 na Defesa e em Reflexos. Além disso, quando sofre um ataque que permite um teste de Reflexos para reduzir o dano à metade, não sofre nenhum dano se passar. Para cada 2 PM adicionais que gastar quando assumir a postura, aumenta esse bônus em +1. Por fim, enquanto mantiver esta postura, seu deslocamento é reduzido para 3m.",
+  "description": "Para assumir esta postura você precisa estar empunhando um escudo. Você recebe +1 na Defesa e em Reflexos. Além disso, quando sofre um efeito que permite um teste de Reflexos para reduzir o dano à metade, não sofre nenhum dano se passar. Para cada 2 PM adicionais que gastar quando assumir a postura, aumente esse bônus em +1. Por fim, enquanto mantiver esta postura, seu deslocamento é reduzido para 3m.",
   "requirements": [
     {
       "type": "hold_shield",
@@ -12,27 +12,31 @@
   ],
   "effects": [
     {
-      "type": "displacement_reduce",
-      "value": 3
-    },
-    {
       "type": "defense_improvement",
-      "value": 1
+      "value": 1,
+      "duration": "cena",
+      "requirement": "postura_ativa"
     },
     {
       "type": "skill_improvement",
       "value": 1,
-      "skill": "reflexos"
+      "skill": "reflexos",
+      "duration": "cena",
+      "requirement": "postura_ativa"
+    },
+    {
+      "type": "displacement_reduce",
+      "value": 3,
+      "duration": "cena"
     }
   ],
   "costs": [
     {
-    "value": 2,
-    "type": "PM"
+      "value": 2,
+      "type": "PM"
     },
     {
-     "action": "moviment",
-     "type": "acao" 
+      "type": "acao_de_movimento"
     }
   ]
 }

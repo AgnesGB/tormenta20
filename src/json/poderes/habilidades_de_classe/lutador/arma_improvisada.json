@@ -3,7 +3,7 @@
   "name": "Arma Improvisada",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_lutador",
-  "description": "Ao usar armas improvisadas, você usa as estatísticas de seu ataque desarmado — bônus de ataque, margem de ameaça etc. — mas seu dano aumenta em um passo. Você pode gastar uma ação de movimento para procurar uma pedra, cadeira, garrafa ou qualquer coisa que possa usar como arma. Faça um teste de Percepção (CD 20). Se você passar, encontra uma arma improvisada. Armas improvisadas são frágeis; se você errar um ataque e o resultado do d20 for um número ímpar, a arma quebra.",
+  "description": "Para você, atacar com armas improvisadas conta como fazer um ataque desarmado, mas seu dano aumenta em um passo. Você pode gastar uma ação de movimento para procurar uma pedra, cadeira, garrafa ou qualquer coisa que possa usar como arma. Faça um teste de Percepção (CD 20). Se você passar, encontra uma arma improvisada. Armas improvisadas são frágeis; se você errar um ataque e o resultado do d20 for um número ímpar, a arma quebra.",
   "requirements": [
     {
       "type": "weapon_type",
@@ -14,7 +14,17 @@
   "effects": [
     {
       "type": "damage_improvement",
-      "value": "um_passo"
+      "value": "um_passo",
+      "requirement": "arma_improvisada_conta_como_ataque_desarmado"
+    },
+    {
+      "type": "find_item",
+      "item": "arma_improvisada",
+      "action": "acao_de_movimento",
+      "test": {
+        "skill": "percepcao",
+        "cd": 20
+      }
     }
   ],
   "costs": null

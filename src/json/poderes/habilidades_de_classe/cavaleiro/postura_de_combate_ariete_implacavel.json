@@ -1,9 +1,9 @@
 {
   "id": "postura_de_combate_ariete_implacavel",
-  "name": "Postura de Combate: Aríete Implacável.",
+  "name": "Postura de Combate: Aríete Implacável",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_cavaleiro",
-  "description": "Ao assumir esta postura, você aumenta o bônus de ataque em investidas em +2. Para cada 2 PM adicionais que gastar quando assumir a postura, aumenta o bônus de ataque em +1. Além disso, se fizer uma investida contra um objeto, causa +2d8 de dano. Você precisa se deslocar todos os turnos para manter esta postura ativa.",
+  "description": "Ao assumir esta postura, você aumenta o bônus de ataque em investidas em +2. Para cada 2 PM adicionais que gastar quando assumir a postura, aumenta o bônus de ataque em +1. Além disso, se fizer uma investida contra um construto ou objeto, causa +2d8 de dano. Você precisa se deslocar todos os turnos para manter esta postura ativa.",
   "requirements": [
     {
       "type": "manouver",
@@ -13,22 +13,25 @@
   ],
   "effects": [
     {
-      "type": "damage_improvement",
-      "value": "2d8"
+      "type": "attack_improvement",
+      "value": 2,
+      "duration": "cena",
+      "requirements": "investida"
     },
     {
-      "type": "attack_improvement",
-      "value": 2
+      "type": "damage_improvement",
+      "value": "2d8",
+      "duration": "cena",
+      "requirement": "investida_contra_construto_ou_objeto"
     }
   ],
   "costs": [
     {
-    "value": 2,
-    "type": "PM"
+      "value": 2,
+      "type": "PM"
     },
     {
-     "action": "moviment",
-     "type": "acao" 
+      "type": "acao_de_movimento"
     }
   ]
 }

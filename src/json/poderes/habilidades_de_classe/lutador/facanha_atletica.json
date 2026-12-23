@@ -20,7 +20,9 @@
   "costs": [
     {
       "value": "a_sua_escolha",
-      "type": "PM"
+      "type": "PM",
+      "limit": "forca"
     }
-  ]
+  ],
+  "livro": "herois_de_arton"
 }

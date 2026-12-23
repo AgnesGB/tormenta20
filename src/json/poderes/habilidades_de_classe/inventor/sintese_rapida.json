@@ -3,7 +3,7 @@
   "name": "Síntese Rápida",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_inventor",
-  "description": "Você fabrica itens alquímicos e poções em uma categoria de tempo menor. Três meses viram um mês, um mês vira uma semana, uma semana vira um dia e um dia vira uma hora (o tempo mínimo).",
+  "description": "Quando fabrica um item alquímico ou poção, você pode fabricar o dobro de doses no mesmo tempo (pagando o custo de matéria-prima de cada uma).",
   "requirements": [
     {
       "type": "feature",
@@ -11,6 +11,15 @@
       "id": "alquimista_iniciado"
     }
   ],
-  "effects": "ver_texto",
+  "effects": [
+    {
+      "type": "create_item",
+      "item": [
+        "item_alquimico",
+        "pocao"
+      ],
+      "amount": "dobro_de_doses_no_mesmo_tempo"
+    }
+  ],
   "costs": null
 }

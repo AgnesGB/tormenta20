@@ -3,7 +3,7 @@
   "name": "Empatia Selvagem",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_druida",
-  "description": "Você pode se comunicar com animais por meio de linguagem corporal e vocalizações. Você pode usar Adestramento com animais para mudar atitude e pedir favores (veja Diplomacia, na página 117).",
+  "description": "Você pode se comunicar com animais por meio de linguagem corporal e vocalizações. Você pode usar Adestramento com animais para mudar atitude e persuasão (veja Diplomacia, na página 118).",
   "requirements": null,
   "effects": "ver_texto",
   "costs": null

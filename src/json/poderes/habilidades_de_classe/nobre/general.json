@@ -3,28 +3,24 @@
   "name": "General",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_nobre",
-  "description": "Quando você usa o poder Estrategista, os aliados direcionados recebem 1d4 pontos de mana temporários. Esses PM duram até o fim do turno do aliado e não podem ser usados em efeitos que concedam PM.",
+  "description": "Quando você usa o poder Estrategista, aliados direcionados recebem 1d4 PM temporários. Esses PM duram até o fim do turno do aliado e não podem ser usados em efeitos que concedam PM.",
   "requirements": [
-     {
-      "type": "character_lvl",
-      "sub_type": "hard",
-      "value": 12
-    },
-    {
-      "type": "fearute_actived",
-      "sub_type": "soft",
-      "feature": "estrategista"
-    },
     {
       "type": "feature",
       "sub_type": "hard",
-      "id": "estrategista"
+      "id": "estrategia"
+    },
+    {
+      "type": "character_lvl",
+      "sub_type": "hard",
+      "value": 12
     }
   ],
   "effects": [
     {
-      "type": "PM_allw_improvement",
+      "type": "temporary_PM",
       "value": "1d4",
+      "target": "aliados_direcionados",
       "duration": "fim_do_turno_do_aliado"
     }
   ],

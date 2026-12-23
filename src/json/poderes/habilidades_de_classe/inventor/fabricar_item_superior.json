@@ -3,14 +3,41 @@
   "name": "Fabricar Item Superior",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_inventor",
-  "description": "No 2º nível, você recebe um item superior com preço de até T$ 2.000 e passa a poder fabricar itens superiores com uma modificação. Veja o Capítulo 3: Equipamento para a lista de modificações.\nNos níveis 4, 6, 8, 10 e 12, você pode substituir esse item por um item superior com duas, três, quatro, cinco e seis modificações, respectivamente, e passa a poder fabricar itens superiores com essa quantidade de modificações. O item do 4º nível tem limite de preço de T$ 5.000. Os demais itens não possuem limitação de preço.\nConsidera-se que você estava trabalhando nos itens e você não gasta dinheiro ou tempo neles (mas gasta em itens que fabricar futuramente).",
+  "description": "No 2º nível, você recebe um item superior com preço de até T$ 2.000 e passa a poder fabricar itens superiores com uma melhoria. Veja o Capítulo 3: Equipamento para a lista de melhorias.\nNos níveis 5, 8 e 11, você pode substituir esse item por um item superior com duas, três e quatro melhorias, respectivamente, e passa a poder fabricar itens superiores com essa quantidade de melhorias. Considera-se que você estava trabalhando nos itens e você não gasta dinheiro ou tempo neles (mas gasta em itens que fabricar futuramente).",
   "requirements": [
-     {
+    {
       "type": "character_lvl",
-      "sub_type": "hard",
-      "value": [2,4,6,8,10,12]
+      "sub_type": "soft",
+      "value": [
+        2,
+        5,
+        8,
+        11
+      ]
     }
   ],
-  "effects": "vert_texto",
-  "costs": "ver_texto"
+  "effects": [
+    {
+      "type": "grant_item",
+      "item": "item_superior",
+      "price_limit": 2000,
+      "improvements_by_level": {
+        "2": 1,
+        "5": 2,
+        "8": 3,
+        "11": 4
+      }
+    },
+    {
+      "type": "create_item",
+      "item": "item_superior",
+      "improvements_by_level": {
+        "2": 1,
+        "5": 2,
+        "8": 3,
+        "11": 4
+      }
+    }
+  ],
+  "costs": null
 }

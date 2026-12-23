@@ -21,7 +21,10 @@
       "type": "condition",
       "condition": "caido",
       "requirement": "vencer_manobra",
-      "target": ["voce", "oponente"]
+      "target": [
+        "voce",
+        "oponente"
+      ]
     },
     {
       "type": "damage_ataque",

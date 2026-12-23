@@ -7,24 +7,25 @@
   "requirements": [
     {
       "type": "equipment",
-      "sub_type": "hard",
+      "sub_type": "soft",
       "value": "arma_corpo_a_corpo_de_duas_maos"
     }
   ],
   "effects": [
     {
-      "type": "saving_throw_improvement",
+      "type": "skill_improvement",
       "value": 2,
-      "save": "fortitude",
-      "max_bonus": 5,
-      "scalable_with_pm": true
+      "skill": "fortitude",
+      "duration": "cena",
+      "requirement": "postura_ativa",
+      "max_bonus": 5
     },
     {
       "type": "damage_improvement",
       "value": 2,
-      "applies_to": "arma_de_duas_maos_empunhada",
-      "max_bonus": 5,
-      "scalable_with_pm": true
+      "duration": "cena",
+      "requirement": "arma_de_duas_maos_empunhada",
+      "max_bonus": 5
     },
     {
       "type": "forced_movement",
@@ -36,5 +37,14 @@
       "value": "atacar_todos_os_turnos"
     }
   ],
-  "livro": "herois_de_arton"
+  "livro": "herois_de_arton",
+  "costs": [
+    {
+      "value": 2,
+      "type": "PM"
+    },
+    {
+      "type": "acao_de_movimento"
+    }
+  ]
 }

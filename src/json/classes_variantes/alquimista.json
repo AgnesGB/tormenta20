@@ -6,7 +6,9 @@
   "diffs": [
     {
       "nivel": 1,
-      "remove": ["propotipo"],
+      "remove": [
+        "prototipo"
+      ],
       "adiciona": [
         {
           "id": "laboratorio_pessoal",
@@ -17,18 +19,22 @@
     },
     {
       "nivel": 2,
-      "remove": ["fabricar_item_superior"],
+      "remove": [
+        "fabricar_item_superior"
+      ],
       "adiciona": [
         {
           "id": "alquimista_iniciado",
           "name": "Alquimista Iniciado",
-          "description": "No 2º nível, você recebe o poder Alquimista Iniciado: um livro de fórmulas que permite fabricar poções com fórmulas conhecidas de 1º e 2º círculos."
+          "description": "No 2º nível, você recebe o poder Alquimista Iniciado (veja Tormenta20, p. 68)."
         }
       ]
     },
     {
       "nivel": 3,
-      "remove": ["comerciante"],
+      "remove": [
+        "comerciante"
+      ],
       "adiciona": [
         {
           "id": "mistura_basica",
@@ -50,7 +56,9 @@
     },
     {
       "nivel": 7,
-      "remove": ["encontrar_fraqueza"],
+      "remove": [
+        "encontrar_fraqueza"
+      ],
       "adiciona": [
         {
           "id": "magia_engarrafada",
@@ -66,29 +74,33 @@
         {
           "id": "odores_alquimicos",
           "name": "Odores Alquímicos",
-          "description": "A partir do 8º nível, você pode gastar uma ação completa para detectar a presença de itens alquímicos e poções em alcance médio. No caso de itens alquímicos, você descobre seu tipo e uso geral. Para poções, você identifica qual magia ela emula e com quantos pontos de mana foi fabricada."
+          "description": "A partir do 8º nível, você pode gastar uma ação completa para detectar a presença de itens alquímicos e poções em alcance médio. No caso de itens alquímicos, você descobre seu tipo (preparado, veneno etc.) e uso geral (curar, fornecer bônus etc.). Para poções, você identifica qual magia ela emula e com quantos pontos de mana foi fabricada."
         }
       ]
     },
     {
       "nivel": 9,
-      "remove": ["fabricar_item_magico"],
+      "remove": [
+        "fabricar_item_magico"
+      ],
       "adiciona": [
         {
           "id": "fabricar_emulsao",
           "name": "Fabricar Emulsão",
-          "description": "No 9º nível, você aprende a fabricar emulsões com um encanto (óleos que concedem encantos temporários a um item). Nos níveis 13 e 17, você aprende a fabricar emulsões com respectivamente dois e três encantos."
+          "description": "No 9º nível, você aprende a fabricar emulsões com um encanto. Nos níveis 13 e 17, você aprende a fabricar emulsões com respectivamente dois e três encantos.\nUma emulsão é um óleo que concede propriedades mágicas a um item. Usá-la é uma ação padrão e fornece um ou mais encantos para um item até o fim da cena. Conceder um encanto através de uma emulsão não tem custo adicional (além do gasto do óleo) e conta no limite de encantos do item. Existem emulsões com um, dois e três encantos. Se um encanto contido em uma emulsão tiver outro como pré-requisito, a emulsão deve incluir também esse pré-requisito. Fabricar uma emulsão segue as mesmas regras para itens alquímicos, mas o custo e a CD dependem da quantidade de encantos contidos no óleo (1 encanto: T$ 250, CD 25; 2 encantos: T$ 750, CD 30; 3 encantos: T$ 1.500, CD 35). Por sua volatilidade, que exige do criador manutenção constante, além da necessidade de supervisão em sua aplicação, emulsões não são comercializadas."
         }
       ]
     },
     {
       "nivel": 10,
-      "remove": ["olho_do_dragao"],
+      "remove": [
+        "olho_do_dragao"
+      ],
       "adiciona": [
         {
           "id": "mestre_alquimista",
           "name": "Mestre Alquimista",
-          "description": "No 10º nível, você recebe o poder Mestre Alquimista: pode fabricar poções com fórmulas que conheça de qualquer círculo."
+          "description": "No 10º nível, você recebe o poder Mestre Alquimista (veja Tormenta20, p. 69)."
         }
       ]
     },
@@ -105,12 +117,14 @@
     },
     {
       "nivel": 20,
-      "remove": ["obra_prima"],
+      "remove": [
+        "obra_prima"
+      ],
       "adiciona": [
         {
           "id": "pedra_filosofal",
           "name": "Pedra Filosofal",
-          "description": "No 20º nível, você recebe uma pedra filosofal. Enquanto estiver de posse dela, você tem Cura Acelerada 10 e rola dois dados em testes de Fortitude (usa o melhor). Se você ou um aliado em alcance curto for reduzido a 0 PV ou morrer, pode sacrificar a pedra para conceder o efeito básico de Segunda Chance (reconstruindo o corpo do alvo, se necessário)."
+          "description": "No 20º nível, você recebe uma pedra filosofal, um material que combina alquimia, magia e sua própria energia vital em uma fórmula única. Enquanto estiver de posse de sua pedra filosofal, você tem Cura Acelerada 10 e, quando faz um teste de Fortitude, rola dois dados e usa o melhor resultado. Além disso, se você ou um aliado em alcance curto for reduzido a 0 PV ou morrer, você pode sacrificar sua pedra filosofal para salvar essa criatura. A pedra se estilhaça em uma explosão de energia positiva que fornece ao alvo o efeito básico da magia Segunda Chance (com o efeito adicional de reconstruir o corpo do alvo, caso tenha sido destruído ou desintegrado). Você só pode ter uma pedra filosofal por vez; se perdê-la, pode fabricar outra com uma semana de trabalho e o gasto de T$ 18.000."
         }
       ]
     }

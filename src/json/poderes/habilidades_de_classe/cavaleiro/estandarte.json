@@ -3,24 +3,25 @@
   "name": "Estandarte",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_cavaleiro",
-  "description": "Sua flâmula torna-se célebre, um símbolo de inspiração para seus aliados. No início de cada cena, você e todos os aliados que possam ver seu estandarte recebem um número de PM temporários igual ao seu bônus de Carisma (mínimo 1). PM temporários desaparecem no final da cena.",
+  "description": "Sua flâmula torna-se um símbolo de inspiração. No início de cada cena, você e todos os aliados que possam ver seu estandarte recebem um número de PM temporários igual ao seu Carisma (mínimo 1). Esses pontos temporários desaparecem no final da cena.",
   "requirements": [
-    {
-      "type": "character_lvl",
-      "sub_type": "hard",
-      "value": 14
-    },
     {
       "type": "feature",
       "sub_type": "hard",
       "id": "titulo_cavaleiro"
+    },
+    {
+      "type": "character_lvl",
+      "sub_type": "hard",
+      "value": 14
     }
   ],
   "effects": [
     {
-      "type": "PM_improvement",
-      "value": "bonus_de_carisma",
-      "duration": "cena"
+      "type": "temporary_PM",
+      "value": "carisma_minimo_1",
+      "duration": "cena",
+      "target": "voce_e_aliados_que_vejam_o_estandarte"
     }
   ],
   "costs": null

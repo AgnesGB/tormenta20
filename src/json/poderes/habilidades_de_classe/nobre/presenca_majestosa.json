@@ -3,17 +3,12 @@
   "name": "Presença Majestosa",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_nobre",
-  "description": "Você impõe respeito a todos. A habilidade Presença Aristocrática passa a funcionar contra criaturas com Int 1 ou mais (passa a afetar até mesmo animais, embora continue não funcionando contra criaturas sem valor de Inteligência). Além disso, você pode usá-la mais de uma vez contra uma mesma criatura na mesma cena.",
+  "description": "Sua Presença Aristocrática passa a funcionar contra qualquer criatura com valor de Inteligência (passa a afetar até mesmo animais, embora continue não funcionando contra criaturas sem Int). Além disso, você pode usá-la mais de uma vez contra uma mesma criatura na mesma cena.",
   "requirements": [
-     {
+    {
       "type": "character_lvl",
       "sub_type": "hard",
       "value": 16
-    },
-    {
-      "type": "feature",
-      "sub_type": "hard",
-      "id": "presenca_aristocratica"
     }
   ],
   "effects": "ver_texto",

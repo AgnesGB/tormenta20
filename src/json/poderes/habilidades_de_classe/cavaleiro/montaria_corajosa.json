@@ -3,7 +3,7 @@
   "name": "Montaria Corajosa",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_cavaleiro",
-  "description": "Sua montaria concede +1d6 em rolagens de dano corpo a corpo (cumulativo com qualquer bônus que ela já forneça como aliado).",
+  "description": "Sua montaria concede +1d6 em rolagens de dano corpo a corpo (cumulativo com qualquer bônus que ela já forneça como parceiro).",
   "requirements": [
     {
       "type": "feature",
@@ -15,7 +15,7 @@
     {
       "type": "damage_improvement",
       "value": "1d6",
-      "requirements": "dano_corpo_a_corpo"
+      "requirement": "montado_corpo_a_corpo"
     }
   ],
   "costs": null

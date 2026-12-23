@@ -5,27 +5,28 @@
   "sub_type": "poder_de_lutador",
   "description": "Se estiver agarrando uma criatura e fizer um teste de manobra contra ela para causar dano, o dano desarmado aumenta em um passo.",
   "requirements": [
-     {
-      "type": "character_lvl",
-      "sub_type": "hard",
-      "value": 4
-    },
     {
       "type": "attr_value",
       "sub_type": "hard",
       "attr": "int",
-      "value": 13
+      "value": 1
     },
     {
       "type": "feature",
       "sub_type": "hard",
       "id": "lutador_de_chao"
+    },
+    {
+      "type": "character_lvl",
+      "sub_type": "hard",
+      "value": 4
     }
   ],
   "effects": [
     {
       "type": "damage_improvement",
-      "value": "um_passo"
+      "value": "um_passo",
+      "requirement": "teste_de_manobra_para_causar_dano_em_criatura_agarrada"
     }
   ],
   "costs": null

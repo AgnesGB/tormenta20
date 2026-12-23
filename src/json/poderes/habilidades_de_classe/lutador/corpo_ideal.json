@@ -13,13 +13,26 @@
   ],
   "effects": [
     {
+      "type": "immunity",
+      "immunity": [
+        "cansaco",
+        "metabolismo",
+        "veneno"
+      ]
+    },
+    {
       "type": "RD_improvement",
       "value": 10
     },
     {
       "type": "damage_improvement",
-      "value": "2d10"
+      "value": "2d10",
+      "weapon": [
+        "desarmado",
+        "arremesso"
+      ]
     }
   ],
-  "costs": null
+  "costs": null,
+  "livro": "herois_de_arton"
 }

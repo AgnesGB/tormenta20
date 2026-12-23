@@ -9,18 +9,18 @@
       "type": "character_lvl",
       "sub_type": "hard",
       "value": 7
-    },
-    {
-      "type": "feature",
-      "sub_type": "hard",
-      "id": "mistura_basica"
-    },
-    {
-      "type": "feature",
-      "sub_type": "hard",
-      "id": "aplicacao_rapida"
     }
   ],
-  "effects": "ver_texto",
-  "costs": null
+  "effects": [
+    {
+      "type": "extend_feature",
+      "features": [
+        "mistura_basica",
+        "aplicacao_rapida"
+      ],
+      "item_type": "pocao"
+    }
+  ],
+  "costs": null,
+  "livro": "herois_de_arton"
 }

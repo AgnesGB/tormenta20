@@ -6,10 +6,10 @@
   "description": "Sua contagem de combinações aumenta em +2 (em vez de +1) para cada ataque de Combinação diferente com o qual você acertar o oponente.",
   "requirements": [
     {
-      "type": "feature",
+      "type": "any_feature_prefix",
       "sub_type": "hard",
-      "id": "dois_poderes_de_combinacao",
-      "note": "requer_dois_poderes_quaisquer_da_familia_combinacao"
+      "prefix": "combinacao_",
+      "count": 2
     }
   ],
   "effects": [

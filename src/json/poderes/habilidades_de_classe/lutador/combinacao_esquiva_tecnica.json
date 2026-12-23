@@ -6,10 +6,11 @@
   "description": "Uma vez por rodada, quando sofre um ataque corpo a corpo, você pode gastar 2 PM para fazer um teste de Reflexos oposto ao teste de Percepção do atacante. Você recebe um bônus nesse teste igual à sua contagem de combinações. Se vencer o teste oposto, você evita o ataque e recebe +5 em seu próximo teste de ataque desarmado contra o atacante nessa rodada.",
   "requirements": [
     {
-      "type": "feature",
+      "type": "any_feature_prefix",
       "sub_type": "hard",
-      "id": "um_poder_de_combinacao",
-      "note": "requer_qualquer_poder_da_familia_combinacao"
+      "prefix": "combinacao_",
+      "count": 1,
+      "except": "combinacao_esquiva_tecnica"
     },
     {
       "type": "take_damage",

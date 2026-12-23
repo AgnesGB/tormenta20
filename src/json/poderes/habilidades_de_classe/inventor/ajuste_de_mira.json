@@ -3,13 +3,8 @@
   "name": "Ajuste de Mira",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_inventor",
-  "description": "Você pode gastar uma ação de movimento e uma quantidade de PM a sua escolha (limitado pelo seu bônus de Inteligência) para aprimorar uma arma de ataque à distância que esteja usando. Para cada PM que gastar, você recebe +1 em rolagens de dano com a arma até o final da cena.",
+  "description": "Você pode gastar uma ação padrão e uma quantidade de PM a sua escolha (limitado pela sua Inteligência) para aprimorar uma arma de ataque à distância. Para cada PM que gastar, você recebe +1 em rolagens de dano com a arma até o final da cena.",
   "requirements": [
-    {
-      "type": "weapon_type",
-      "sub_type": "soft",
-      "weapon": "a_distancia"
-    },
     {
       "type": "feature",
       "sub_type": "hard",
@@ -19,13 +14,19 @@
   "effects": [
     {
       "type": "damage_improvement",
-      "value": "1_por_PM"
+      "value": "1_por_PM",
+      "weapon": "a_distancia",
+      "duration": "cena"
     }
   ],
   "costs": [
     {
-    "value": "a_sua_escolha",
-    "type": "PM"
+      "value": "a_sua_escolha",
+      "type": "PM",
+      "limit": "inteligencia"
+    },
+    {
+      "type": "acao_padrao"
     }
   ]
 }

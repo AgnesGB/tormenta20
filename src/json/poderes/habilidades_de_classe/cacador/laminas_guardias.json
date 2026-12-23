@@ -20,13 +20,13 @@
     {
       "type": "defense_improvement",
       "value": 2,
-      "condition": "empunhando_duas_armas_corpo_a_corpo",
+      "requirement": "empunhando_duas_armas_corpo_a_corpo",
       "applies_to": "contra_inimigos_em_alcance_natural"
     },
     {
       "type": "saving_throw_improvement",
       "value": 2,
-      "condition": "empunhando_duas_armas_corpo_a_corpo",
+      "requirement": "empunhando_duas_armas_corpo_a_corpo",
       "applies_to": "contra_inimigos_em_alcance_natural"
     }
   ],

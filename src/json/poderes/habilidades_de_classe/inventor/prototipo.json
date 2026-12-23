@@ -3,8 +3,23 @@
   "name": "Protótipo",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_inventor",
-  "description": "Você começa o jogo com um item superior com uma modificação ou 10 itens alquímicos, com preço total de até T$ 500. Veja o Capítulo 3: Equipamento para a lista de itens.",
-  "requirements": "ver_texto",
-  "effects": "ver_texto",
+  "description": "Você começa o jogo com um item superior, ou com 10 itens alquímicos, com preço total de até T$ 500. Veja o Capítulo 3: Equipamento para a lista de itens.",
+  "requirements": [
+    {
+      "type": "character_lvl",
+      "sub_type": "hard",
+      "value": 1
+    }
+  ],
+  "effects": [
+    {
+      "type": "grant_item",
+      "options": [
+        "item_superior",
+        "10_itens_alquimicos"
+      ],
+      "price_limit": 500
+    }
+  ],
   "costs": null
 }

@@ -9,11 +9,6 @@
       "type": "character_lvl",
       "sub_type": "hard",
       "value": 20
-    },
-    {
-      "type": "feature",
-      "sub_type": "hard",
-      "id": "desmoralizar"
     }
   ],
   "effects": "ver_texto",
