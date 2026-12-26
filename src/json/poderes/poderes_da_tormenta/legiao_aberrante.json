@@ -2,7 +2,18 @@
   "id": "legiao_aberrante",
   "name": "Legião Aberrante",
   "description": "Seu corpo se transforma em uma massa de insetos rubros. Você pode atravessar qualquer espaço por onde seja possível passar uma moeda (mas considera esses espaços como terreno difícil) e recebe +1 em testes contra manobras de combate e de resistência contra efeitos que tenham você como alvo (mas não efeitos de área). Este bônus aumenta em +1 para cada dois outros poderes da Tormenta que você possui.",
-  "prerequisites": ["Anatomia Insana", "três outros poderes da Tormenta"],
+  "prerequisites": [
+    {
+      "type": "feature",
+      "sub_type": "hard",
+      "id": "anatomia_insana"
+    },
+    {
+      "type": "tormenta_powers",
+      "sub_type": "hard",
+      "count": 3
+    }
+  ],
   "effects": {
     "type": "passive",
     "movement": "atravessar espaços de moeda (como terreno difícil)",

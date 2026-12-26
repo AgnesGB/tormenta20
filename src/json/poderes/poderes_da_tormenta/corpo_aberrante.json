@@ -2,7 +2,13 @@
   "id": "corpo_aberrante",
   "name": "Corpo Aberrante",
   "description": "Crostas vermelhas em várias partes de seu corpo tornam seus ataques mais perigosos. Seu dano desarmado aumenta em um passo, mais um passo para cada quatro outros poderes da Tormenta que você possui.",
-  "prerequisites": ["outro poder da Tormenta"],
+  "prerequisites": [
+    {
+      "type": "tormenta_powers",
+      "sub_type": "hard",
+      "count": 1
+    }
+  ],
   "effects": {
     "type": "passive",
     "unarmed_damage": {

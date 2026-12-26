@@ -3,13 +3,13 @@
   "name": "Mira Apurada",
   "type": "poder_geral",
   "sub_type": "poder_de_combate",
-  "description": "Você pode gastar uma ação de movimento para mirar. Se fizer isso, recebe +2 em testes de ataque e na margem de ameaça com ataques à distância até o fim do turno.",
+  "description": "Quando usa a ação mirar, você recebe +2 em testes de ataque e na margem de ameaça com ataques à distância até o fim do turno.",
   "requirements": [
     {
       "type": "attr_value",
       "sub_type": "hard",
       "attr": "sab",
-      "value": 13
+      "value": 1
     },
     {
       "type": "feature",
@@ -34,10 +34,5 @@
       "duration": "fim_do_turno"
     }
   ],
-  "costs": [
-    {
-    "value": 1,
-    "type": "move_action"
-    }
-  ]
+  "costs": null
 }

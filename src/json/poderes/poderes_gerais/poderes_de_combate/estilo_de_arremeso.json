@@ -1,19 +1,19 @@
 {
   "id": "estilo_de_arremeso",
-  "name": "Estilo de Arremeso",
+  "name": "Estilo de Arremesso",
   "type": "poder_geral",
   "sub_type": "poder_de_combate",
-  "description": "Você pode sacar armas de arremesso como uma ação livre e recebe +2 nas rolagens de dano com elas.",
+  "description": "Você pode sacar armas de arremesso como uma ação livre e recebe +2 nas rolagens de dano com elas. Se também possuir o poder Saque Rápido, também recebe +2 nos testes de ataque com essas armas.",
   "requirements": [
+    {
+      "type": "skill_training",
+      "sub_type": "hard",
+      "skill": "pontaria"
+    },
     {
       "type": "weapon_type",
       "sub_type": "soft",
       "weapons": "arremesso"
-    },
-    {
-      "type": "expertise",
-      "sub_type": "hard",
-      "skill": "pontaria"
     }
   ],
   "effects": [

@@ -2,7 +2,7 @@
   "id": "voracis",
   "name": "Voracis",
   "description": "Thera (povo-trovão) também conhecido como \"caçadoras\", entre os humanoides mais agressivos de Arton, temidas até pelos outros thera. Lembram uma mulher baixa e esguia com postura de pantera, pele marrom-avermelhada, olhos amarelos de leoa, cauda escamada e crista colorida. Sociedade rígida e matriarcal, onde as mulheres caçam, lutam e lideram; machos são raros e suas vidas consideradas valiosas. Habitam vilas nas copas das árvores conectadas ao solo por elevadores de corda, escolhendo sua líder através de desafios de combate.",
-  "size": "medio",
+  "size": "médio",
   "movement": 9,
   "vision": "normal",
   "vision_range": null,

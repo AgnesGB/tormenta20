@@ -1,0 +1,26 @@
+{
+  "id": "chassi_de_gelo_eterno",
+  "name": "Chassi de Gelo Eterno",
+  "type": "habilidade_de_raca",
+  "race": "golem",
+  "description": "Constituição +2. Seu deslocamento é 6m, mas não é reduzido por uso de armadura ou excesso de carga. Você recebe imunidade a frio e redução de fogo 10, mas não pode escolher elemental (fogo) ou vapor como sua fonte de energia. Você leva um dia para vestir ou remover uma armadura; por ser acoplada, ela não conta no limite de itens que você pode usar (mas você só pode usar uma armadura).",
+  "effects": {
+    "movement": 6,
+    "movement_unaffected_by_armor": true,
+    "armor_equip_time": "1 dia",
+    "chassis_attributes": {
+      "constituicao": 2
+    },
+    "immunities": [
+      "frio"
+    ],
+    "damage_reduction": {
+      "fogo": 10
+    },
+    "forbidden_energy_sources": [
+      "elemental_fogo",
+      "vapor"
+    ]
+  },
+  "livro": "ameacas_de_arton"
+}

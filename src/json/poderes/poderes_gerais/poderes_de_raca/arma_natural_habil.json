@@ -6,9 +6,9 @@
   "description": "Escolha uma arma natural fornecida por raça com a qual você possa gastar 1 PM para fazer um ataque corpo a corpo extra quando faz a ação agredir. Você não precisa gastar pontos de mana para isso. Você continua só podendo fazer isso uma vez por rodada.",
   "requirements": [
     {
-      "type": "feature",
+      "type": "natural_weapon",
       "sub_type": "hard",
-      "id": "arma_natural_de_habilidade_racial"
+      "source": "race"
     }
   ],
   "effects": [

@@ -1,0 +1,23 @@
+{
+  "id": "adaptacao_elemental",
+  "name": "Adaptação Elemental",
+  "type": "habilidade_de_raca",
+  "race": "golem",
+  "description": "Quando sofre dano de ácido, eletricidade, fogo, frio, luz ou trevas, você pode gastar 2 PM para receber redução 10 contra esse tipo de dano até o fim da cena.",
+  "effects": {
+    "cost_pm": 2,
+    "reaction_damage_reduction": {
+      "value": 10,
+      "damage_types": [
+        "acido",
+        "eletricidade",
+        "fogo",
+        "frio",
+        "luz",
+        "trevas"
+      ],
+      "duration": "cena"
+    }
+  },
+  "livro": "ameacas_de_arton"
+}

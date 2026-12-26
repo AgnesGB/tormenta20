@@ -1,9 +1,19 @@
 {
   "id": "palavra_de_poder",
   "name": "Palavra de Poder",
-  "deities": ["tanna_toh"],
+  "deities": [
+    "tanna_toh"
+  ],
   "description": "Você aprende e pode lançar Comando. Caso aprenda novamente essa magia, seu custo diminui em –1 PM.",
-  "effects": { "type": "passivo", "efeito": "aprende e pode lançar Comando; aprender de novo reduz o custo em -1 PM" },
+  "effects": {
+    "type": "passivo",
+    "efeito": "aprende e pode lançar Comando; aprender de novo reduz o custo em -1 PM",
+    "grants_spell": "Comando",
+    "spell_cost_reduction": {
+      "spell": "Comando",
+      "reduction": 1
+    }
+  },
   "prerequisites": [],
   "livro": "deuses_de_arton"
 }

@@ -1,6 +1,18 @@
 {
   "id": "dom_da_profecia",
   "name": "Dom da Profecia",
-  "deities": ["thyatis"],
-  "description": "Você pode lançar Augúrio. Caso aprenda novamente essa magia, seu custo diminui em –1 PM. Você também pode gastar 2 PM para receber +2 em um teste."
+  "deities": [
+    "thyatis"
+  ],
+  "description": "Você pode lançar Augúrio. Caso aprenda novamente essa magia, seu custo diminui em –1 PM. Você também pode gastar 2 PM para receber +2 em um teste.",
+  "effects": {
+    "type": "active",
+    "cost": "2 PM",
+    "benefit": "+2 em um teste",
+    "grants_spell": "Augúrio",
+    "spell_cost_reduction": {
+      "spell": "Augúrio",
+      "reduction": 1
+    }
+  }
 }

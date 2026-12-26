@@ -3,13 +3,13 @@
   "name": "Aparência Inofensiva",
   "type": "poder_geral",
   "sub_type": "poder_de_destino",
-  "description": "A primeira criatura inteligente (Int 3 ou mais) que atacar você em uma cena deve fazer um teste de Vontade (CD Car). Se falhar, perderá sua ação. Este poder só funciona uma vez por cena; independentemente de a criatura falhar ou não no teste, poderá atacá-lo nas rodadas seguintes.",
+  "description": "A primeira criatura inteligente (Int –3 ou maior) que atacar você em uma cena deve fazer um teste de Vontade (CD Car). Se falhar, perderá sua ação. Este poder só funciona uma vez por cena; independentemente de a criatura falhar ou não no teste, poderá atacá-lo nas rodadas seguintes.",
   "requirements": [
     {
       "type": "attr_value",
       "sub_type": "hard",
       "attr": "car",
-      "value": 13
+      "value": 1
     },
     {
       "type": "enemy_attr_value",

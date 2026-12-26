@@ -1,0 +1,15 @@
+{
+  "id": "arma_acoplada",
+  "name": "Arma Acoplada",
+  "type": "habilidade_de_raca",
+  "race": "golem",
+  "description": "Você possui uma arma acoplada ao seu corpo. Ela fica recolhida em um compartimento e não pode ser desarmada, e você conta como se tivesse Saque Rápido para usá-la. Um personagem treinado em Ofício (artesão) pode substituir essa arma com uma hora de trabalho e o gasto de T$ 100.",
+  "effects": {
+    "attached_weapon": {
+      "cannot_be_disarmed": true,
+      "counts_as": "saque_rapido",
+      "replace": "Ofício (artesão), 1 hora e T$ 100"
+    }
+  },
+  "livro": "ameacas_de_arton"
+}

@@ -3,13 +3,13 @@
   "name": "Esquiva",
   "type": "poder_geral",
   "sub_type": "poder_de_combate",
-  "description": "Você recebe +2 em Defesa e Reflexos.",
+  "description": "Você recebe +2 na Defesa e Reflexos.",
   "requirements": [
     {
       "type": "attr_value",
       "sub_type": "hard",
       "attr": "des",
-      "value": 13
+      "value": 1
     }
   ],
   "effects": [

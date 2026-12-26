@@ -9,12 +9,12 @@
       "type": "attr_value",
       "sub_type": "hard",
       "attr": "des",
-      "value": 13
+      "value": 1
     },
     {
-      "type": "power",
+      "type": "feature",
       "sub_type": "hard",
-      "power": "estilo_de_arremeso"
+      "id": "estilo_de_arremeso"
     }
   ],
   "effects": [
@@ -22,6 +22,12 @@
       "type": "active",
       "cost": "1 PM",
       "trigger": "ataque_arremesso"
+    }
+  ],
+  "costs": [
+    {
+      "value": 1,
+      "type": "PM"
     }
   ]
 }

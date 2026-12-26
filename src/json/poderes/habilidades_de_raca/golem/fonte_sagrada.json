@@ -1,0 +1,16 @@
+{
+  "id": "fonte_sagrada",
+  "name": "Fonte Sagrada",
+  "type": "habilidade_de_raca",
+  "race": "golem",
+  "description": "Você foi animado por um texto ou símbolo sagrado depositado em seu corpo. Você pode lançar uma magia divina de 1º círculo a sua escolha (atributo-chave Sabedoria). Caso aprenda novamente essa magia, seu custo diminui em –1 PM. Alguém treinado em Religião pode trocar essa magia com um ritual que demora um dia e exige o gasto de um pergaminho mágico com outra magia de 1º círculo.",
+  "effects": {
+    "spell_choice": {
+      "type": "divina",
+      "circle": 1,
+      "attribute": "sabedoria"
+    },
+    "relearn_discount_pm": 1
+  },
+  "livro": "ameacas_de_arton"
+}

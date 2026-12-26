@@ -3,13 +3,18 @@
   "name": "Estilo de Duas Armas",
   "type": "poder_geral",
   "sub_type": "poder_de_combate",
-  "description": "Se estiver usando duas armas (e pelo menos uma delas for leve) e fizer a ação atacar, você pode fazer dois ataques, um com cada arma. Se fizer isso, sofre –2 em todos os testes de ataque até o seu próximo turno. Se você possuir Ambidestria, não sofre essa penalidade.",
+  "description": "Se estiver empunhando duas armas (e pelo menos uma delas for leve) e fizer a ação agredir, você pode fazer dois ataques, um com cada arma. Se fizer isso, sofre –2 em todos os testes de ataque até o seu próximo turno. Se possuir Ambidestria, em vez disso não sofre penalidade para usá-lo.",
   "requirements": [
     {
       "type": "attr_value",
       "sub_type": "hard",
       "attr": "des",
-      "value": 15
+      "value": 2
+    },
+    {
+      "type": "skill_training",
+      "sub_type": "hard",
+      "skill": "luta"
     },
     {
       "type": "dual_weapons",
@@ -20,11 +25,6 @@
       "type": "action_type",
       "sub_type": "soft",
       "action": "atacar"
-    },
-    {
-      "type": "expertise",
-      "sub_type": "hard",
-      "id": "luta"
     }
   ],
   "effects": [

@@ -3,16 +3,16 @@
   "name": "Bloqueio com Escudo",
   "type": "poder_geral",
   "sub_type": "poder_de_combate",
-  "description": "Quando é atingido por um ataque, habilidade ou magia, você pode gastar 1 PM para receber resistência a dano contra este ataque igual ao bônus na Defesa que seu escudo fornece. Você só pode usar este poder se estiver usando um escudo.",
+  "description": "Quando sofre dano, você pode gastar 1 PM para receber redução de dano igual ao bônus na Defesa que seu escudo fornece contra este dano. Você só pode usar este poder se estiver usando um escudo.",
   "requirements": [
-    {
-      "type": "shield_equipped",
-      "sub_type": "soft"
-    },
     {
       "type": "feature",
       "sub_type": "hard",
       "id": "estilo_de_arma_e_escudo"
+    },
+    {
+      "type": "shield_equipped",
+      "sub_type": "soft"
     }
   ],
   "effects": [
@@ -24,8 +24,8 @@
   ],
   "costs": [
     {
-    "value": 1,
-    "type": "PM"
+      "value": 1,
+      "type": "PM"
     }
   ]
 }

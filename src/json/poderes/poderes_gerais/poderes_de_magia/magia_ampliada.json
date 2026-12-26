@@ -6,9 +6,9 @@
   "description": "Aumenta o alcance da magia em um passo (de curto para médio, de médio para longo) ou dobra a área de efeito da magia. Por exemplo, uma Bola de Fogo ampliada tem seu alcance aumentado para longo ou sua área aumentada para 12m de raio.",
   "requirements": [
     {
-      "type": "expertise",
-      "sub_type": "soft",
-      "skill": "lancar_magias"
+      "type": "magic_circle",
+      "sub_type": "hard",
+      "circle": 1
     }
   ],
   "effects": [
@@ -23,8 +23,8 @@
   ],
   "costs": [
     {
-    "value": 2,
-    "type": "PM"
+      "value": 2,
+      "type": "PM"
     }
   ]
 }

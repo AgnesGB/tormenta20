@@ -14,10 +14,10 @@
       ]
     },
     {
-      "type": "class_feature",
+      "type": "magic_circle",
       "sub_type": "hard",
-      "id": "magias",
-      "note": "divinas"
+      "circle": 1,
+      "spell_type": "divina"
     }
   ],
   "effects": [

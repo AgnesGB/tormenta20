@@ -1,0 +1,22 @@
+{
+  "id": "chassi_de_pedra",
+  "name": "Chassi de Pedra",
+  "type": "habilidade_de_raca",
+  "race": "golem",
+  "description": "Constituição +2. Você não pode correr e seu deslocamento é 6m, mas não é reduzido por uso de armadura ou excesso de carga. Você recebe redução de corte, fogo e perfuração 5. Você leva um dia para vestir ou remover uma armadura; por ser acoplada, ela não conta no limite de itens que você pode usar (mas você só pode usar uma armadura).",
+  "effects": {
+    "movement": 6,
+    "movement_unaffected_by_armor": true,
+    "armor_equip_time": "1 dia",
+    "chassis_attributes": {
+      "constituicao": 2
+    },
+    "cannot_run": true,
+    "damage_reduction": {
+      "corte": 5,
+      "fogo": 5,
+      "perfuracao": 5
+    }
+  },
+  "livro": "ameacas_de_arton"
+}

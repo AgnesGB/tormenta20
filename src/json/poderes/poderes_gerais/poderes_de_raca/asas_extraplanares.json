@@ -8,7 +8,10 @@
     {
       "type": "race",
       "sub_type": "hard",
-      "race": "suraggel"
+      "race": [
+        "aggelus",
+        "sulfure"
+      ]
     }
   ],
   "effects": [
@@ -22,7 +25,8 @@
   "costs": [
     {
       "value": 1,
-      "type": "PM_por_rodada"
+      "type": "PM",
+      "per": "rodada"
     }
   ]
 }

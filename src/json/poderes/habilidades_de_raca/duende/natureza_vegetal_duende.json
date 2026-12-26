@@ -1,0 +1,15 @@
+{
+  "id": "natureza_vegetal_duende",
+  "name": "Natureza Vegetal",
+  "type": "habilidade_de_raca",
+  "race": "duende",
+  "description": "Você é imune a atordoamento e metamorfose, mas é afetado por efeitos que afetam plantas monstruosas — se o efeito não tiver um teste de resistência, você tem direito a um teste de Fortitude.",
+  "effects": {
+    "imunidades": [
+      "atordoamento",
+      "metamorfose"
+    ],
+    "special": "afetado por efeitos que afetam plantas monstruosas"
+  },
+  "livro": "herois_de_arton"
+}

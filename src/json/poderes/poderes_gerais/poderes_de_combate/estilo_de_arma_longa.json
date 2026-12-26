@@ -9,7 +9,7 @@
       "type": "attr_value",
       "sub_type": "hard",
       "attr": "for",
-      "value": 13
+      "value": 1
     },
     {
       "type": "skill_training",
@@ -22,7 +22,9 @@
       "type": "attack_improvement",
       "value": 2,
       "duration": "permanente",
-      "requirements": { "weapon": "arma_longa" }
+      "requirements": {
+        "weapon": "arma_longa"
+      }
     }
   ]
 }

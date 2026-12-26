@@ -1,0 +1,15 @@
+{
+  "id": "chassi_de_bronze",
+  "name": "Chassi de Bronze",
+  "type": "habilidade_de_raca",
+  "race": "golem",
+  "description": "+1 em dois atributos. Seu deslocamento não é reduzido por armaduras pesadas ou excesso de carga. Sua armadura não é acoplada ao seu corpo; você pode removê-la e colocá-la no tempo normal, mas ela conta em seu limite de itens vestidos.",
+  "effects": {
+    "chassis_attributes": {
+      "chosen": 2
+    },
+    "movement": 9,
+    "movement_unaffected_by_armor": true
+  },
+  "livro": "ameacas_de_arton"
+}

@@ -14,12 +14,28 @@
   "effects": [
     {
       "type": "reroll_best_of_two",
-      "skills": ["atletismo", "cavalgar", "iniciativa", "luta", "percepcao", "pontaria", "reflexos"],
+      "skills": [
+        "atletismo",
+        "cavalgar",
+        "iniciativa",
+        "luta",
+        "percepcao",
+        "pontaria",
+        "reflexos"
+      ],
       "condition": "montado",
-      "costs": { "value": 2, "type": "PM" },
+      "costs": {
+        "value": 2,
+        "type": "PM"
+      },
       "duration": "instantanea"
     }
   ],
-  "costs": null,
+  "costs": [
+    {
+      "value": 2,
+      "type": "PM"
+    }
+  ],
   "livro": "ameacas_de_arton"
 }

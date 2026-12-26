@@ -6,9 +6,9 @@
   "description": "Escolha uma de suas armas naturais fornecidas por raça. O dano dessa arma aumenta em um passo e sua margem de ameaça aumenta em +1. Você pode escolher este poder outras vezes para armas naturais diferentes.",
   "requirements": [
     {
-      "type": "feature",
+      "type": "natural_weapon",
       "sub_type": "hard",
-      "id": "arma_natural_de_habilidade_racial"
+      "source": "race"
     }
   ],
   "effects": [

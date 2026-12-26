@@ -11,7 +11,7 @@
       "race": "dahllan"
     },
     {
-      "type": "character_level",
+      "type": "character_lvl",
       "sub_type": "hard",
       "value": 5
     }
@@ -46,7 +46,8 @@
   "costs": [
     {
       "value": 1,
-      "type": "PM_por_gavinha"
+      "type": "PM",
+      "per": "gavinha"
     }
   ]
 }

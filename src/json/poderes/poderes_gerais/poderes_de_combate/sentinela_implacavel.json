@@ -14,10 +14,12 @@
     {
       "type": "skill_training",
       "sub_type": "hard",
-      "skill": [
-        "iniciativa",
-        "percepcao"
-      ]
+      "skill": "iniciativa"
+    },
+    {
+      "type": "skill_training",
+      "sub_type": "hard",
+      "skill": "percepcao"
     },
     {
       "type": "feature",

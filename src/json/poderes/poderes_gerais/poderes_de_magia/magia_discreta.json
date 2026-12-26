@@ -6,20 +6,25 @@
   "description": "Você lança a magia sem gesticular e falar, usando apenas concentração. Isso permite lançar magias com as mãos presas, amordaçado etc. Também permite lançar magias arcanas usando armadura sem teste de Misticismo. Outros personagens só percebem que você lançou uma magia se passarem num teste de Misticismo (CD 20).",
   "requirements": [
     {
-      "type": "expertise",
-      "sub_type": "soft",
-      "skill": "lancar_magias"
+      "type": "magic_circle",
+      "sub_type": "hard",
+      "circle": 1
     }
   ],
   "effects": [
     {
-
+      "type": "spell_enhancement",
+      "effect": "lanca_sem_gesticular_e_falar",
+      "perception_test": {
+        "skill": "misticismo",
+        "cd": 20
+      }
     }
   ],
   "costs": [
     {
-    "value": 2,
-    "type": "PM"
+      "value": 2,
+      "type": "PM"
     }
   ]
 }

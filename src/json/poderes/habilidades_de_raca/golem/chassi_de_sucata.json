@@ -1,0 +1,18 @@
+{
+  "id": "chassi_de_sucata",
+  "name": "Chassi de Sucata",
+  "type": "habilidade_de_raca",
+  "race": "golem",
+  "description": "Força +1 e Constituição +1. Seu deslocamento é 6m, mas não é reduzido por uso de armadura ou excesso de carga. Quando recebe cuidados prolongados com a perícia Ofício (artesão), sua recuperação de PV aumenta em +2 por nível nesse dia (em vez de +1). Você leva um dia para vestir ou remover uma armadura; por ser acoplada, ela não conta no limite de itens que você pode usar (mas você só pode usar uma armadura).",
+  "effects": {
+    "movement": 6,
+    "movement_unaffected_by_armor": true,
+    "armor_equip_time": "1 dia",
+    "chassis_attributes": {
+      "forca": 1,
+      "constituicao": 1
+    },
+    "prolonged_care_bonus": 2
+  },
+  "livro": "ameacas_de_arton"
+}

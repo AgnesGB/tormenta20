@@ -3,22 +3,25 @@
   "name": "Celebrar Ritual",
   "type": "poder_geral",
   "sub_type": "poder_de_magia",
-  "description": "rituais. Isso dobra seu limite de PM, mas muda a execução para 1 hora (ou o dobro, o que for maior). Você gasta T$ 10 em incensos, oferendas etc. por PM do custo total. Após esse gasto, paga apenas metade do custo em PM da magia (após aplicar quaisquer outros efeitos de redução). Assim, um arcanista de 8º nível pode lançar uma magia de 16 PM gastando T$ 160 e 8 PM.",
+  "description": "Você pode lançar magias como rituais. Isso dobra seu limite de PM, mas muda a execução para 1 hora (ou o dobro, o que for maior) e exige um gasto de T$ 10 por PM gasto (em incensos, oferendas...). Assim, um arcanista de 8º nível pode lançar uma magia de 16 PM gastando T$ 160. Magias lançadas como rituais não podem ser armazenadas em itens.",
   "requirements": [
     {
-      "type": "expertise",
+      "type": "class_feature",
       "sub_type": "hard",
-      "skill": ["misticismo", "religiao"]
+      "id": "magias"
+    },
+    {
+      "type": "skill_training",
+      "sub_type": "hard",
+      "skill": [
+        "misticismo",
+        "religiao"
+      ]
     },
     {
       "type": "character_lvl",
       "sub_type": "hard",
       "value": 8
-    },
-    {
-      "type": "expertise",
-      "sub_type": "soft",
-      "skill": "lancar_magias"
     }
   ],
   "effects": [
@@ -29,16 +32,12 @@
     {
       "type": "change_execution",
       "execution": "1_hora"
-    },
-    {
-      "type": "PM_cost_reduction",
-      "value": "¹/2"
     }
   ],
   "costs": [
     {
-    "value": 10,
-    "type": "tibares_por_PM_do_custo_total"
+      "value": 10,
+      "type": "tibares_por_PM_gasto"
     }
   ]
 }

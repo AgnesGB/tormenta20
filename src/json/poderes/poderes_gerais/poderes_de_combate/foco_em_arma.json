@@ -6,14 +6,14 @@
   "description": "Escolha uma arma. Você recebe +2 em testes de ataque com essa arma. Você pode escolher este poder outras vezes para armas diferentes.",
   "requirements": [
     {
+      "type": "proficiency",
+      "sub_type": "hard",
+      "proficiency": "arma_escolhida"
+    },
+    {
       "type": "weapon_type",
       "sub_type": "soft",
       "weapons": "a_sua_escolha"
-    },
-    {
-      "type": "feature",
-      "sub_type": "hard",
-      "id": "proficiencia_com_arma_escolhida"
     }
   ],
   "effects": [

@@ -9,7 +9,7 @@
       "type": "attr_value",
       "sub_type": "hard",
       "attr": "car",
-      "value": 13
+      "value": 1
     },
     {
       "type": "range",
@@ -26,12 +26,12 @@
   ],
   "costs": [
     {
-    "value": 1,
-    "type": "PM"
+      "value": 1,
+      "type": "PM"
     },
     {
-    "value": 1,
-    "type": "acao_de_movimento"
-    } 
+      "value": 1,
+      "type": "acao_de_movimento"
+    }
   ]
 }

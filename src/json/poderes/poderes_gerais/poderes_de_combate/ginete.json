@@ -6,9 +6,9 @@
   "description": "Você passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano. Além disso, não sofre penalidades para atacar à distância ou lançar magias quando montado.",
   "requirements": [
     {
-      "type": "expertise",
+      "type": "skill_training",
       "sub_type": "hard",
-      "id": "cavalgar"
+      "skill": "cavalgar"
     }
   ],
   "effects": [

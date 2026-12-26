@@ -3,13 +3,13 @@
   "name": "Combate Defensivo",
   "type": "poder_geral",
   "sub_type": "poder_de_combate",
-  "description": "Quando usa a ação atacar, você pode usar este poder. Se fizer isso, até seu próximo turno, sofre –2 em todos os testes de ataque, mas recebe +5 na Defesa.",
+  "description": "Quando usa a ação agredir, você pode usar este poder. Se fizer isso, até seu próximo turno, sofre –2 em todos os testes de ataque, mas recebe +5 na Defesa.",
   "requirements": [
     {
       "type": "attr_value",
       "sub_type": "hard",
       "attr": "int",
-      "value": 13
+      "value": 1
     },
     {
       "type": "action_type",

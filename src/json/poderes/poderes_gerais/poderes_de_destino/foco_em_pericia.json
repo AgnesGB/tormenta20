@@ -6,9 +6,8 @@
   "description": "Escolha uma perícia. Quando faz um teste dessa perícia, você pode gastar 1 PM para rolar dois dados e usar o melhor resultado. Você pode escolher este poder outras vezes para perícias diferentes. Este poder não pode ser aplicado em Luta e Pontaria (mas veja Foco em Arma).",
   "requirements": [
     {
-      "type": "expertise",
-      "sub_type": "hard",
-      "id": "pericia_escolhida"
+      "type": "chosen_skill_training",
+      "sub_type": "hard"
     }
   ],
   "effects": [
@@ -19,8 +18,8 @@
   ],
   "costs": [
     {
-    "value": 1,
-    "type": "PM"
+      "value": 1,
+      "type": "PM"
     }
   ]
 }

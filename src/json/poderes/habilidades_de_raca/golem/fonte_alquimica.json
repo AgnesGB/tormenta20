@@ -1,0 +1,14 @@
+{
+  "id": "fonte_alquimica",
+  "name": "Fonte Alquímica",
+  "type": "habilidade_de_raca",
+  "race": "golem",
+  "description": "Uma mistura alquímica gera a energia necessária à sua vida. Você pode gastar uma ação padrão para ingerir um item alquímico qualquer; se fizer isso, recupera 1 PM.",
+  "effects": {
+    "consume_alchemical_item": {
+      "action": "padrão",
+      "recover_pm": 1
+    }
+  },
+  "livro": "ameacas_de_arton"
+}

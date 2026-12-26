@@ -3,18 +3,21 @@
   "name": "Acuidade com Arma",
   "type": "poder_geral",
   "sub_type": "poder_de_combate",
-  "description": "Quando usa uma arma leve de corpo a corpo ou uma arma de arremesso, você pode usar seu modificador de Destreza em vez de Força nos testes de ataque e rolagens de dano.",
+  "description": "Quando usa uma arma corpo a corpo leve ou uma arma de arremesso, você pode usar sua Destreza em vez de Força nos testes de ataque e rolagens de dano.",
   "requirements": [
     {
       "type": "attr_value",
       "sub_type": "hard",
       "attr": "des",
-      "value": 13
+      "value": 1
     },
     {
       "type": "weapon_type",
       "sub_type": "soft",
-      "weapons": ["arma_leve_de_corpo_a_corpo", "arma_de_arremesso"]
+      "weapons": [
+        "arma_leve_de_corpo_a_corpo",
+        "arma_de_arremesso"
+      ]
     }
   ],
   "effects": [

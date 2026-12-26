@@ -1,0 +1,14 @@
+{
+  "id": "florescer_ferico_duende",
+  "name": "Florescer Feérico",
+  "type": "habilidade_de_raca",
+  "race": "duende",
+  "description": "Uma vez por rodada, você pode gastar uma quantidade de PM limitada pela sua Constituição para curar 2d8 PV por PM gasto no início do seu próximo turno.",
+  "effects": {
+    "type": "active",
+    "frequencia": "uma vez por rodada",
+    "limite_pm": "constituicao",
+    "efeito": "cura 2d8 PV por PM gasto no início do seu próximo turno"
+  },
+  "livro": "herois_de_arton"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "chassi_de_carne",
+  "name": "Chassi de Carne",
+  "type": "habilidade_de_raca",
+  "race": "golem",
+  "description": "Constituição +2, Força +1, Carisma –1. Seu deslocamento é 6m, mas não é reduzido por uso de armadura ou excesso de carga. Você recebe imunidade a metamorfose e trevas, mas não pode escolher elemental (água ou fogo) ou vapor como sua fonte de energia, e dano mágico de fogo e frio o deixa lento por 1d4 rodadas. Você leva um dia para vestir ou remover uma armadura; por ser acoplada, ela não conta no limite de itens que você pode usar (mas você só pode usar uma armadura).",
+  "effects": {
+    "movement": 6,
+    "movement_unaffected_by_armor": true,
+    "armor_equip_time": "1 dia",
+    "chassis_attributes": {
+      "constituicao": 2,
+      "forca": 1,
+      "carisma": -1
+    },
+    "immunities": [
+      "metamorfose",
+      "trevas"
+    ],
+    "forbidden_energy_sources": [
+      "elemental_agua",
+      "elemental_fogo",
+      "vapor"
+    ],
+    "slowed_by": {
+      "damage_types": [
+        "fogo",
+        "frio"
+      ],
+      "magical": true,
+      "duration": "1d4 rodadas"
+    }
+  },
+  "livro": "ameacas_de_arton"
+}

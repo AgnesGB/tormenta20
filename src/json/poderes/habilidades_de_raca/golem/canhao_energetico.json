@@ -1,0 +1,22 @@
+{
+  "id": "canhao_energetico",
+  "name": "Canhão Energético",
+  "type": "habilidade_de_raca",
+  "race": "golem",
+  "description": "Se sua arma acoplada for uma arma de fogo, você pode gastar uma ação de movimento e 1 PM para energizá-la. Até o fim da cena, seu próximo ataque com ela causa +1 dado de dano do mesmo tipo. Múltiplos usos deste poder são cumulativos (limitado por sua Constituição).",
+  "prerequisites": [
+    {
+      "type": "feature",
+      "sub_type": "hard",
+      "id": "arma_acoplada",
+      "label": "Arma Acoplada"
+    }
+  ],
+  "effects": {
+    "cost_pm": 1,
+    "action": "movimento",
+    "extra_damage_dice": 1,
+    "stack_limit": "constituicao"
+  },
+  "livro": "ameacas_de_arton"
+}

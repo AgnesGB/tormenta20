@@ -3,7 +3,11 @@
   "name": "Tempo Místico",
   "description": "Você é capaz de acessar uma pequena parte do controle dos lefeu sobre o tempo. Uma vez por rodada, quando você lança uma magia com execução de movimento, padrão ou completa, pode gastar 2 PM e perder 1d6, 1d8 ou 1d12 PV para diminuir o tempo de execução da magia em um, dois ou três passos, respectivamente (até um mínimo de ação livre). Essa perda de vida só pode ser curada com descanso.",
   "prerequisites": [
-    "dois outros poderes da Tormenta"
+    {
+      "type": "tormenta_powers",
+      "sub_type": "hard",
+      "count": 2
+    }
   ],
   "effects": {
     "type": "active",

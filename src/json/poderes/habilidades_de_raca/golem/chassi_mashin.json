@@ -1,0 +1,18 @@
+{
+  "id": "chassi_mashin",
+  "name": "Chassi Mashin",
+  "type": "habilidade_de_raca",
+  "race": "golem",
+  "description": "+1 em dois atributos a sua escolha. Você se torna treinado em duas perícias a sua escolha e pode substituir uma dessas perícias por uma maravilha mecânica. Entretanto, você é sempre Médio. Uma vez por patamar, você pode escolher uma maravilha mecânica no lugar de um poder de classe. Você leva um dia para vestir ou remover uma armadura; por ser acoplada, ela não conta no limite de itens que você pode usar (mas você só pode usar uma armadura).",
+  "effects": {
+    "chassis_attributes": {
+      "chosen": 2
+    },
+    "movement": 9,
+    "armor_equip_time": "1 dia",
+    "trained_skills": 2,
+    "fixed_size": "médio",
+    "mechanical_wonders": "1 no lugar de uma perícia; 1 por patamar no lugar de um poder de classe"
+  },
+  "livro": "ameacas_de_arton"
+}

@@ -8,17 +8,16 @@
     {
       "type": "magic_circle",
       "sub_type": "hard",
-      "value": 2
+      "circle": 2
     },
     {
       "type": "execution_type",
       "sub_type": "soft",
-      "execution": ["movimento", "padrao", "completa"]
-    },
-    {
-      "type": "expertise",
-      "sub_type": "soft",
-      "skill": "lancar_magias"
+      "execution": [
+        "movimento",
+        "padrao",
+        "completa"
+      ]
     }
   ],
   "effects": [
@@ -30,8 +29,8 @@
   ],
   "costs": [
     {
-    "value": 4,
-    "type": "PM"
+      "value": 4,
+      "type": "PM"
     }
   ]
 }

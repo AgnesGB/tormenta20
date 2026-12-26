@@ -1,0 +1,18 @@
+{
+  "id": "chassi_de_barro",
+  "name": "Chassi de Barro",
+  "type": "habilidade_de_raca",
+  "race": "golem",
+  "description": "Constituição +2. Seu deslocamento não é afetado por terreno difícil e você passa automaticamente em testes de Acrobacia para passar por espaços apertados. Se permanecer mais de um dia sem contato com água, você não recupera PM com descanso até voltar para a água. Você leva um dia para vestir ou remover uma armadura; por ser acoplada, ela não conta no limite de itens que você pode usar (mas você só pode usar uma armadura).",
+  "effects": {
+    "chassis_attributes": {
+      "constituicao": 2
+    },
+    "movement": 9,
+    "ignores_difficult_terrain": true,
+    "auto_pass": "acrobacia (espaços apertados)",
+    "needs_water": "sem água por mais de um dia, não recupera PM com descanso",
+    "armor_equip_time": "1 dia"
+  },
+  "livro": "ameacas_de_arton"
+}

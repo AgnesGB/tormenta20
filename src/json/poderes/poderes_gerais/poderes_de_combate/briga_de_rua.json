@@ -6,7 +6,7 @@
   "description": "Você sabe chutar áreas sensíveis dos inimigos e usar outros truques sujos. Uma vez por rodada, quando faz uma finta, você pode gastar 1 PM. Se fizer isso e vencer o teste oposto da finta, além dos efeitos de fintar, você pode fazer um ataque desarmado contra o alvo como uma ação livre. Se acertar esse ataque, causa +2d6 pontos de dano.",
   "requirements": [
     {
-      "type": "class_feature",
+      "type": "feature",
       "sub_type": "hard",
       "id": [
         "briga",

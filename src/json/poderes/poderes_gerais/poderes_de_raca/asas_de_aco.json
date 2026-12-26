@@ -12,13 +12,20 @@
         "harpia",
         "kallyanach",
         "pteros",
-        "suraggel"
+        "aggelus",
+        "sulfure"
       ]
     },
     {
       "type": "feature",
       "sub_type": "hard",
-      "id": "possuir_asas"
+      "id": [
+        "asas_de_abutre",
+        "asas_draconicas",
+        "asas_extraplanares",
+        "senhor_dos_ceus_pteros"
+      ],
+      "label": "Possuir asas"
     }
   ],
   "effects": [

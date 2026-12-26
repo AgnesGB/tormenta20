@@ -9,13 +9,13 @@
       "type": "attr_value",
       "sub_type": "hard",
       "attr": "con",
-      "value": 13
+      "value": 1
     },
     {
       "type": "attr_value",
       "sub_type": "hard",
       "attr": "for",
-      "value": 13
+      "value": 1
     }
   ],
   "effects": [

@@ -6,14 +6,14 @@
   "description": "Se você estiver usando um escudo, o bônus na Defesa que ele fornece aumenta em +2.",
   "requirements": [
     {
-      "type": "expertise",
+      "type": "skill_training",
       "sub_type": "hard",
-      "id": "luta"
+      "skill": "luta"
     },
     {
-      "type": "feature",
+      "type": "proficiency",
       "sub_type": "hard",
-      "id": "proeficiencia_com_escudos"
+      "proficiency": "escudos"
     }
   ],
   "effects": [

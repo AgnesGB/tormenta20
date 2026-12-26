@@ -1,0 +1,15 @@
+{
+  "id": "pernas_aprimoradas",
+  "name": "Pernas Aprimoradas",
+  "type": "habilidade_de_raca",
+  "race": "golem",
+  "description": "Você pode gastar 2 PM para receber +6m em seu deslocamento e +5 em Atletismo até o fim da cena.",
+  "effects": {
+    "cost_pm": 2,
+    "scene_bonus": {
+      "movement": 6,
+      "atletismo": 5
+    }
+  },
+  "livro": "ameacas_de_arton"
+}

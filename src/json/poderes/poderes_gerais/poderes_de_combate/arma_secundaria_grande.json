@@ -3,7 +3,7 @@
   "name": "Arma Secundária Grande",
   "type": "poder_geral",
   "sub_type": "poder_de_combate",
-  "description": "Você pode usar duas armas de uma mão com o poder Estilo de Duas Armas.",
+  "description": "Você pode empunhar duas armas de uma mão com o poder Estilo de Duas Armas.",
   "requirements": [
     {
       "type": "feature",

@@ -3,10 +3,10 @@
   "name": "Saque Rápido",
   "type": "poder_geral",
   "sub_type": "poder_de_combate",
-  "description": "Você recebe +2 em Iniciativa e pode sacar ou guardar itens como uma ação livre (em vez de ação de movimento). Além disso, a ação que você gasta para recarregar uma arma de disparo diminui em uma categoria (ação completa para padrão, padrão para movimento, movimento para livre).",
+  "description": "Você recebe +2 em Iniciativa e pode sacar ou guardar itens como uma ação livre (em vez de ação de movimento). Além disso, a ação que você gasta para recarregar armas de disparo diminui em uma categoria (ação completa para padrão, padrão para movimento, movimento para livre).",
   "requirements": [
     {
-      "type": "expertise",
+      "type": "skill_training",
       "sub_type": "hard",
       "skill": "iniciativa"
     }
@@ -20,7 +20,10 @@
     {
       "type": "change_action_type",
       "action": "livre",
-      "sub_action": ["sacar", "guardar"]
+      "sub_action": [
+        "sacar",
+        "guardar"
+      ]
     }
   ]
 }

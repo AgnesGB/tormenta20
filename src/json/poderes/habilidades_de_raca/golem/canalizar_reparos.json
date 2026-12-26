@@ -1,0 +1,13 @@
+{
+  "id": "canalizar_reparos",
+  "name": "Canalizar Reparos",
+  "type": "habilidade_de_raca",
+  "race": "golem",
+  "description": "Como uma ação completa, você pode gastar pontos de mana para recuperar pontos de vida, à taxa de 5 PV por PM.",
+  "effects": {
+    "activated": true,
+    "action": "completa",
+    "heal_per_pm": 5
+  },
+  "livro": "ameacas_de_arton"
+}

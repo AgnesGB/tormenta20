@@ -6,19 +6,19 @@
   "description": "Seu deslocamento não é reduzido por usar armaduras pesadas.",
   "requirements": [
     {
-      "type": "armor_type",
-      "sub_type": "soft",
-      "aermor": "pesada"
-    },
-    {
       "type": "feature",
       "sub_type": "hard",
       "id": "encouracado"
     },
     {
-      "type": "level",
+      "type": "character_lvl",
       "sub_type": "hard",
       "value": 12
+    },
+    {
+      "type": "armor_type",
+      "sub_type": "soft",
+      "aermor": "pesada"
     }
   ],
   "effects": [

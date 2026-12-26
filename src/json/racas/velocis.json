@@ -2,7 +2,7 @@
   "id": "velocis",
   "name": "Velocis",
   "description": "Thera (povo-trovão) parecido com um antílope, verdadeira máquina de correr e saltar, entre as criaturas terrestres mais rápidas de Arton. Nômades que vivem em campo aberto, especialmente na Grande Savana, nunca ficando muito tempo no mesmo lugar. Orgulhosamente covardes — nenhuma honra ou amor próprio os impede de violar promessas, abandonar companheiros ou recorrer a golpes baixos — mas mestres em sobrevivência, valiosos como batedores, rastreadores ou curandeiros. Os únicos thera que escolhem devotos divinos como líderes, tradicionalmente uma clériga de Marah chamada Sarana.",
-  "size": "medio",
+  "size": "médio",
   "movement": 12,
   "vision": "normal",
   "vision_range": null,

@@ -6,14 +6,14 @@
   "description": "Você pode gastar uma ação padrão e 1 PM para assustar todas as criaturas a sua escolha em alcance curto. Veja a perícia Intimidação para as regras de assustar.",
   "requirements": [
     {
+      "type": "skill_training",
+      "sub_type": "hard",
+      "skill": "intimidacao"
+    },
+    {
       "type": "range_type",
       "sub_type": "soft",
       "range": "curto"
-    },
-    {
-      "type": "expertise",
-      "sub_type": "hard",
-      "skill": "intimidacao"
     }
   ],
   "effects": [
@@ -24,12 +24,12 @@
   ],
   "costs": [
     {
-    "value": 1,
-    "type": "PM"
+      "value": 1,
+      "type": "PM"
     },
     {
-    "value": 1,
-    "type": "acao_padrao"
+      "value": 1,
+      "type": "acao_padrao"
     }
   ]
 }

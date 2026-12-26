@@ -8,12 +8,10 @@
     {
       "type": "skill_training",
       "sub_type": "hard",
-      "skill": "oficio_alquimia"
+      "skill": "oficio_alquimista"
     }
   ],
   "effects": [
-    {
-      
-    }
+    {}
   ]
 }

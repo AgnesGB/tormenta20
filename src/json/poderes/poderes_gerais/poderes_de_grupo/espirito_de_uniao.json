@@ -14,6 +14,31 @@
       "type": "feature",
       "sub_type": "hard",
       "id": "exercito_de_um_grupo_so"
+    },
+    {
+      "type": "feature",
+      "sub_type": "hard",
+      "id": [
+        "abrir_a_guarda",
+        "ajuda_do_amador",
+        "apontar_fraqueza",
+        "barragem_de_golpes",
+        "bode_expiatorio",
+        "bote_coletivo",
+        "conforto_familiar",
+        "conselhos_salvadores",
+        "corrente_de_corpos",
+        "defesa_do_martir",
+        "dinheiro_atrai_dinheiro",
+        "escudo_vivo",
+        "magia_comunitaria",
+        "mao_amiga",
+        "parede_de_escudos",
+        "presenca_luminosa",
+        "saude_coletiva",
+        "uma_mao_lava_a_outra"
+      ],
+      "label": "Outro poder de grupo"
     }
   ],
   "effects": [

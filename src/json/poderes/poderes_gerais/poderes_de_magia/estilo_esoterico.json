@@ -6,15 +6,22 @@
   "description": "Uma vez por rodada, quando faz a ação agredir em corpo a corpo enquanto empunha um item esotérico, você pode gastar 2 PM para lançar uma magia como uma ação livre. A magia precisa ter execução original de movimento, padrão ou completa.",
   "requirements": [
     {
-      "type": "skill_training",
+      "type": "magic_circle",
       "sub_type": "hard",
-      "skill": [
-        "luta",
-        "misticismo"
-      ]
+      "circle": 1
     },
     {
-      "type": "character_level",
+      "type": "skill_training",
+      "sub_type": "hard",
+      "skill": "luta"
+    },
+    {
+      "type": "skill_training",
+      "sub_type": "hard",
+      "skill": "misticismo"
+    },
+    {
+      "type": "character_lvl",
       "sub_type": "hard",
       "value": 5
     }

@@ -2,7 +2,7 @@
   "id": "pteros",
   "name": "Pteros",
   "description": "Thera (povo-trovão) chamado \"voador\", o único capaz de voar entre os povos-trovão, com braços transformados em asas membranosas e mãos atrofiadas. Formam grandes bandos sem organização social complexa — sem tribos, sem líderes, sem divisão de tarefas — vivendo juntos apenas porque são os únicos capazes de alcançar rochedos e penhascos onde constroem ninhos. Monogâmicos, muito ligados a seus parceiros, podendo morrer de tristeza quando o(a) companheiro(a) falece.",
-  "size": "medio",
+  "size": "médio",
   "movement": 9,
   "vision": "normal",
   "vision_range": null,

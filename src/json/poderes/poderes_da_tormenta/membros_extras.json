@@ -2,7 +2,13 @@
   "id": "membros_extras",
   "name": "Membros Extras",
   "description": "Você possui duas armas naturais de patas insetoides que saem de suas costas, ombros ou flancos. Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, pode gastar 2 PM para fazer um ataque corpo a corpo extra com cada uma (dano 1d4, crítico x2, corte). Se possuir Ambidestria ou Estilo de Duas Armas, pode empunhar armas leves em suas patas insetoides (mas ainda precisa pagar 2 PM para atacar com elas e sofre a penalidade de –2 em todos os ataques).",
-  "prerequisites": ["quatro outros poderes da Tormenta"],
+  "prerequisites": [
+    {
+      "type": "tormenta_powers",
+      "sub_type": "hard",
+      "count": 4
+    }
+  ],
   "effects": {
     "type": "passive",
     "grants_natural_weapons": {
@@ -19,7 +25,10 @@
       "attacks": 2
     },
     "synergy": {
-      "with": ["Ambidestria", "Estilo de Duas Armas"],
+      "with": [
+        "Ambidestria",
+        "Estilo de Duas Armas"
+      ],
       "benefit": "pode empunhar armas leves nas patas",
       "penalty": "-2 em todos os ataques"
     }

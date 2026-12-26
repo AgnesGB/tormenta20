@@ -6,7 +6,7 @@
   "description": "A margem de ameaça de seus ataques aumenta em +1.",
   "requirements": [
     {
-      "type": "character_level",
+      "type": "character_lvl",
       "sub_type": "hard",
       "value": 11
     }

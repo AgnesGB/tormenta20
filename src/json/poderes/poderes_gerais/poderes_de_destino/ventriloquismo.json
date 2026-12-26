@@ -8,10 +8,12 @@
     {
       "type": "skill_training",
       "sub_type": "hard",
-      "skill": [
-        "atuacao",
-        "enganacao"
-      ]
+      "skill": "atuacao"
+    },
+    {
+      "type": "skill_training",
+      "sub_type": "hard",
+      "skill": "enganacao"
     }
   ],
   "effects": [

@@ -1,0 +1,11 @@
+{
+  "id": "caminho_da_perfeicao",
+  "name": "Caminho da Perfeição",
+  "type": "habilidade_de_raca",
+  "race": "golem",
+  "description": "Escolha uma de suas perícias treinadas. Você recebe +2 nessa perícia.",
+  "effects": {
+    "chosen_trained_skill_bonus": 2
+  },
+  "livro": "ameacas_de_arton"
+}

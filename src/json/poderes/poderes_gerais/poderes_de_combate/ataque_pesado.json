@@ -6,6 +6,11 @@
   "description": "Quando faz um ataque corpo a corpo com uma arma de duas mãos, você pode pagar 1 PM. Se fizer isso e acertar o ataque, além do dano você faz uma manobra derrubar ou empurrar contra o alvo como uma ação livre (use o resultado do ataque como o teste de manobra).",
   "requirements": [
     {
+      "type": "feature",
+      "sub_type": "hard",
+      "id": "estilo_de_duas_maos"
+    },
+    {
       "type": "attack_type",
       "sub_type": "soft",
       "weapons": "corpo_a_corpo"
@@ -14,24 +19,22 @@
       "type": "weapon_type",
       "sub_type": "soft",
       "weapons": "arma_de_duas_maos"
-    },
-    {
-      "type": "feature",
-      "sub_type": "hard",
-      "id": "estilo_de_duas_maos"
     }
   ],
   "effects": [
     {
       "type": "manouver_improvement",
-      "manouver": ["derrubar", "empurrar"],
+      "manouver": [
+        "derrubar",
+        "empurrar"
+      ],
       "action": "livre"
     }
   ],
   "costs": [
     {
-    "value": 1,
-    "type": "PM"
+      "value": 1,
+      "type": "PM"
     }
   ]
 }

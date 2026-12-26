@@ -1,24 +1,19 @@
 {
   "id": "finta_aprimorada",
-  "name": "Finta_Aprimorada",
+  "name": "Finta Aprimorada",
   "type": "poder_geral",
   "sub_type": "poder_de_combate",
   "description": "Você recebe +2 em testes de Enganação para fintar e pode fintar como uma ação de movimento.",
   "requirements": [
     {
+      "type": "skill_training",
+      "sub_type": "hard",
+      "skill": "enganacao"
+    },
+    {
       "type": "maneuver_type",
       "sub_type": "soft",
       "maneuver": "finta"
-    },
-    {
-      "type": "expertise",
-      "sub_type": "hard",
-      "id": "luta"
-    },
-    {
-      "type": "expertise",
-      "sub_type": "hard",
-      "skill": "enganacao"
     }
   ],
   "effects": [

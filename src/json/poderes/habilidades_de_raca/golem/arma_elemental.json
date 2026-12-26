@@ -1,0 +1,23 @@
+{
+  "id": "arma_elemental",
+  "name": "Arma Elemental",
+  "type": "habilidade_de_raca",
+  "race": "golem",
+  "description": "Você pode gastar uma ação de movimento e 2 PM para fazer uma arma que esteja empunhando causar +1d6 pontos de dano do tipo de sua fonte elemental até o fim da cena.",
+  "prerequisites": [
+    {
+      "type": "energy_source",
+      "sub_type": "hard",
+      "source": "elemental",
+      "label": "Fonte de Energia (elemental)"
+    }
+  ],
+  "effects": {
+    "cost_pm": 2,
+    "action": "movimento",
+    "weapon_extra_damage": "1d6",
+    "damage_type": "fonte elemental",
+    "duration": "cena"
+  },
+  "livro": "ameacas_de_arton"
+}

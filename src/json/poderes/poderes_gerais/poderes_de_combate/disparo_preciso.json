@@ -3,12 +3,15 @@
   "name": "Disparo Preciso",
   "type": "poder_geral",
   "sub_type": "poder_de_combate",
-  "description": "Você pode fazer ataques à distância contra oponentes envolvidos em combate corpo a corpo sem sofrer a penalidade padrão de –5 no teste de ataque.",
+  "description": "Você pode fazer ataques à distância contra oponentes envolvidos em combate corpo a corpo sem sofrer a penalidade de –5 no teste de ataque.",
   "requirements": [
     {
       "type": "feature",
       "sub_type": "hard",
-      "id": ["estilo_de_disparo", "estilo_de_arremesso"]
+      "id": [
+        "estilo_de_disparo",
+        "estilo_de_arremeso"
+      ]
     },
     {
       "type": "enemy_type",

@@ -6,14 +6,19 @@
   "description": "Você recebe +2 em Vontade, perde a sensibilidade a luz causada por sua raça e não pode mais ser ofuscado.",
   "requirements": [
     {
-      "type": "racial_feature",
+      "type": "feature",
       "sub_type": "hard",
-      "id": "sensibilidade_a_luz"
+      "id": [
+        "sensibilidade_a_luz",
+        "habitante_das_cavernas",
+        "intolerancia_a_luz_finntroll"
+      ],
+      "label": "Sensibilidade a luz como habilidade racial"
     },
     {
-      "type": "class_feature",
+      "type": "deity_energy",
       "sub_type": "hard",
-      "id": "devoto_de_divindade_de_energia_positiva"
+      "energy": "positiva"
     }
   ],
   "effects": [

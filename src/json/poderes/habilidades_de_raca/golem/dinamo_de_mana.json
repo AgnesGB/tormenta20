@@ -1,0 +1,13 @@
+{
+  "id": "dinamo_de_mana",
+  "name": "Dínamo de Mana",
+  "type": "habilidade_de_raca",
+  "race": "golem",
+  "description": "Escolha uma de suas habilidades com um custo em PM. Você pode gastar uma ação de movimento para canalizar seu mana. Quando faz isso, até o fim do seu turno, o custo do próximo uso da habilidade escolhida é reduzido em –1 PM. Um personagem treinado em Ofício (artesão) pode substituir essa habilidade com uma hora de trabalho e o gasto de T$ 100.",
+  "effects": {
+    "activated": true,
+    "action": "movimento",
+    "chosen_ability_cost_reduction": 1
+  },
+  "livro": "ameacas_de_arton"
+}

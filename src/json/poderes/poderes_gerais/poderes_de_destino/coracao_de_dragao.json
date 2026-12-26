@@ -18,8 +18,8 @@
     }
   ],
   "effects": [
-    { "type": "extra_hp", "value": 2, "duration": "permanente" },
-    { "type": "extra_pm", "value": 2, "duration": "permanente" },
+    { "type": "PV_improvement", "value": 2, "duration": "permanente" },
+    { "type": "PM_improvement", "value": 2, "duration": "permanente" },
     { "type": "partner_slot_cost_reduction", "partner": "dragao_jovem", "custo_normal": 2, "custo_com_poder": 1 }
   ],
   "costs": null,

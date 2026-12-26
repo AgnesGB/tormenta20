@@ -1,0 +1,29 @@
+{
+  "id": "fonte_a_vapor",
+  "name": "Fonte a Vapor",
+  "type": "habilidade_de_raca",
+  "race": "golem",
+  "description": "Seu corpo é movido por vapor e engrenagens. Você é imune a dano de fogo; se fosse sofrer dano desse tipo, em vez disso seu deslocamento aumenta em 4,5m por 1 rodada. Entretanto, dano de frio deixa-o lento por 1 rodada. Você pode gastar uma ação padrão e PM para soprar um jato de vapor escaldante em um cone de 4,5m. Criaturas na área sofrem 1d6 pontos de dano de fogo por PM gasto e ficam em chamas (Ref CD Con reduz à metade e evita a condição).",
+  "effects": {
+    "immunities": [
+      "fogo"
+    ],
+    "fire_damage_instead": "deslocamento +4,5m por 1 rodada",
+    "slowed_by": {
+      "damage_types": [
+        "frio"
+      ],
+      "duration": "1 rodada"
+    },
+    "steam_jet": {
+      "action": "padrão",
+      "area": "cone de 4,5m",
+      "damage_per_pm": "1d6",
+      "damage_type": "fogo",
+      "condition": "em chamas",
+      "save": "reflexos",
+      "save_dc_attribute": "constituicao"
+    }
+  },
+  "livro": "ameacas_de_arton"
+}

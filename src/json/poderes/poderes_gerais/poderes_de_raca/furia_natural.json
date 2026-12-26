@@ -6,14 +6,14 @@
   "description": "Quando você é dominado por seus instintos selvagens, prefere usar suas armas naturais àquelas criadas pela civilização. Quando você está em fúria, o dano de suas armas naturais aumenta em um passo e a margem de ameaça delas aumenta em +1.",
   "requirements": [
     {
-      "type": "class_feature",
+      "type": "feature",
       "sub_type": "hard",
       "id": "furia"
     },
     {
-      "type": "feature",
+      "type": "natural_weapon",
       "sub_type": "hard",
-      "id": "arma_natural_de_habilidade_racial"
+      "source": "race"
     }
   ],
   "effects": [

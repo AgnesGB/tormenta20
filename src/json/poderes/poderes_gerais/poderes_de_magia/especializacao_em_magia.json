@@ -6,6 +6,11 @@
   "description": "Escolha uma magia que possa lançar. A CD para resistir a essa magia aumenta em +2.",
   "requirements": [
     {
+      "type": "magic_circle",
+      "sub_type": "hard",
+      "circle": 1
+    },
+    {
       "type": "feature",
       "sub_type": "hard",
       "id": "foco_em_magia",

@@ -3,12 +3,12 @@
   "name": "Foco em Magia",
   "type": "poder_geral",
   "sub_type": "poder_de_magia",
-  "description": "Escolha uma magia. Seu custo diminui em –1 PM (cumulativo com outras reduções de custo). Você pode escolher este poder outras vezes para magias diferentes.",
+  "description": "Escolha uma magia que possa lançar. Seu custo diminui em –1 PM (cumulativo com outras reduções de custo). Você pode escolher este poder outras vezes para magias diferentes.",
   "requirements": [
     {
-      "type": "expertise",
-      "sub_type": "soft",
-      "skill": "lancar_magias"
+      "type": "magic_circle",
+      "sub_type": "hard",
+      "circle": 1
     }
   ],
   "effects": [

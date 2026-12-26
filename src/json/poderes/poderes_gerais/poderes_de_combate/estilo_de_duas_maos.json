@@ -9,17 +9,17 @@
       "type": "attr_value",
       "sub_type": "hard",
       "attr": "for",
-      "value": 15
+      "value": 2
+    },
+    {
+      "type": "skill_training",
+      "sub_type": "hard",
+      "skill": "luta"
     },
     {
       "type": "weapon_type",
       "sub_type": "soft",
       "weapons": "corpo_a_corpo_duas_maos"
-    },
-    {
-      "type": "expertise",
-      "sub_type": "hard",
-      "skill": "luta"
     }
   ],
   "effects": [

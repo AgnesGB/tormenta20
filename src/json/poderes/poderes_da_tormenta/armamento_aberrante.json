@@ -2,7 +2,13 @@
   "id": "armamento_aberrante",
   "name": "Armamento Aberrante",
   "description": "Você pode gastar uma ação de movimento e 1 PM para produzir uma versão orgânica de qualquer arma corpo a corpo ou de arremesso com a qual seja proficiente — ela brota do seu braço, ombro ou costas como uma planta grotesca e então se desprende. O dano da arma aumenta em um passo para cada dois outros poderes da Tormenta que você possui. A arma dura pela cena, então se desfaz numa poça de gosma.",
-  "prerequisites": ["outro poder da Tormenta"],
+  "prerequisites": [
+    {
+      "type": "tormenta_powers",
+      "sub_type": "hard",
+      "count": 1
+    }
+  ],
   "effects": {
     "type": "active",
     "cost": "1 PM",

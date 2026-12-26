@@ -30,5 +30,11 @@
         "type": "PM"
       }
     }
+  ],
+  "costs": [
+    {
+      "value": 1,
+      "type": "PM"
+    }
   ]
 }

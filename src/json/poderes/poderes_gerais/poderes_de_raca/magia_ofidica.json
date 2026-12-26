@@ -15,9 +15,9 @@
       ]
     },
     {
-      "type": "class_feature",
+      "type": "magic_circle",
       "sub_type": "hard",
-      "id": "magias"
+      "circle": 1
     }
   ],
   "effects": [

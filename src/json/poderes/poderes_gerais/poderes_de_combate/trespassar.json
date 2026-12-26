@@ -3,7 +3,7 @@
   "name": "Trespassar",
   "type": "poder_geral",
   "sub_type": "poder_de_combate",
-  "description": "Quando você faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode gastar 1 PM para fazer um ataque adicional contra outra criatura dentro do seu alcance. O ataque adicional usa os mesmos valores de ataque e dano, masb os dados devem ser rolados novamente.",
+  "description": "Quando você faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode gastar 1 PM para fazer um ataque adicional contra outra criatura dentro do seu alcance.",
   "requirements": [
     {
       "type": "feature",
@@ -18,7 +18,10 @@
     {
       "type": "targed_life",
       "sub_type": "soft",
-      "value": [0, "<0"] 
+      "value": [
+        0,
+        "<0"
+      ]
     }
   ],
   "effects": [
@@ -29,8 +32,8 @@
   ],
   "costs": [
     {
-    "value": 1,
-    "type": "PM"
+      "value": 1,
+      "type": "PM"
     }
   ]
 }

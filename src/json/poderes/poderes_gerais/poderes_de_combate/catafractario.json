@@ -8,10 +8,12 @@
     {
       "type": "feature",
       "sub_type": "hard",
-      "id": [
-        "encouracado",
-        "ginete"
-      ]
+      "id": "encouracado"
+    },
+    {
+      "type": "feature",
+      "sub_type": "hard",
+      "id": "ginete"
     }
   ],
   "effects": [

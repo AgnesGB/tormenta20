@@ -3,17 +3,17 @@
   "name": "Estilo de Disparo",
   "type": "poder_geral",
   "sub_type": "poder_de_combate",
-  "description": "Se estiver usando uma arma de disparo, você soma o bônus de Destreza nas rolagens de dano.",
+  "description": "Se estiver usando uma arma de disparo, você soma sua Destreza nas rolagens de dano.",
   "requirements": [
+    {
+      "type": "skill_training",
+      "sub_type": "hard",
+      "skill": "pontaria"
+    },
     {
       "type": "weapon_type",
       "sub_type": "soft",
       "weapons": "disparo"
-    },
-    {
-      "type": "expertise",
-      "sub_type": "hard",
-      "skill": "pontaria"
     }
   ],
   "effects": [

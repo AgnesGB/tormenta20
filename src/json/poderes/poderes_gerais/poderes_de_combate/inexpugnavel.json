@@ -6,19 +6,19 @@
   "description": "Se estiver usando uma armadura pesada, você recebe +2 em todos os testes de resistência.",
   "requirements": [
     {
-      "type": "lvl_de_personagem",
+      "type": "character_lvl",
       "sub_type": "hard",
       "value": 6
-    },
-    {
-      "type": "armor_type",
-      "sub_type": "soft",
-      "armor": "pesada"
     },
     {
       "type": "feature",
       "sub_type": "hard",
       "id": "encouracado"
+    },
+    {
+      "type": "armor_type",
+      "sub_type": "soft",
+      "armor": "pesada"
     }
   ],
   "effects": [

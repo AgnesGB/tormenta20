@@ -1,0 +1,23 @@
+{
+  "id": "reservatorio_alquimico",
+  "name": "Reservatório Alquímico",
+  "type": "habilidade_de_raca",
+  "race": "golem",
+  "description": "Você possui um reservatório em seu corpo que pode armazenar até duas doses de preparados alquímicos. Uma vez por rodada, você pode usar um desses preparados ou pode consumi-lo para sua fonte de energia. Carregar seu reservatório exige uma ação completa e o gasto dos itens com os quais você quiser carregá-lo.",
+  "prerequisites": [
+    {
+      "type": "energy_source",
+      "sub_type": "hard",
+      "source": "alquimica",
+      "label": "Fonte de Energia (alquímica)"
+    }
+  ],
+  "effects": {
+    "alchemical_reservoir": {
+      "doses": 2,
+      "use": "1 por rodada",
+      "reload": "ação completa"
+    }
+  },
+  "livro": "ameacas_de_arton"
+}

@@ -9,29 +9,27 @@
       "type": "attr_value",
       "sub_type": "hard",
       "attr": "sab",
-      "value": 13
+      "value": 1
+    },
+    {
+      "type": "skill_training",
+      "sub_type": "hard",
+      "skill": "cura"
     },
     {
       "type": "target_use",
       "sub_type": "soft",
       "target": "uma_criatura",
       "use": "uma_vez_por_dia"
-    },
-    {
-      "type": "skill_training",
-      "sub_type": "hard",
-      "skill": "cura"
-    } 
+    }
   ],
   "effects": [
-    {
-      
-    }
+    {}
   ],
   "costs": [
     {
-    "value": 1,
-    "type": "acao_completa"
+      "value": 1,
+      "type": "acao_completa"
     }
   ]
 }
