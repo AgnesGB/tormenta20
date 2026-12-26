@@ -10,8 +10,10 @@
       "luz_sagrada",
       "sombras_profanas"
     ],
-    "defense_bonus": 2,
-    "resistance_bonus_vs_untouched_opponents": 2
+    "versus_unharmed_opponents": {
+      "defense": 2,
+      "saves": 2
+    }
   },
   "livro": "deuses_de_arton"
 }
