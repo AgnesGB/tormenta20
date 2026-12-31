@@ -7,6 +7,14 @@
     {
       "type": "passivo",
       "efeito": "redução de fogo e impacto 5; sofre apenas metade do dano de quedas"
+    },
+    {
+      "type": "damage_reduction",
+      "damage_type": [
+        "fogo",
+        "impacto"
+      ],
+      "value": 5
     }
   ],
   "requirements": [

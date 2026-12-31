@@ -1,0 +1,23 @@
+{
+  "id": "rainha_amazona",
+  "name": "Rainha Amazona",
+  "type": "poder_distincao",
+  "description": "A amazona se torna uma campeã de sua causa — uma inspiração para suas irmãs e um pesadelo para seus inimigos. Você recebe +1 em Carisma e, quando usa Predadora, aplica o bônus recebido como RD contra criaturas desse tipo.",
+  "effects": [
+    {
+      "type": "passivo",
+      "efeito": "+1 em Carisma"
+    },
+    {
+      "type": "passivo",
+      "gatilho": "usa Predadora",
+      "efeito": "aplica o bônus recebido como RD contra criaturas desse tipo"
+    }
+  ],
+  "requirements": [
+    "Arquearia Montada",
+    "Nunca Ceder",
+    "ter realizado um grande feito ou missão em nome das amazonas"
+  ],
+  "livro": "herois_de_arton"
+}

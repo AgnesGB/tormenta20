@@ -1,0 +1,19 @@
+{
+  "id": "nunca_ceder",
+  "name": "Nunca Ceder",
+  "type": "poder_distincao",
+  "description": "Amazonas não se dobram às ferramentas dos opressores. Quando falha em um teste de resistência contra um efeito de um inimigo, você pode gastar 2 PM para repetir esse teste, com um bônus igual ao total de poderes da distinção que você possui. Você só pode usar este poder uma vez por efeito.",
+  "effects": [
+    {
+      "type": "ativado",
+      "custo_pm": 2,
+      "gatilho": "falha em um teste de resistência contra um efeito de um inimigo",
+      "efeito": "repete o teste com um bônus igual ao total de poderes da distinção que possui",
+      "limite": "uma vez por efeito"
+    }
+  ],
+  "requirements": [
+    "Estilo da Amazona"
+  ],
+  "livro": "herois_de_arton"
+}

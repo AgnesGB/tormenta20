@@ -1,14 +1,27 @@
 {
   "id": "bencao_de_hippion",
   "name": "Bênção de Hippion",
-  "description": "Você recebe um cavalo de guerra parceiro veterano.",
+  "description": "Que o Trono das Rainhas Guerreiras sempre a acompanhe. Você recebe um cavalo de guerra parceiro veterano. Caso já possua uma montaria fornecida por outra habilidade, em vez disso essa montaria fornece +2 em sua Destreza. Você e sua montaria possuem um vínculo emocional, sendo sempre capazes de entender um ao outro (não é preciso fazer testes de Adestramento). Caso perca sua montaria, você pode treinar outra com uma semana de trabalho.",
   "effects": [
     {
       "type": "concede_parceiro",
       "tipo": "cavalo_de_guerra",
-      "nivel": "veterano"
+      "nivel": "veterano",
+      "se_ja_possui_montaria": "em vez disso a montaria fornece +2 em Destreza"
+    },
+    {
+      "type": "passivo",
+      "efeito": "você e sua montaria sempre se entendem (não é preciso fazer testes de Adestramento)"
+    },
+    {
+      "type": "reposicao",
+      "efeito": "se perder a montaria, pode treinar outra com uma semana de trabalho"
     }
   ],
-  "requirements": [],
-  "livro": "herois_de_arton"
+  "requirements": [
+    "Ginete",
+    "Predadora"
+  ],
+  "livro": "herois_de_arton",
+  "type": "poder_distincao"
 }

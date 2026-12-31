@@ -1,0 +1,20 @@
+{
+  "id": "estilo_da_amazona",
+  "name": "Estilo da Amazona",
+  "type": "poder_distincao",
+  "description": "A amazona é uma guerreira rápida, versátil e letal. Uma vez por rodada, quando faz um ataque corpo a corpo, se uma de suas mãos estiver livre ou empunhando um escudo leve, você pode gastar 2 PM para fazer um ataque adicional com uma arma de arremesso com essa mão.",
+  "effects": [
+    {
+      "type": "ativado",
+      "limite": "uma vez por rodada",
+      "custo_pm": 2,
+      "gatilho": "faz um ataque corpo a corpo com uma das mãos livre ou empunhando um escudo leve",
+      "efeito": "faz um ataque adicional com uma arma de arremesso com essa mão"
+    }
+  ],
+  "requirements": [
+    "Estilo de Arremesso",
+    "Predadora"
+  ],
+  "livro": "herois_de_arton"
+}
