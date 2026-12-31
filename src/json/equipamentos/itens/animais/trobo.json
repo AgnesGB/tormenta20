@@ -3,7 +3,7 @@
   "name": "Trobo",
   "type": "item",
   "categoria": "animal",
-  "preco": 200,
+  "preco": 60,
   "espacos": 0,
   "parceiro": {
     "tipo": "montaria",

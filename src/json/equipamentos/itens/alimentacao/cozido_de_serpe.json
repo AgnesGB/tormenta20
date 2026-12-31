@@ -4,7 +4,7 @@
   "type": "item",
   "categoria": "alimentacao",
   "preco": 12,
-  "espacos": 0.5,
+  "espacos": 0,
   "ingredientes": ["carne de serpe"],
   "preparo": {
     "teste_estendido": { "pericia": "Ofício (cozinheiro)", "cd": 20, "sucessos_necessarios": 3, "falhas_maximas": 3 }

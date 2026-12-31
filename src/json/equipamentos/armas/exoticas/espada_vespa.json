@@ -9,7 +9,7 @@
   "dano": "2d4",
   "critico": "18",
   "alcance": null,
-  "tipo_dano": ["corte", "perfuração"],
+  "tipo_dano": ["corte", "perfuracao"],
   "espacos": 1,
   "habilidades": [],
   "especial": {

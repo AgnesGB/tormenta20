@@ -3,7 +3,7 @@
   "name": "Gorad Quente",
   "type": "item",
   "categoria": "alimentacao",
-  "preco": 0.5,
+  "preco": 18,
   "espacos": 0.5,
   "efeito": {
     "pm_temporarios": 2

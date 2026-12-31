@@ -3,8 +3,8 @@
   "name": "Alforje",
   "type": "item",
   "categoria": "animal",
-  "preco": 4,
-  "espacos": 1,
+  "preco": 30,
+  "espacos": 0,
   "capacidade_espacos": 10,
   "uso": "acessorio_montaria",
   "description": "Sacos de couro feitos para serem presos em uma sela. Permitem que um parceiro montaria carregue até 10 espaços de item para você."

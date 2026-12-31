@@ -3,7 +3,7 @@
   "name": "Pônei",
   "type": "item",
   "categoria": "animal",
-  "preco": 30,
+  "preco": 5,
   "espacos": 0,
   "parceiro": {
     "tipo": "montaria",

@@ -8,7 +8,7 @@
   "preco": 30,
   "dano": "1d4",
   "critico": "x2",
-  "alcance": "curto",
+  "alcance": null,
   "tipo_dano": "perfuracao",
   "espacos": 1,
   "habilidades": ["alongada", "agil", "versatil"],

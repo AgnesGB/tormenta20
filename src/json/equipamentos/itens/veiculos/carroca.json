@@ -3,7 +3,7 @@
   "name": "Carroça",
   "type": "item",
   "categoria": "veiculo",
-  "preco": 35,
+  "preco": 150,
   "espacos": 0,
   "estatisticas": {
     "tamanho": "grande",

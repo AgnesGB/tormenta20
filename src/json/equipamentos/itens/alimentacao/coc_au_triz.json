@@ -4,7 +4,7 @@
   "type": "item",
   "categoria": "alimentacao",
   "preco": 54,
-  "espacos": 0.5,
+  "espacos": 0,
   "ingredientes": ["ovos de cocatriz"],
   "efeito": {
     "escolha": "uma habilidade com custo em PM",

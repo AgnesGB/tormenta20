@@ -4,7 +4,7 @@
   "type": "item",
   "categoria": "alimentacao",
   "preco": 36,
-  "espacos": 0.5,
+  "espacos": 0,
   "ingredientes": ["carne fresca de canceronte"],
   "efeito": {
     "dados_de_auxilio": "1d4+1",

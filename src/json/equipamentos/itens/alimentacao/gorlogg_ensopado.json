@@ -4,7 +4,7 @@
   "type": "item",
   "categoria": "alimentacao",
   "preco": 6,
-  "espacos": 0.5,
+  "espacos": 0,
   "efeito": {
     "condicao": "próxima noite de sono",
     "beneficio": "aumenta a recuperação de PV e PM em +1 por nível"

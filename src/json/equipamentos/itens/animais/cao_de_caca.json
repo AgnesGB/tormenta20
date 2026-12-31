@@ -3,7 +3,7 @@
   "name": "Cão de Caça",
   "type": "item",
   "categoria": "animal",
-  "preco": 25,
+  "preco": 150,
   "espacos": 0,
   "parceiro": {
     "tipo": "perseguidor",

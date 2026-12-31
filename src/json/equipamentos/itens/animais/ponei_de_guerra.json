@@ -3,7 +3,7 @@
   "name": "Pônei de Guerra",
   "type": "item",
   "categoria": "animal",
-  "preco": 100,
+  "preco": 30,
   "espacos": 0,
   "parceiro": {
     "tipo": "montaria",

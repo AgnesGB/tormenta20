@@ -4,7 +4,7 @@
   "type": "item",
   "categoria": "alimentacao",
   "preco": 60,
-  "espacos": 0.5,
+  "espacos": 0,
   "ingredientes": ["posta de kraken"],
   "efeito": {
     "bonus_diplomacia": 2,

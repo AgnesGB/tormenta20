@@ -301,7 +301,7 @@ CREATE TABLE IF NOT EXISTS itens (
   id TEXT PRIMARY KEY,
   name TEXT NOT NULL,
   category TEXT,
-  price INTEGER,
+  price REAL,
   weight REAL,
   description TEXT,
   effects JSON DEFAULT '{}',

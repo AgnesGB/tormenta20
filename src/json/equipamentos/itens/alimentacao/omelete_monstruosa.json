@@ -4,7 +4,7 @@
   "type": "item",
   "categoria": "alimentacao",
   "preco": 3,
-  "espacos": 0.5,
+  "espacos": 0,
   "ingredientes": ["ovos de qualquer praga monstruosa"],
   "efeito": {
     "bonus_dano": 2,

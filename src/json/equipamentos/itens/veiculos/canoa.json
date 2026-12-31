@@ -3,7 +3,7 @@
   "name": "Canoa",
   "type": "item",
   "categoria": "veiculo",
-  "preco": 50,
+  "preco": 70,
   "espacos": 0,
   "estatisticas": {
     "tamanho": "grande",

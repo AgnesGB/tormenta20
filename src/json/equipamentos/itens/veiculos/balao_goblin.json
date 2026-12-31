@@ -3,7 +3,7 @@
   "name": "Balão Goblin",
   "type": "item",
   "categoria": "veiculo",
-  "preco": 5000,
+  "preco": 200,
   "espacos": 0,
   "estatisticas": {
     "tamanho": "enorme",
