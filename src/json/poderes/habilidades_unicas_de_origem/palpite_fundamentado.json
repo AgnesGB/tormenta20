@@ -2,12 +2,19 @@
   "id": "palpite_fundamentado",
   "name": "Palpite Fundamentado",
   "origin": "estudioso",
-  "description": "Quando vai fazer um teste de perícia originalmente baseada em Inteligência ou Sabedoria, você pode gastar 2 PM para substituí-la por Conhecimento.",
+  "description": "Você pode gastar 2 PM para substituir um teste de qualquer perícia originalmente baseada em Inteligência ou Sabedoria por um teste de Conhecimento.",
   "effects": {
-    "skill_substitutions": [{
-      "original_attributes": ["Inteligência", "Sabedoria"],
-      "substitute": "Conhecimento",
-      "cost": { "pm": 2 }
-    }]
+    "skill_substitutions": [
+      {
+        "original_attributes": [
+          "Inteligência",
+          "Sabedoria"
+        ],
+        "substitute": "Conhecimento",
+        "cost": {
+          "pm": 2
+        }
+      }
+    ]
   }
 }
